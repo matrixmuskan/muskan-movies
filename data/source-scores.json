@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-27",
+  "updated": "2026-12-04",
   "method": "Beta-Bernoulli bandit per source, Thompson sampling for exploration; state rebuilt from the prior on every update",
   "prior": {
     "alpha": 2.0,
@@ -1470,6 +1470,72 @@
       "score": null,
       "feedback": null,
       "reward": null
+    },
+    {
+      "id": "alias-rukmini",
+      "feedback": null,
+      "reward": null,
+      "week": "2026-12-04",
+      "slot": "exploit",
+      "sources": [
+        "the-hindu-reviews",
+        "filmy-geeks"
+      ],
+      "votes": {
+        "the-hindu-reviews": 0.7222,
+        "filmy-geeks": 0.3
+      },
+      "score": 0.773,
+      "votes_recorded": "rank 2026-12-04"
+    },
+    {
+      "id": "kadaisi-vivasayi",
+      "feedback": null,
+      "reward": null,
+      "week": "2026-12-04",
+      "slot": "explore",
+      "sources": [
+        "thyview"
+      ],
+      "votes": {
+        "thyview": 0.5
+      },
+      "score": 0.6546,
+      "votes_recorded": "rank 2026-12-04",
+      "slot_note": "Manual: tool ranked both source-backed titles into exploit; rule needs 1-2 explore, so the title backed only by a new, unrated source (THYVIEW) is the explore pick."
+    },
+    {
+      "id": "sapne-vs-everyone",
+      "feedback": null,
+      "reward": null,
+      "week": "2026-12-04",
+      "slot": "exploit",
+      "sources": [],
+      "votes": {},
+      "score": 0.55,
+      "votes_recorded": "rank 2026-12-04"
+    },
+    {
+      "id": "hostel-daze",
+      "feedback": null,
+      "reward": null,
+      "week": "2026-12-04",
+      "slot": "exploit",
+      "sources": [],
+      "votes": {},
+      "score": 0.516,
+      "votes_recorded": "rank 2026-12-04"
+    },
+    {
+      "id": "cubicles",
+      "feedback": null,
+      "reward": null,
+      "week": "2026-12-04",
+      "slot": "exploit",
+      "sources": [],
+      "votes": {},
+      "score": 0.4967,
+      "votes_recorded": "rank 2026-12-04"
     }
   ],
   "unmapped_endorsers": {

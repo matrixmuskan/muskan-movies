@@ -1,0 +1,403 @@
+[
+  {
+    "id": "alias-rukmini",
+    "title": "Alias Rukmini",
+    "year": 2026,
+    "type": "movie",
+    "language": "Telugu",
+    "imdb_id": "tt43731538",
+    "imdb_rating": 9.4,
+    "imdb_votes": "1.5K",
+    "where_to_watch": "In theaters: Cinemark Pacific Commons (Fremont) and Cinemark Union Landing (Union City), Telugu with English subtitles",
+    "in_local_theater": true,
+    "genres": [
+      "drama",
+      "comedy",
+      "romance"
+    ],
+    "themes": [
+      "father-daughter/family warmth",
+      "legal/courtroom"
+    ],
+    "producer": null,
+    "hollywood": false,
+    "animated": false,
+    "kid_safe": false,
+    "endorsements": [
+      {
+        "name": "The Hindu",
+        "source_id": "the-hindu-reviews",
+        "url": "https://www.thehindu.com/entertainment/movies/alias-rukmini-movie-review-nithiin-aafiya-sayeds-performances-power-a-brave-relationship-drama/article71776350.ece",
+        "verdict": "positive review",
+        "note": "Dec 4: Nithiin, Aafiya Sayed shine in a brave relationship drama; uneven but earnest"
+      },
+      {
+        "name": "Filmy Geeks",
+        "source_id": "filmy-geeks",
+        "url": "https://www.youtube.com/watch?v=oBtrLf2GsL4",
+        "verdict": "positive review",
+        "note": "Dec 4 video review: very promising filmmaker, engaging social drama; some scenes message-heavy"
+      }
+    ],
+    "not_counted_reviews": [
+      {
+        "name": "The Indian Express",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/alias-rukmini-movie-review-and-ratings-nithiin-aafiya-sayed-nani-10990628/",
+        "verdict": "mixed: earnest performance cannot rescue an uneven screenplay"
+      },
+      {
+        "name": "THYVIEW",
+        "url": "https://x.com/Thyview/status/2128557565516849540",
+        "verdict": "mixed: okayish (X, Dec 3); YouTube review Dec 4 also uneven"
+      }
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=cRLn0QiWoxY",
+    "trailer_lang": "Telugu",
+    "note": "Released Dec 4 (premieres Dec 3). IMDb 9.4 on about 1.5K early votes (likely to settle lower). Official trailer is Telugu (Unanimous Productions); the only Hindi trailer found is from an unofficial channel. Themes: sexual health, infertility stigma, family court; not for a 9-year-old.",
+    "outcome": "selected",
+    "slot": "exploit",
+    "score": 0.773
+  },
+  {
+    "id": "kadaisi-vivasayi",
+    "title": "Kadaisi Vivasayi",
+    "year": 2022,
+    "type": "movie",
+    "language": "Tamil",
+    "imdb_id": "tt10300570",
+    "imdb_rating": 8.7,
+    "imdb_votes": "11K",
+    "where_to_watch": "YouTube (free, official Sony LIV Tamil channel, full movie, Tamil audio)",
+    "genres": [
+      "drama",
+      "slice-of-life"
+    ],
+    "themes": [
+      "rustic/small-town (TVF, Panchayat-style)"
+    ],
+    "producer": null,
+    "hollywood": false,
+    "animated": false,
+    "kid_safe": true,
+    "endorsements": [
+      {
+        "name": "THYVIEW",
+        "source_id": "thyview",
+        "url": "https://www.youtube.com/watch?v=toYsAw-PjgA",
+        "verdict": "positive recommendation",
+        "note": "Dec 1 short: calls it the best Tamil film, a classic; free on YouTube"
+      }
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=7a-WaVTrsKs",
+    "trailer_lang": "Tamil",
+    "note": "Older hidden gem (2022, CBFC U). Full movie on Sony LIV Tamil YouTube (uploaded about 2 weeks ago; playable in the US; only auto-generated captions). Also on Prime Video US per JustWatch. No Hindi dub or Hindi trailer found.",
+    "outcome": "selected",
+    "slot": "explore",
+    "score": 0.6546,
+    "reason": "Explore slot set by hand: the tool ranked it exploit (0.655), but the rule needs 1-2 explore picks and its only backer, THYVIEW, has no ratings yet. Also on Prime Video US; counted off Netflix/Prime because the listed way to watch is the free official Sony LIV Tamil YouTube upload."
+  },
+  {
+    "id": "sapne-vs-everyone",
+    "title": "Sapne Vs Everyone",
+    "year": 2023,
+    "type": "series",
+    "language": "Hindi",
+    "imdb_id": "tt30263074",
+    "imdb_rating": 9.2,
+    "imdb_votes": "89K",
+    "where_to_watch": "Prime Video (US, Seasons 1-2)",
+    "genres": [
+      "drama",
+      "slice-of-life",
+      "comedy"
+    ],
+    "themes": [
+      "TVF production",
+      "study/college/coaching life"
+    ],
+    "producer": "TVF",
+    "hollywood": false,
+    "animated": false,
+    "kid_safe": false,
+    "endorsements": [],
+    "trailer_url": "https://www.youtube.com/watch?v=i8_TwFc3Djw",
+    "note": "Older TVF hidden gem (Season 1 2023, Season 2 May 2026). US Prime Video per JustWatch US. No listed-source review found; picked on taste (TVF 1.0; Sandeep Bhaiya and Saas Bahu Achaar lessons).",
+    "outcome": "selected",
+    "slot": "exploit",
+    "score": 0.55
+  },
+  {
+    "id": "cubicles",
+    "title": "Cubicles",
+    "year": 2019,
+    "type": "series",
+    "language": "Hindi",
+    "imdb_id": "tt11379698",
+    "imdb_rating": 8.2,
+    "imdb_votes": "9.4K",
+    "where_to_watch": "YouTube (free, The Viral Fever channel, Season 1; YouTube asks you to sign in to confirm age). Seasons 2-4 on SonyLIV",
+    "genres": [
+      "comedy",
+      "drama",
+      "slice-of-life"
+    ],
+    "themes": [
+      "TVF production"
+    ],
+    "producer": "TVF",
+    "hollywood": false,
+    "animated": false,
+    "kid_safe": false,
+    "endorsements": [],
+    "trailer_url": "https://www.youtube.com/watch?v=OqO95QtagXY",
+    "trailer_lang": "Hindi",
+    "note": "Older TVF hidden gem about a first job in an IT office. Season 1 episodes are on The Viral Fever YouTube channel (age sign-in required); later seasons on SonyLIV per TVF trailers. No listed-source review found (Film Companion 2020 review is positive but not from a listed source).",
+    "outcome": "selected",
+    "slot": "exploit",
+    "score": 0.4967
+  },
+  {
+    "id": "hostel-daze",
+    "title": "Hostel Daze",
+    "year": 2019,
+    "type": "series",
+    "language": "Hindi",
+    "imdb_id": "tt11407524",
+    "imdb_rating": 8.5,
+    "imdb_votes": "24K",
+    "where_to_watch": "Prime Video (US)",
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "themes": [
+      "study/college/coaching life",
+      "TVF production"
+    ],
+    "producer": "TVF",
+    "hollywood": false,
+    "animated": false,
+    "kid_safe": false,
+    "endorsements": [],
+    "trailer_url": "https://www.youtube.com/watch?v=6Xdj-Jn9_iI",
+    "note": "Older TVF engineering-hostel comedy; US Prime Video per JustWatch US. No listed-source review found.",
+    "outcome": "selected",
+    "slot": "exploit",
+    "score": 0.516
+  },
+  {
+    "id": "immature",
+    "title": "ImMATURE",
+    "year": 2019,
+    "type": "series",
+    "language": "Hindi",
+    "imdb_id": "tt8254348",
+    "imdb_rating": 8.5,
+    "imdb_votes": "11K",
+    "where_to_watch": "Prime Video (US)",
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "themes": [
+      "study/college/coaching life",
+      "TVF production"
+    ],
+    "producer": "TVF",
+    "hollywood": false,
+    "animated": false,
+    "kid_safe": false,
+    "endorsements": [],
+    "trailer_url": "",
+    "note": "Older TVF school comedy; US Prime Video per JustWatch US. No listed-source review found.",
+    "outcome": "excluded",
+    "score": 0.516,
+    "reason": "Tied with Hostel Daze at 0.516 in the first rank pass; Hostel Daze kept (bigger vote base, no teen-romance focus). Dropped from the final pool before rank --record."
+  },
+  {
+    "title": "Dalimb",
+    "outcome": "excluded",
+    "reason": "ZEE5 Marathi film; IMDb not yet rated; reviews negative (Scroll, The Tribune) and gore/disturbing content."
+  },
+  {
+    "title": "O Saathi Re",
+    "outcome": "excluded",
+    "reason": "Netflix; IMDb not yet rated; Shubhra Gupta negative ('Who writes this stuff?'), others mixed."
+  },
+  {
+    "title": "Vrushakarma",
+    "outcome": "excluded",
+    "reason": "Not yet rated; mostly negative reviews; horror elements."
+  },
+  {
+    "title": "Mayan",
+    "outcome": "excluded",
+    "reason": "Horror/fantasy; heavy-horror rule."
+  },
+  {
+    "title": "Bokshi",
+    "outcome": "excluded",
+    "reason": "Horror; heavy-horror rule."
+  },
+  {
+    "title": "Mookuthi Amman 2",
+    "outcome": "excluded",
+    "reason": "JioHotstar only (not available in the US); reviews negative."
+  },
+  {
+    "title": "Uttar Da Puttar",
+    "outcome": "excluded",
+    "reason": "JioHotstar only (not available in the US); IMDb page blocked, not verified."
+  },
+  {
+    "title": "Dhai Chaal",
+    "outcome": "excluded",
+    "reason": "JioHotstar only (not available in the US)."
+  },
+  {
+    "title": "Cult",
+    "outcome": "excluded",
+    "reason": "JioHotstar only (not available in the US); Deepak Bhurani negative."
+  },
+  {
+    "title": "The Narmada Story",
+    "outcome": "excluded",
+    "reason": "JioHotstar only (not available in the US); 4/10 review."
+  },
+  {
+    "title": "Kiska Kasoor",
+    "outcome": "excluded",
+    "reason": "MX Player (not available in the US); 17 IMDb votes; heavy abusive language."
+  },
+  {
+    "title": "Bhedh",
+    "outcome": "excluded",
+    "reason": "Lukewarm 5/10 review."
+  },
+  {
+    "title": "Train",
+    "outcome": "excluded",
+    "reason": "Not yet rated."
+  },
+  {
+    "title": "Makkal Kaavalan",
+    "outcome": "excluded",
+    "reason": "Not yet rated."
+  },
+  {
+    "title": "Srimathi",
+    "outcome": "excluded",
+    "reason": "Not yet rated."
+  },
+  {
+    "title": "Hello Kadhal",
+    "outcome": "excluded",
+    "reason": "Not yet rated."
+  },
+  {
+    "title": "Many Many Happy Returns",
+    "outcome": "excluded",
+    "reason": "Not yet rated."
+  },
+  {
+    "title": "You Can See Everything",
+    "outcome": "excluded",
+    "reason": "Hollywood slot rule: Theranos documentary (IMDb 8.7) is not feel-good or for a 9-year-old."
+  },
+  {
+    "title": "Cosmic Samson",
+    "outcome": "excluded",
+    "reason": "Hollywood: not in local theaters; middling reviews."
+  },
+  {
+    "title": "The Man with the Bag",
+    "outcome": "excluded",
+    "reason": "Hollywood: IMDb 5.7 (below 6.0)."
+  },
+  {
+    "title": "This Is a Gardening Show",
+    "outcome": "excluded",
+    "reason": "Hollywood: TV-14, not for a 9-year-old."
+  },
+  {
+    "title": "Heart of the Beast",
+    "outcome": "excluded",
+    "reason": "Hollywood: not feel-good / not kid-appropriate."
+  },
+  {
+    "title": "Hershey",
+    "outcome": "excluded",
+    "reason": "Hollywood: Common Sense Media 10+, not a clear fit for a 9-year-old; no listed-source review."
+  },
+  {
+    "title": "Flavia",
+    "outcome": "excluded",
+    "reason": "IMDb 5.9 (below 6.0)."
+  },
+  {
+    "title": "Hexed",
+    "outcome": "excluded",
+    "reason": "Animated; not Inside Out-level."
+  },
+  {
+    "title": "The Cat in the Hat",
+    "outcome": "excluded",
+    "reason": "Animated; not Inside Out-level."
+  },
+  {
+    "title": "Wildwood",
+    "outcome": "excluded",
+    "reason": "Animated; not Inside Out-level."
+  },
+  {
+    "title": "Above the Below",
+    "outcome": "excluded",
+    "reason": "IMDb 4.9, R."
+  },
+  {
+    "title": "Summer Holidays",
+    "outcome": "excluded",
+    "reason": "Not in local theaters; no verified US streaming."
+  },
+  {
+    "title": "Dahaad",
+    "outcome": "excluded",
+    "reason": "Shubhra Gupta (listed source) review negative."
+  },
+  {
+    "title": "Dabba Cartel",
+    "outcome": "excluded",
+    "reason": "Netflix; off-Netflix/Prime quota already used by stronger titles."
+  },
+  {
+    "title": "Scene",
+    "outcome": "excluded",
+    "reason": "Already picked (Nov 13); no repeats."
+  },
+  {
+    "title": "Ramayana: Part 1",
+    "outcome": "excluded",
+    "reason": "Already picked (Nov 13, rated 5); still at both Cinemarks in week 5. Part 2 re-verified for Diwali 2028 (Indian Express, THR India, Hindustan Times)."
+  },
+  {
+    "title": "Maatrubhumi",
+    "outcome": "excluded",
+    "reason": "Existing preview updated (released Dec 4, not yet rated, reviews mostly negative); not a new pick."
+  },
+  {
+    "title": "Panchayat (Season 5)",
+    "outcome": "excluded",
+    "reason": "Existing preview updated (released Dec 3, season not yet rated); not a new pick."
+  },
+  {
+    "title": "Eetha",
+    "outcome": "excluded",
+    "reason": "Added as a labeled preview (released Dec 4, IMDb not yet rated); reviews split."
+  },
+  {
+    "title": "Jumanji: Open World",
+    "outcome": "excluded",
+    "reason": "Added as a labeled preview (Dec 25, PG-13, trailer only)."
+  }
+]
