@@ -1,0 +1,189 @@
+{
+  "week": "2026-12-11",
+  "version": 1,
+  "discovery_started": "2026-12-11T13:54:54-08:00",
+  "built_by": "weekly build (additive; old scratch build.py not used); fresh clone /workspace/mm-run-20261211/repo",
+  "sources_checked": {
+    "youtube_rss_7d": "All YouTube channels mapped from data/sources.json via RSS (window Dec 4-11): sucharita-tyagi (4), abhi-ka-review (3), tried-and-refused (5), suraj-kumar-review (2), thr-india (11, no reviews), yogi-bolta-hai (10), shan-prasher (5), deepak-bhurani (15), sudhir-srinivasan (7), india-movie-dekho (0), barbell-pitch-meetings (4), thyview (15), filmy-geeks (3), factcityindia (0), filmxpro (3), filmy-reminder (1). RSS worked, so yt_channel.py was not needed. youtube_transcript_api is IP-blocked this week; verdicts for Yogi Bolta Hai (Prahaar 3.5/5) and Deepak Bhurani (Summer Holidays 7.5/10, Donga Naa Koduku 5.5-6/10) were read from transcripts on the public watch pages.",
+    "x_public_posts": "x search_posts_all (Dec 4-11): rahul-desai (K3G essay, IFFK), shubhra-gupta (Only Murders review, Picture Baazi RT), baradwaj-rangan (Makkal Kaavalan, Train, Vrushakarma, Cosmic Samson text reviews; interviews), sudhir-srinivasan (Makkal Kaavalan and Train long reviews), thyview (Idupu Kayitham okayish), sucharita-tyagi (Dune 3 negative), taran-adarsh (calendar: Jumanji Hindi voice, Raftaar, Vettuvam; no votes), abhi-ka-review, deepak-bhurani, india-movie-dekho (no posts in window).",
+    "review_site_rss": [
+      "indian-express-reviews (RSS)",
+      "the-hindu-reviews (reviews + movies RSS)",
+      "rediff-movies (RSS; OTT guide Dec 11, Ramayana OTT, South releases, Ganesh and Mr & Mrs Grey reviews)",
+      "fcg (fcgreviews.com home page read; no aggregate verdict used as an endorsement)",
+      "thr-india-reviews (THR India YouTube feed had no reviews; Prahaar review page read)"
+    ],
+    "local_theaters": [
+      "Cinemark Pacific Commons Fremont (BigScreen theater=29354, Dec 11 and Dec 18)",
+      "Cinemark Union Landing Union City (BigScreen theater=5994, Dec 11 and Dec 18)"
+    ],
+    "ott_and_availability": "Rediff OTT guide (Dec 11), JustWatch US GraphQL, YouTube oEmbed and US playability checks (box on a US IP), Sony LIV promos (YouTube Primetime Channels), Netflix release reports (News9, Times of India), Tubi/Plex/Hoopla via JustWatch; JioHotstar not available in the US.",
+    "older_hidden_gems_tvf_excel": "Checked TVF YouTube RSS (Family Kirana Store S3 finale, Saas Bahu Achaar episodes; both already picked), TVF back catalogue (ImMATURE, Permanent Roommates, Tripling, Humorously Yours, Flames), Excel (Dabba Cartel), older Hindi films on official free YouTube channels (Khosla Ka Ghosla, Ankhon Dekhi, Chillar Party, Stanley Ka Dabba, Jaane Bhi Do Yaaro: no official upload found) and Tubi.",
+    "blockbusters": "Avengers: Doomsday and Dune: Part Three (Dec 18; local tickets on sale; Dune RT 78%), King (Dec 24; no trailer), Jumanji: Open World (Dec 25), Love & War (Jan 21, 2027; trailer Dec 10), Ramayana Part 1/Part 2 re-verified.",
+    "kid_safety": "Common Sense Media for I Play Rocky (13+), Ebenezer (12+), Project Hail Mary (12+).",
+    "imdb": "IMDb public GraphQL (caching.graphql.imdb.com) and the suggestion API; r.jina.ai proxy and direct IMDb pages blocked this week."
+  },
+  "coverage_gaps": [
+    "Instagram-only sources skipped by design (the-indian-web-series, karan-mirchandani; india-movie-dekho Instagram)",
+    "Facebook-only sources (ormax-media, ottplay) not machine-readable; no Ormax chart read",
+    "youtube_transcript_api IP-blocked and direct YouTube watch pages rate-limited (429) for part of the run; only a handful of transcripts read via public watch pages, so most reviewer YouTube verdicts this week were judged from titles and written reviews (no endorsement inferred from a title alone)",
+    "ABHI KA REVIEW Top 10 Indian Web Series of 2026 and FilmXPro Top 10 lists not read (transcripts blocked)",
+    "india-movie-dekho and factcityindia had 0 YouTube uploads; filmy-reminder one horror short",
+    "Summer Holidays US availability rests on Sony LIV US access (sonyliv.com did not answer from this box) and Sony promos for YouTube Primetime Channels; JustWatch US has no listing",
+    "Summer Holidays official trailer audio language not confirmed; Khosla Ka Ghosla trailer is a third-party upload (no studio upload found)",
+    "King trailer not out; Jumanji and Love & War local showtimes not listed yet"
+  ],
+  "candidates_file": "data/runs/candidates-2026-12-11.json",
+  "selected": [
+    {
+      "id": "makkal-kaavalan",
+      "slot": "exploit",
+      "platform": "theater (Fremont + Union City)",
+      "score": 0.8071,
+      "sources": [
+        "baradwaj-rangan",
+        "the-hindu-reviews",
+        "sudhir-srinivasan"
+      ]
+    },
+    {
+      "id": "ankhon-dekhi",
+      "slot": "exploit",
+      "platform": "YouTube (free, Shemaroo) + Tubi/Plex/Hoopla",
+      "score": 0.6956,
+      "sources": [
+        "indian-express-reviews"
+      ]
+    },
+    {
+      "id": "khosla-ka-ghosla",
+      "slot": "explore",
+      "platform": "YouTube (free, Tandav Films)",
+      "score": 0.6723,
+      "sources": [
+        "rediff-movies"
+      ]
+    },
+    {
+      "id": "summer-holidays-2026",
+      "slot": "explore",
+      "platform": "Sony LIV (Hindi dub)",
+      "score": 0.6612,
+      "sources": [
+        "deepak-bhurani"
+      ]
+    },
+    {
+      "id": "prahaar-ujjwal-nikam",
+      "slot": "exploit",
+      "platform": "Netflix",
+      "score": 0.6815,
+      "sources": [
+        "yogi-bolta-hai"
+      ]
+    }
+  ],
+  "mix": {
+    "off_netflix_prime": 4,
+    "netflix_prime": 1,
+    "hollywood": 0,
+    "exploit": 3,
+    "explore": 2,
+    "hindi_original": 3,
+    "south_with_trailer_language_label": 2,
+    "kid_safe": 1
+  },
+  "ranking_tool_note": "tools/score_sources.py rank --record (week seed 2026-12-11) on a 10-title pool. The tool picked the same five: Makkal Kaavalan, Ankhon Dekhi and Prahaar as exploit; Summer Holidays (Deepak Bhurani, surfaced but unrated) and Khosla Ka Ghosla (Rediff, surfaced but unrated) as explore. No manual overrides. Manual rules outside the tool: US availability, Hollywood kid-safety, endorsement verdict checks.",
+  "previews": {
+    "updated": [
+      "maatrubhumi (IMDb 8.4; left local theaters)",
+      "eetha (IMDb 8.9; Union City)",
+      "yeh-prem-mol-liya (IMDb 7.8; Union City only)",
+      "the-hunger-games-sunrise-on-the-reaping (7.4; both)",
+      "om-chapter-1-udhiram-the-blood-wood (no change)",
+      "avengers-doomsday (Dec 18; local tickets on sale)",
+      "dune-part-three (RT 78%; Sucharita negative; local tickets on sale)",
+      "king-2026 (no trailer; Dec 14 reported)",
+      "jumanji-open-world (Samay Raina Hindi voice)",
+      "panchayat-season-5 (no change)"
+    ],
+    "added": [
+      "love-and-war-2027 (Jan 21, 2027; trailer only)"
+    ],
+    "history_file": "data/preview-history.json (new version per title; previous version marked superseded_by)",
+    "ramayana_check": "Part 1 (picked Nov 13, rated 5): IMDb 8.1; still at Fremont (5:00, 3D 9:10) and Union City (11:20a, 7:50, 3D 3:35); JioHotstar rental with extended cut from Dec 17 (India platform, not available in the US). Part 2 listed for 2028 on IMDb."
+  },
+  "older_picks_recheck": {
+    "removals": [],
+    "imdb_drift_updated": {
+      "scene-2026": [
+        8.0,
+        7.8
+      ],
+      "jailer-2": [
+        7.7,
+        7.6
+      ],
+      "premada-oorali": [
+        7.3,
+        7.2
+      ],
+      "drishyam-the-conclusion": [
+        7.5,
+        7.4
+      ],
+      "garividi-lakshmi": [
+        8.1,
+        7.9
+      ],
+      "alias-rukmini": [
+        9.4,
+        9.2
+      ],
+      "ramayana-part-1 (rated)": [
+        8.2,
+        8.1
+      ],
+      "maatrubhumi (preview)": [
+        null,
+        8.4
+      ],
+      "eetha (preview)": [
+        null,
+        8.9
+      ],
+      "yeh-prem-mol-liya (preview)": [
+        8.0,
+        7.8
+      ]
+    },
+    "unchanged": "udta-teer 6.7, baththa 8.5, matargashti 7.3, babita-singh-reporting 6.2, tenzing 7.4, ene-repeat 7.2, dhindora-season-2 8.7, mitronpolitan 8.0, aakasamlo-oka-tara 8.6, hail-mary-2026 7.6, sandeep-bhaiya 9.0, kadaisi-vivasayi 8.7, cubicles 8.2, hostel-daze 8.5",
+    "note": "No downtrend removals: every unacted pick is still at or above 6.0 and drifts are 0.1-0.2 on growing vote counts, with no new negative reviews from listed sources. Rated and kept titles untouched."
+  },
+  "feedback": {
+    "files_read": 24,
+    "newest": "2026-12-10T07:15:18Z (Dec 9, 11:15 PM PT)",
+    "new_since_last_build": 3,
+    "items": [
+      "mirzapur-the-movie rate 5",
+      "ghar-waapsi rate 5",
+      "sapne-vs-everyone rate 4"
+    ],
+    "parent_chat": "ReadTranscript not available to this build; no chat feedback applied.",
+    "sources_with_feedback": 13,
+    "insufficient_for_trust": true,
+    "taste_changes": "drama 0.75->0.95, action 0.53->0.61, crime 0.96->1.0, comedy 0.99->1.0, gangster violence 0.45->0.53, Excel Entertainment 0.80->0.88 (producer and theme), family warmth 0.78->0.86; reviewer weights: Shubhra Gupta 0.66, Rahul Desai 0.54, The Indian Express 0.74. Liked examples and seen list gained Mirzapur: The Movie, Ghar Waapsi, Sapne Vs Everyone."
+  },
+  "source_trust_top3": [
+    "the-hindu-reviews 0.72 Beta(6.5,2.5)",
+    "indian-express-reviews 0.67 Beta(6,3)",
+    "tie at 0.60 Beta(3,2) on one rated pick each: abhi-ka-review, baradwaj-rangan, filmy-geeks, shubhra-gupta, yogi-bolta-hai and others"
+  ],
+  "changes": [
+    "Appended 5 picks and 1 new preview (week 2026-12-11) to data/picks.json; earlier weeks untouched except preview updates and IMDb drift values",
+    "Updated 10 existing previews in place with a new version each in data/preview-history.json; added Love & War",
+    "Rebuilt data/source-scores.json (update with 3 new ratings, rank --record, update)",
+    "Updated data/taste-profile.json and data/ratings-log.json with 3 new feedback items; added their notes to tools/build_ratings_log.py",
+    "Saved digest as data/runs/friday-message-2026-12-11-v1.md"
+  ]
+}

@@ -1,0 +1,574 @@
+[
+  {
+    "id": "makkal-kaavalan",
+    "title": "Makkal Kaavalan",
+    "year": 2026,
+    "type": "movie",
+    "language": "Tamil",
+    "imdb_id": "tt43748976",
+    "imdb_rating": 8.9,
+    "imdb_votes": 2508,
+    "where_to_watch": "In theaters: Cinemark Pacific Commons (Fremont) 2:35, 9:15 and Cinemark Union Landing (Union City) 2:35, 9:10; Tamil with English subtitles",
+    "in_local_theater": true,
+    "genres": [
+      "drama",
+      "crime",
+      "thriller"
+    ],
+    "themes": [
+      "cop/investigation",
+      "victim-side justice"
+    ],
+    "producer": null,
+    "hollywood": false,
+    "animated": false,
+    "kid_safe": false,
+    "endorsements": [
+      {
+        "name": "Baradwaj Rangan",
+        "source_id": "baradwaj-rangan",
+        "url": "https://x.com/baradwajrangan/status/2130235162575384907",
+        "verdict": "positive review",
+        "note": "Dec 8 text review: a rock-solid drama about the burden of caste identity; Manikandan sincere and committed. Video: https://www.youtube.com/watch?v=IsK37VPpw5s"
+      },
+      {
+        "name": "The Hindu",
+        "source_id": "the-hindu-reviews",
+        "url": "https://www.thehindu.com/entertainment/movies/makkal-kaavalan-movie-review-manikandan-pa-ranjith-neelam-productions-santhosh-kumar-nivas-prasanna/article71777554.ece",
+        "verdict": "positive review",
+        "note": "Dec 4: a brilliant Manikandan in a heroic act of defiance"
+      },
+      {
+        "name": "Sudhir Srinivasan",
+        "source_id": "sudhir-srinivasan",
+        "url": "https://x.com/sudhirsrinivasn/status/2130779940522250385",
+        "verdict": "positive review",
+        "note": "Dec 9 long X review: moved by it; one supporting character underwritten"
+      }
+    ],
+    "not_counted_reviews": [
+      {
+        "name": "Film Critics Guild",
+        "url": "https://www.fcgreviews.com/",
+        "verdict": "featured at the top of FCG this week; aggregate verdict not read, so not counted"
+      }
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=dd8HECibD_E",
+    "trailer_lang": "Tamil",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYjBmODNmN2MtNWViOC00YWU5LWFkMWItZmU5ODM4ZGZhMDZiXkEyXkFqcGc@._V1_UX600_.jpg",
+    "note": "Released Dec 4. IMDb 8.9 on about 2.5K votes. A trainee police sub-inspector named Ambethkar faces caste hostility inside his own station; the CBFC first muted the name, and the revised cut restoring it plays from Dec 11. Official trailer is Tamil (Applause Entertainment); no Hindi trailer found. Caste violence; not for a 9-year-old.",
+    "outcome": "selected",
+    "slot": "exploit",
+    "score": 0.8071
+  },
+  {
+    "id": "ankhon-dekhi",
+    "title": "Ankhon Dekhi",
+    "year": 2014,
+    "type": "movie",
+    "language": "Hindi",
+    "imdb_id": "tt3614516",
+    "imdb_rating": 7.9,
+    "imdb_votes": 14022,
+    "where_to_watch": "YouTube: free full movie on the official Shemaroo channel; also free in the US on Tubi, Plex and Hoopla (JustWatch US)",
+    "in_local_theater": false,
+    "genres": [
+      "comedy",
+      "drama",
+      "slice-of-life"
+    ],
+    "themes": [
+      "rustic/small-town (TVF, Panchayat-style)",
+      "father-daughter/family warmth"
+    ],
+    "producer": null,
+    "hollywood": false,
+    "animated": false,
+    "kid_safe": false,
+    "endorsements": [
+      {
+        "name": "Shubhra Gupta (The Indian Express)",
+        "source_id": "indian-express-reviews",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/movie-review-aankhon-dekhi-is-an-absolute-gem/",
+        "verdict": "positive review",
+        "note": "2014, 4/5: an absolute gem; Sanjay Mishra superb"
+      }
+    ],
+    "not_counted_reviews": [],
+    "trailer_url": "https://www.youtube.com/watch?v=H3yKUHI2mE4",
+    "trailer_lang": "Hindi",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BZmFjMDZkZDktNWQ5Yy00YTZiLTlmNGYtNjZjYmMxNjBmNzM0XkEyXkFqcGc@._V1_UX600_.jpg",
+    "note": "Older Hindi hidden gem (2014, Rajat Kapoor). IMDb 7.9 on 14K votes. Full movie: https://www.youtube.com/watch?v=2ErfXLkVBMY",
+    "outcome": "selected",
+    "slot": "exploit",
+    "score": 0.6956
+  },
+  {
+    "id": "khosla-ka-ghosla",
+    "title": "Khosla Ka Ghosla!",
+    "year": 2006,
+    "type": "movie",
+    "language": "Hindi",
+    "imdb_id": "tt0466460",
+    "imdb_rating": 8.2,
+    "imdb_votes": 27706,
+    "where_to_watch": "YouTube: free full movie (8K remaster) on the official Tandavfilms Entertainment channel (producer Tandav Films)",
+    "in_local_theater": false,
+    "genres": [
+      "comedy",
+      "crime",
+      "drama"
+    ],
+    "themes": [
+      "scam/fraud ring/pills/smuggling",
+      "father-daughter/family warmth"
+    ],
+    "producer": null,
+    "hollywood": false,
+    "animated": false,
+    "kid_safe": false,
+    "endorsements": [
+      {
+        "name": "Rediff Movies (Sukanya Verma)",
+        "source_id": "rediff-movies",
+        "url": "https://www.rediff.com/movies/review/khosla/20060922.htm",
+        "verdict": "positive review",
+        "note": "2006: Charming, striking believability and everyday simplicity; Rediff later ranked it No. 4 of 2006 (https://m.rediff.com/yearend/2006/dec/26yrsl7.htm)"
+      }
+    ],
+    "not_counted_reviews": [],
+    "trailer_url": "https://www.youtube.com/watch?v=B47BNrgLZtE",
+    "trailer_lang": "Hindi",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNWI1M2YxZWMtN2JiZi00MmJjLWE4NjgtODc2ODg2M2M5YWRiXkEyXkFqcGc@._V1_UX600_.jpg",
+    "note": "Older Hindi hidden gem (2006, Dibakar Banerjee). IMDb 8.2 on 28K votes. National Award winner. Full movie: https://www.youtube.com/watch?v=3EhmGJjSGms . Trailer is a third-party upload of the theatrical trailer (no studio upload found).",
+    "outcome": "selected",
+    "slot": "explore",
+    "score": 0.6723
+  },
+  {
+    "id": "summer-holidays-2026",
+    "title": "Summer Holidays",
+    "year": 2026,
+    "type": "movie",
+    "language": "Telugu (Hindi dub available)",
+    "imdb_id": "tt43089752",
+    "imdb_rating": 8.8,
+    "imdb_votes": 1230,
+    "where_to_watch": "Sony LIV (Hindi dub available), streaming since Dec 4; in the US via sonyliv.com or the Sony LIV channel on YouTube Primetime Channels",
+    "in_local_theater": false,
+    "genres": [
+      "family/kids",
+      "drama",
+      "comedy"
+    ],
+    "themes": [
+      "stories with kids"
+    ],
+    "producer": null,
+    "hollywood": false,
+    "animated": false,
+    "kid_safe": true,
+    "endorsements": [
+      {
+        "name": "Deepak Bhurani",
+        "source_id": "deepak-bhurani",
+        "url": "https://www.youtube.com/watch?v=AG2tj3PK5Ic",
+        "verdict": "positive review",
+        "note": "Dec 5, 7.5/10 (Hindi dub): two boys, one rich and one poor, become friends over a summer; not a masterpiece but heartfelt; no adult content; good Hindi dub"
+      }
+    ],
+    "not_counted_reviews": [],
+    "trailer_url": "https://www.youtube.com/watch?v=Jzov7XtKFF8",
+    "trailer_lang": "official Sony LIV trailer (SET India channel; audio language not confirmed)",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNmRkYmFmODItYjk2Ny00MzkxLTg5NDYtZmU3MjI4MjNjNDdhXkEyXkFqcGc@._V1_UX600_.jpg",
+    "note": "Telugu children's family film. IMDb 8.8 on 1.2K votes. Sony SAB and SET India promote it with the US-only YouTube Primetime Channels sign-up.",
+    "outcome": "selected",
+    "slot": "explore",
+    "score": 0.6612
+  },
+  {
+    "id": "prahaar-ujjwal-nikam",
+    "title": "Prahaar: The Untold Story of Ujjwal Nikam",
+    "year": 2026,
+    "type": "movie",
+    "language": "Hindi",
+    "imdb_id": "tt28773062",
+    "imdb_rating": 8.4,
+    "imdb_votes": 3943,
+    "where_to_watch": "Netflix (US), streaming from Dec 11",
+    "in_local_theater": false,
+    "genres": [
+      "drama",
+      "courtroom/legal",
+      "biopic"
+    ],
+    "themes": [
+      "legal/courtroom",
+      "victim-side justice"
+    ],
+    "producer": null,
+    "hollywood": false,
+    "animated": false,
+    "kid_safe": false,
+    "endorsements": [
+      {
+        "name": "Yogi Bolta Hai",
+        "source_id": "yogi-bolta-hai",
+        "url": "https://www.youtube.com/watch?v=x9Qf_s5Im-A",
+        "verdict": "positive review",
+        "note": "Oct 16, 3.5/5: second half and courtroom drama land; Lalit Prabhakar outstanding as Kasab; no songs"
+      }
+    ],
+    "not_counted_reviews": [
+      {
+        "name": "Rahul Desai (THR India)",
+        "url": "https://www.hollywoodreporterindia.com/reviews/theatrical/prahaar-the-untold-story-of-ujjwal-nikam-movie-review-the-courtroom-drama-we-deserve-not-the-one-we-need",
+        "verdict": "mixed: predictably effective"
+      },
+      {
+        "name": "Shubhra Gupta (The Indian Express)",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/prahaar-movie-review-rajkummar-rao-brings-patent-sincerity-to-ajmal-kasab-trial-10924021/",
+        "verdict": "mixed: 2.5/5, worthy but stodgy"
+      }
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=GPL2zRbQ_qw",
+    "trailer_lang": "Hindi",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYjU3OWNhNGQtNTZiYy00Zjk4LWJjZjQtZjYzYzhmZDhjMWU1XkEyXkFqcGc@._V1_UX600_.jpg",
+    "note": "Theatrical Oct 16; Netflix from Dec 11 (JustWatch US, News9). IMDb 8.4 on 3.9K votes. UA 16+ in India; 26/11 attack scenes.",
+    "outcome": "selected",
+    "slot": "exploit",
+    "score": 0.6815
+  },
+  {
+    "id": "chillar-party",
+    "title": "Chillar Party",
+    "year": 2011,
+    "type": "movie",
+    "language": "Hindi",
+    "imdb_id": "tt1841542",
+    "imdb_rating": 7.5,
+    "imdb_votes": 9654,
+    "where_to_watch": "YouTube: free full movie on the official Star Studios Premiere channel",
+    "in_local_theater": false,
+    "genres": [
+      "family/kids",
+      "comedy"
+    ],
+    "themes": [
+      "stories with kids"
+    ],
+    "producer": null,
+    "hollywood": false,
+    "animated": false,
+    "kid_safe": true,
+    "endorsements": [],
+    "not_counted_reviews": [
+      {
+        "name": "Shubhra Gupta (The Indian Express)",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/kids-to-the-rescue/",
+        "verdict": "mixed: 2.5/5"
+      }
+    ],
+    "trailer_url": null,
+    "trailer_lang": null,
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BOGUxMGUyODEtYjcyNi00YjBiLTk1ZDgtMDEyYTUyNzA1OTQ4XkEyXkFqcGc@._V1_UX600_.jpg",
+    "note": "Kids film (2011). IMDb 7.5. Full movie: https://www.youtube.com/watch?v=IkXl_yiDV4k",
+    "outcome": "excluded",
+    "reason": "Kid-safe family film (free on the official Star Studios Premiere YouTube channel), but its only listed-source review is mixed (Shubhra Gupta 2.5/5) and it ranked below the five picks."
+  },
+  {
+    "id": "stanley-ka-dabba",
+    "title": "Stanley Ka Dabba",
+    "year": 2011,
+    "type": "movie",
+    "language": "Hindi",
+    "imdb_id": "tt1907761",
+    "imdb_rating": 7.8,
+    "imdb_votes": 8184,
+    "where_to_watch": "YouTube: free full movie on the official Star Studios Premiere channel",
+    "in_local_theater": false,
+    "genres": [
+      "family/kids",
+      "drama",
+      "comedy"
+    ],
+    "themes": [
+      "stories with kids"
+    ],
+    "producer": null,
+    "hollywood": false,
+    "animated": false,
+    "kid_safe": true,
+    "endorsements": [],
+    "not_counted_reviews": [],
+    "trailer_url": null,
+    "trailer_lang": null,
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMzQ0MTY4MDgtMTQxZi00NTc3LTg1OTUtNjYyNzYzOTZlZGY2XkEyXkFqcGc@._V1_UX600_.jpg",
+    "note": "Kids film (2011). IMDb 7.8. No listed-source review found. Full movie: https://www.youtube.com/watch?v=-vPd14YfXnI",
+    "outcome": "excluded",
+    "reason": "Kid-friendly older film, free on Star Studios Premiere YouTube; no listed-source review found and it ranked below the five picks. Keep for a later family slot."
+  },
+  {
+    "id": "immature",
+    "title": "ImMATURE",
+    "year": 2019,
+    "type": "series",
+    "language": "Hindi",
+    "imdb_id": "tt8254348",
+    "imdb_rating": 8.5,
+    "imdb_votes": 11200,
+    "where_to_watch": "Prime Video (US)",
+    "in_local_theater": false,
+    "genres": [
+      "comedy",
+      "drama",
+      "romance"
+    ],
+    "themes": [
+      "TVF production",
+      "study/college/coaching life"
+    ],
+    "producer": "TVF",
+    "hollywood": false,
+    "animated": false,
+    "kid_safe": false,
+    "endorsements": [],
+    "not_counted_reviews": [],
+    "trailer_url": null,
+    "trailer_lang": null,
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMmQ0OTY3NzItYTk1NS00ZGRlLTg1M2YtYmNkOTI1ZjI2NmY1XkEyXkFqcGc@._V1_UX600_.jpg",
+    "note": "Older TVF series; re-considered after last week's tie-break. No listed-source review.",
+    "outcome": "excluded",
+    "reason": "Older TVF series on Prime Video with no listed-source review; ranked below the picks and the week already has a Netflix title."
+  },
+  {
+    "id": "donga-naa-koduku",
+    "title": "Donga Naa Koduku",
+    "year": 2026,
+    "type": "movie",
+    "language": "Telugu (Hindi dub available)",
+    "imdb_id": "tt43738410",
+    "imdb_rating": 9.1,
+    "imdb_votes": 2300,
+    "where_to_watch": "Netflix (US, Hindi dub)",
+    "in_local_theater": false,
+    "genres": [
+      "comedy",
+      "crime"
+    ],
+    "themes": [
+      "scam/fraud ring/pills/smuggling"
+    ],
+    "producer": null,
+    "hollywood": false,
+    "animated": false,
+    "kid_safe": false,
+    "endorsements": [],
+    "not_counted_reviews": [
+      {
+        "name": "Deepak Bhurani",
+        "url": "https://www.youtube.com/watch?v=AGUqt8daseo",
+        "verdict": "mixed: 5.5-6/10, crime twists good, comedy loud and unfunny"
+      }
+    ],
+    "trailer_url": null,
+    "trailer_lang": null,
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNDk5YTExZGQtMjJiMC00NTkwLWFhNzEtZGZlNmE2M2FhM2ZiXkEyXkFqcGc@._V1_UX600_.jpg",
+    "note": "IMDb 9.1 on 2.3K votes.",
+    "outcome": "excluded",
+    "reason": "Netflix Telugu crime comedy (IMDb 9.1 on 2.3K votes), but Deepak Bhurani's Hindi-dub review is lukewarm (5.5-6/10: twists good, comedy loud and unfunny)."
+  },
+  {
+    "id": "dabba-cartel",
+    "title": "Dabba Cartel",
+    "year": 2025,
+    "type": "series",
+    "language": "Hindi",
+    "imdb_id": "tt15340954",
+    "imdb_rating": 7.1,
+    "imdb_votes": 4963,
+    "where_to_watch": "Netflix (US)",
+    "in_local_theater": false,
+    "genres": [
+      "crime",
+      "drama",
+      "thriller"
+    ],
+    "themes": [
+      "scam/fraud ring/pills/smuggling",
+      "Excel Entertainment Prime shows"
+    ],
+    "producer": "Excel Entertainment",
+    "hollywood": false,
+    "animated": false,
+    "kid_safe": false,
+    "endorsements": [],
+    "not_counted_reviews": [],
+    "trailer_url": null,
+    "trailer_lang": null,
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNjUzMDI2MGUtNDU2MS00YTQ5LTkzYjctOGE2OWVhMDQ2ODU0XkEyXkFqcGc@._V1_UX600_.jpg",
+    "note": "Excel series, TV-MA. IMDb 7.1. No listed-source review read this week.",
+    "outcome": "excluded",
+    "reason": "Excel series on Netflix (IMDb 7.1, TV-MA); no listed-source review read this week and ranked below the picks; Netflix slot went to Prahaar."
+  },
+  {
+    "title": "Idupu Kayitham",
+    "outcome": "excluded",
+    "reason": "Telugu marriage drama at both Cinemarks (released Dec 11). IMDb not yet rated. The Hindu positive (sharp, relatable), THYVIEW okayish, Barbell reviewed (verdict not read). Re-check next week."
+  },
+  {
+    "title": "Gursheed Mohamad Singh",
+    "outcome": "excluded",
+    "reason": "Punjabi drama at Union City only; IMDb not yet rated; no listed-source review."
+  },
+  {
+    "title": "Ganesh: Dust to Stardust",
+    "outcome": "excluded",
+    "reason": "Hindi biopic of choreographer Ganesh Acharya (Dec 11); IMDb not yet rated; Rediff negative (lost in its own dance); Yogi Bolta Hai reviewed (verdict not read); not in local theaters."
+  },
+  {
+    "title": "Mr & Mrs Grey",
+    "outcome": "excluded",
+    "reason": "Hindi thriller (Dec 11); IMDb not yet rated; Rediff negative (predictable)."
+  },
+  {
+    "title": "Nayyi Navelli",
+    "outcome": "excluded",
+    "reason": "Prime Video horror-comedy; IMDb 5.2 (below 6.0)."
+  },
+  {
+    "title": "Vrushakarma",
+    "outcome": "excluded",
+    "reason": "Telugu supernatural thriller at both Cinemarks; IMDb 6.4 on 478 votes; reviews mixed (The Hindu engaging despite weak VFX, Rediff weak climax, Baradwaj Rangan overlong); horror elements."
+  },
+  {
+    "title": "Train",
+    "outcome": "excluded",
+    "reason": "Mysskin's Tamil thriller (Baradwaj Rangan mostly fun, Sudhir Srinivasan); not in local theaters and no US streaming found."
+  },
+  {
+    "title": "Pabbar",
+    "outcome": "excluded",
+    "reason": "Kannada thriller; The Hindu positive; IMDb not yet rated; not local, no US streaming found."
+  },
+  {
+    "title": "Hubballi Hunters",
+    "outcome": "excluded",
+    "reason": "Kannada comedy; IMDb not yet rated; The Hindu mixed."
+  },
+  {
+    "title": "Aaram",
+    "outcome": "excluded",
+    "reason": "Malayalam crime mystery on SonyLIV; IMDb 6.8 on only 70 votes; Deepak Bhurani reviewed (verdict not read)."
+  },
+  {
+    "title": "Orijinal",
+    "outcome": "excluded",
+    "reason": "Malayalam comedy on Lionsgate Play; IMDb 6.4; JustWatch US shows only Amazon rental; review verdict not read."
+  },
+  {
+    "title": "Chaalchitro: The Ekchala Murders",
+    "outcome": "excluded",
+    "reason": "Bengali crime series (Hoichoi/Netflix); IMDb 6.1, borderline; US Hoichoi listing not verified."
+  },
+  {
+    "title": "Pradhama Drishtiya Kuttakkar",
+    "outcome": "excluded",
+    "reason": "JioHotstar only (JioHotstar is not available in the US)."
+  },
+  {
+    "title": "Mookuthi Amman 2",
+    "outcome": "excluded",
+    "reason": "JioHotstar only (not available in the US); reviews negative (Dec 4)."
+  },
+  {
+    "title": "Dalimb",
+    "outcome": "excluded",
+    "reason": "Now IMDb 7.0, but reviews negative (Scroll, The Tribune) and disturbing content (Dec 4 check); FilmXPro video title positive only."
+  },
+  {
+    "title": "O Saathi Re",
+    "outcome": "excluded",
+    "reason": "Netflix; reviews mixed to negative (Shubhra Gupta, Tried & Refused rant, Shan Prasher); excluded Dec 4."
+  },
+  {
+    "title": "Vivant / John Doe / Bouma",
+    "outcome": "excluded",
+    "reason": "Non-Indian Netflix titles in Deepak Bhurani's Hindi-dub reviews; outside the taste brief this week; verdicts not read."
+  },
+  {
+    "title": "Clayface",
+    "outcome": "excluded",
+    "reason": "Horror; heavy-horror rule."
+  },
+  {
+    "title": "Insidious: Out of the Further",
+    "outcome": "excluded",
+    "reason": "Horror; heavy-horror rule."
+  },
+  {
+    "title": "I Play Rocky",
+    "outcome": "excluded",
+    "reason": "Hollywood, PG-13, IMDb 8.2 at both Cinemarks; Common Sense Media 13+ (language, adult-film audition scene), so it fails the 9-year-old check."
+  },
+  {
+    "title": "Ebenezer",
+    "outcome": "excluded",
+    "reason": "Hollywood, PG-13, IMDb 7.2 at Union City; Common Sense Media 12+ (ghosts, jump scares), fails the 9-year-old check."
+  },
+  {
+    "title": "Project Hail Mary",
+    "outcome": "excluded",
+    "reason": "Hollywood, PG-13, IMDb 8.2 at both Cinemarks; Common Sense Media 12+, fails the 9-year-old check."
+  },
+  {
+    "title": "Focker In-Law",
+    "outcome": "excluded",
+    "reason": "Hollywood PG-13 comedy, IMDb 6.3; The Indian Express negative (Nov 27); not a 9-year-old pick."
+  },
+  {
+    "title": "Zero A.D.: The Birth of Christ",
+    "outcome": "excluded",
+    "reason": "Hollywood PG-13, IMDb 6.1 on 465 votes; violent biblical drama; not a 9-year-old pick."
+  },
+  {
+    "title": "Godzilla Minus Zero / Behemoth! / Violent Night 2 / Elsinore / The Odyssey / Above the Below",
+    "outcome": "excluded",
+    "reason": "R-rated Hollywood titles at local theaters."
+  },
+  {
+    "title": "Hexed / Wildwood / Diary of a Wimpy Kid Christmas: The Getaway",
+    "outcome": "excluded",
+    "reason": "Animated, not Inside Out-level (Wimpy Kid also IMDb 5.1 and JioHotstar)."
+  },
+  {
+    "title": "Club Kid / The Weight / In Waves / Pride and Prejudice / Trinity",
+    "outcome": "excluded",
+    "reason": "Hollywood or UK titles reviewed this week; not local theatrical family picks."
+  },
+  {
+    "title": "Scene",
+    "outcome": "excluded",
+    "reason": "Already picked (Nov 13); Yogi Bolta Hai reviewed it Dec 6. No repeats."
+  },
+  {
+    "title": "Ramayana: Rise of a Legend (Part 1)",
+    "outcome": "excluded",
+    "reason": "Already picked (Nov 13, rated 5). Re-verified: still at both Cinemarks; IMDb 8.1; JioHotstar rental with an extended cut from Dec 17 (India platform, not available in the US); Part 2 listed for 2028."
+  },
+  {
+    "title": "Maatrubhumi / Eetha / Yeh Prem Mol Liya / Panchayat (Season 5) / Hunger Games / O.M / Avengers: Doomsday / Dune: Part Three / King / Jumanji: Open World",
+    "outcome": "excluded",
+    "reason": "Existing previews updated in place; not new picks."
+  },
+  {
+    "title": "Love & War",
+    "outcome": "excluded",
+    "reason": "Added as a labeled preview (Jan 21, 2027; trailer only)."
+  },
+  {
+    "title": "Prahaar (Nov 13)",
+    "outcome": "excluded",
+    "reason": "Note: was excluded Nov 13 as not available locally; now on Netflix US, so it qualifies this week."
+  }
+]
