@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-04",
+  "updated": "2026-12-11",
   "method": "Beta-Bernoulli bandit per source, Thompson sampling for exploration; state rebuilt from the prior on every update",
   "prior": {
     "alpha": 2.0,
@@ -36,19 +36,19 @@
       "flavor": "critic",
       "kind": "critic",
       "status": "established",
-      "alpha": 4.0,
+      "alpha": 5.0,
       "beta": 4.0,
-      "n_obs": 4,
+      "n_obs": 5,
       "surfaced": 10,
-      "rated": 4,
-      "stars_sum": 12,
-      "stars_count": 4,
+      "rated": 5,
+      "stars_sum": 17,
+      "stars_count": 5,
       "keeps": 0,
       "discards": 0,
-      "successes": 2.0,
+      "successes": 3.0,
       "failures": 2.0,
-      "mean": 0.5,
-      "avg_stars": 3.0
+      "mean": 0.5556,
+      "avg_stars": 3.4
     },
     "fcg": {
       "name": "Film Critics Guild Reviews (FCG)",
@@ -112,19 +112,19 @@
       "flavor": "critic",
       "kind": "critic",
       "status": "established",
-      "alpha": 2.0,
+      "alpha": 3.0,
       "beta": 2.0,
-      "n_obs": 0,
+      "n_obs": 1,
       "surfaced": 1,
-      "rated": 0,
-      "stars_sum": 0,
-      "stars_count": 0,
+      "rated": 1,
+      "stars_sum": 5,
+      "stars_count": 1,
       "keeps": 0,
       "discards": 0,
-      "successes": 0.0,
+      "successes": 1.0,
       "failures": 0.0,
-      "mean": 0.5,
-      "avg_stars": null
+      "mean": 0.6,
+      "avg_stars": 5.0
     },
     "tried-and-refused": {
       "name": "Tried & Refused Productions",
@@ -229,7 +229,7 @@
       "alpha": 3.0,
       "beta": 2.0,
       "n_obs": 1,
-      "surfaced": 3,
+      "surfaced": 4,
       "rated": 1,
       "stars_sum": 5,
       "stars_count": 1,
@@ -286,7 +286,7 @@
       "alpha": 3.0,
       "beta": 2.0,
       "n_obs": 1,
-      "surfaced": 3,
+      "surfaced": 4,
       "rated": 1,
       "stars_sum": 4,
       "stars_count": 1,
@@ -324,7 +324,7 @@
       "alpha": 2.0,
       "beta": 2.0,
       "n_obs": 0,
-      "surfaced": 4,
+      "surfaced": 5,
       "rated": 0,
       "stars_sum": 0,
       "stars_count": 0,
@@ -343,7 +343,7 @@
       "alpha": 2.0,
       "beta": 2.0,
       "n_obs": 0,
-      "surfaced": 1,
+      "surfaced": 2,
       "rated": 0,
       "stars_sum": 0,
       "stars_count": 0,
@@ -419,7 +419,7 @@
       "alpha": 2.0,
       "beta": 2.0,
       "n_obs": 0,
-      "surfaced": 2,
+      "surfaced": 3,
       "rated": 0,
       "stars_sum": 0,
       "stars_count": 0,
@@ -438,7 +438,7 @@
       "alpha": 3.0,
       "beta": 2.0,
       "n_obs": 1,
-      "surfaced": 2,
+      "surfaced": 3,
       "rated": 1,
       "stars_sum": 5,
       "stars_count": 1,
@@ -511,19 +511,19 @@
       "flavor": "critic",
       "kind": "critic",
       "status": "established",
-      "alpha": 5.0,
+      "alpha": 6.0,
       "beta": 3.0,
-      "n_obs": 4,
-      "surfaced": 10,
-      "rated": 4,
-      "stars_sum": 16,
-      "stars_count": 4,
+      "n_obs": 5,
+      "surfaced": 11,
+      "rated": 5,
+      "stars_sum": 21,
+      "stars_count": 5,
       "keeps": 0,
       "discards": 0,
-      "successes": 3.0,
+      "successes": 4.0,
       "failures": 1.0,
-      "mean": 0.625,
-      "avg_stars": 4.0
+      "mean": 0.6667,
+      "avg_stars": 4.2
     },
     "rediff-movies": {
       "name": "Rediff Movies (Sukanya Verma, others)",
@@ -533,7 +533,7 @@
       "alpha": 2.0,
       "beta": 2.0,
       "n_obs": 0,
-      "surfaced": 3,
+      "surfaced": 4,
       "rated": 0,
       "stars_sum": 0,
       "stars_count": 0,
@@ -552,7 +552,7 @@
       "alpha": 6.5,
       "beta": 2.5,
       "n_obs": 5,
-      "surfaced": 12,
+      "surfaced": 14,
       "rated": 5,
       "stars_sum": 20,
       "stars_count": 5,
@@ -585,25 +585,25 @@
   },
   "flavors": {
     "critic": {
-      "alpha": 7.0,
+      "alpha": 9.0,
       "beta": 4.0,
-      "n_obs": 7,
-      "surfaced": 18,
-      "rated": 7,
-      "stars_sum": 26,
-      "stars_count": 7,
+      "n_obs": 9,
+      "surfaced": 20,
+      "rated": 9,
+      "stars_sum": 36,
+      "stars_count": 9,
       "keeps": 0,
       "discards": 0,
-      "successes": 5.0,
+      "successes": 7.0,
       "failures": 2.0,
-      "mean": 0.6364,
-      "avg_stars": 3.71
+      "mean": 0.6923,
+      "avg_stars": 4.0
     },
     "hindi-youtube": {
       "alpha": 3.0,
       "beta": 2.0,
       "n_obs": 1,
-      "surfaced": 5,
+      "surfaced": 6,
       "rated": 1,
       "stars_sum": 5,
       "stars_count": 1,
@@ -618,7 +618,7 @@
       "alpha": 2.0,
       "beta": 2.0,
       "n_obs": 0,
-      "surfaced": 4,
+      "surfaced": 5,
       "rated": 0,
       "stars_sum": 0,
       "stars_count": 0,
@@ -648,7 +648,7 @@
       "alpha": 6.5,
       "beta": 2.5,
       "n_obs": 5,
-      "surfaced": 13,
+      "surfaced": 16,
       "rated": 5,
       "stars_sum": 20,
       "stars_count": 5,
@@ -821,8 +821,12 @@
       },
       "votes_recorded": "backfill (prior trust 0.50)",
       "score": null,
-      "feedback": null,
-      "reward": null
+      "feedback": {
+        "action": "rate",
+        "rating": 5,
+        "timestamp": "2026-12-10T07:11:53.876Z"
+      },
+      "reward": 1.0
     },
     {
       "id": "very-parivarik",
@@ -1026,8 +1030,12 @@
       },
       "votes_recorded": "backfill (prior trust 0.50)",
       "score": null,
-      "feedback": null,
-      "reward": null
+      "feedback": {
+        "action": "rate",
+        "rating": 5,
+        "timestamp": "2026-12-10T07:11:48.442Z"
+      },
+      "reward": 1.0
     },
     {
       "id": "taskaree",
@@ -1473,8 +1481,6 @@
     },
     {
       "id": "alias-rukmini",
-      "feedback": null,
-      "reward": null,
       "week": "2026-12-04",
       "slot": "exploit",
       "sources": [
@@ -1485,13 +1491,13 @@
         "the-hindu-reviews": 0.7222,
         "filmy-geeks": 0.3
       },
+      "votes_recorded": "rank 2026-12-04",
       "score": 0.773,
-      "votes_recorded": "rank 2026-12-04"
+      "feedback": null,
+      "reward": null
     },
     {
       "id": "kadaisi-vivasayi",
-      "feedback": null,
-      "reward": null,
       "week": "2026-12-04",
       "slot": "explore",
       "sources": [
@@ -1500,42 +1506,159 @@
       "votes": {
         "thyview": 0.5
       },
-      "score": 0.6546,
       "votes_recorded": "rank 2026-12-04",
-      "slot_note": "Manual: tool ranked both source-backed titles into exploit; rule needs 1-2 explore, so the title backed only by a new, unrated source (THYVIEW) is the explore pick."
+      "score": 0.6546,
+      "feedback": null,
+      "reward": null
     },
     {
       "id": "sapne-vs-everyone",
-      "feedback": null,
-      "reward": null,
       "week": "2026-12-04",
       "slot": "exploit",
       "sources": [],
       "votes": {},
+      "votes_recorded": "rank 2026-12-04",
       "score": 0.55,
-      "votes_recorded": "rank 2026-12-04"
-    },
-    {
-      "id": "hostel-daze",
-      "feedback": null,
-      "reward": null,
-      "week": "2026-12-04",
-      "slot": "exploit",
-      "sources": [],
-      "votes": {},
-      "score": 0.516,
-      "votes_recorded": "rank 2026-12-04"
+      "feedback": {
+        "action": "rate",
+        "rating": 4,
+        "timestamp": "2026-12-10T07:15:18.226Z"
+      },
+      "reward": 1.0
     },
     {
       "id": "cubicles",
-      "feedback": null,
-      "reward": null,
       "week": "2026-12-04",
       "slot": "exploit",
       "sources": [],
       "votes": {},
+      "votes_recorded": "rank 2026-12-04",
       "score": 0.4967,
-      "votes_recorded": "rank 2026-12-04"
+      "feedback": null,
+      "reward": null
+    },
+    {
+      "id": "hostel-daze",
+      "week": "2026-12-04",
+      "slot": "exploit",
+      "sources": [],
+      "votes": {},
+      "votes_recorded": "rank 2026-12-04",
+      "score": 0.516,
+      "feedback": null,
+      "reward": null
+    },
+    {
+      "id": "eetha",
+      "week": "2026-12-04",
+      "slot": null,
+      "sources": [],
+      "votes": {},
+      "votes_recorded": "backfill (prior trust 0.50)",
+      "score": null,
+      "feedback": null,
+      "reward": null
+    },
+    {
+      "id": "jumanji-open-world",
+      "week": "2026-12-04",
+      "slot": null,
+      "sources": [],
+      "votes": {},
+      "votes_recorded": "backfill (prior trust 0.50)",
+      "score": null,
+      "feedback": null,
+      "reward": null
+    },
+    {
+      "id": "makkal-kaavalan",
+      "week": "2026-12-11",
+      "slot": "exploit",
+      "sources": [
+        "baradwaj-rangan",
+        "the-hindu-reviews",
+        "sudhir-srinivasan"
+      ],
+      "votes": {
+        "the-hindu-reviews": 0.7222,
+        "baradwaj-rangan": 0.3,
+        "sudhir-srinivasan": 0.125
+      },
+      "votes_recorded": "rank 2026-12-11",
+      "score": 0.8071,
+      "feedback": null,
+      "reward": null
+    },
+    {
+      "id": "ankhon-dekhi",
+      "week": "2026-12-11",
+      "slot": "exploit",
+      "sources": [
+        "indian-express-reviews"
+      ],
+      "votes": {
+        "indian-express-reviews": 0.6667
+      },
+      "votes_recorded": "rank 2026-12-11",
+      "score": 0.6956,
+      "feedback": null,
+      "reward": null
+    },
+    {
+      "id": "khosla-ka-ghosla",
+      "week": "2026-12-11",
+      "slot": "explore",
+      "sources": [
+        "rediff-movies"
+      ],
+      "votes": {
+        "rediff-movies": 0.5
+      },
+      "votes_recorded": "rank 2026-12-11",
+      "score": 0.6723,
+      "feedback": null,
+      "reward": null
+    },
+    {
+      "id": "summer-holidays-2026",
+      "week": "2026-12-11",
+      "slot": "explore",
+      "sources": [
+        "deepak-bhurani"
+      ],
+      "votes": {
+        "deepak-bhurani": 0.5
+      },
+      "votes_recorded": "rank 2026-12-11",
+      "score": 0.6612,
+      "feedback": null,
+      "reward": null
+    },
+    {
+      "id": "prahaar-ujjwal-nikam",
+      "week": "2026-12-11",
+      "slot": "exploit",
+      "sources": [
+        "yogi-bolta-hai"
+      ],
+      "votes": {
+        "yogi-bolta-hai": 0.6
+      },
+      "votes_recorded": "rank 2026-12-11",
+      "score": 0.6815,
+      "feedback": null,
+      "reward": null
+    },
+    {
+      "id": "love-and-war-2027",
+      "week": "2026-12-11",
+      "slot": null,
+      "sources": [],
+      "votes": {},
+      "votes_recorded": "backfill (prior trust 0.50)",
+      "score": null,
+      "feedback": null,
+      "reward": null
     }
   ],
   "unmapped_endorsers": {

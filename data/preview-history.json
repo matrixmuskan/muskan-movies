@@ -34,7 +34,15 @@
         "checked": "2026-12-04",
         "status": "released",
         "note": "IMDb 7.4 (about 54K votes); still at both Cinemarks.",
-        "where": "In theaters: Cinemark Pacific Commons (Fremont, incl. XD) and Cinemark Union Landing (Union City, incl. XD and D-BOX) (BigScreen, Dec 4)"
+        "where": "In theaters: Cinemark Pacific Commons (Fremont, incl. XD) and Cinemark Union Landing (Union City, incl. XD and D-BOX) (BigScreen, Dec 4)",
+        "superseded_by": 5
+      },
+      {
+        "version": 5,
+        "checked": "2026-12-11",
+        "status": "released",
+        "note": "IMDb 7.4 unchanged; both Cinemarks.",
+        "where": "In theaters: Cinemark Pacific Commons (Fremont, incl. XD) and Cinemark Union Landing (Union City, incl. XD and D-BOX) (BigScreen, Dec 11)"
       }
     ]
   },
@@ -73,7 +81,15 @@
         "checked": "2026-12-04",
         "status": "released",
         "note": "IMDb 8.7 (about 14K votes); no longer in local theaters.",
-        "where": "No longer in Fremont or Union City theaters (BigScreen, Dec 4). Streaming date not announced."
+        "where": "No longer in Fremont or Union City theaters (BigScreen, Dec 4). Streaming date not announced.",
+        "superseded_by": 5
+      },
+      {
+        "version": 5,
+        "checked": "2026-12-11",
+        "status": "released",
+        "note": "No change: IMDb 8.7; not local.",
+        "where": "No longer in Fremont or Union City theaters (BigScreen, Dec 11). Streaming date not announced."
       }
     ]
   },
@@ -81,7 +97,7 @@
     "id": "maatrubhumi",
     "title": "Maatrubhumi",
     "release_date": "2026-12-04",
-    "imdb": "not yet rated",
+    "imdb": "8.4",
     "versions": [
       {
         "version": 1,
@@ -112,7 +128,15 @@
         "checked": "2026-12-04",
         "status": "released",
         "note": "Released Dec 4; not yet rated; reviews mostly negative (Taran Adarsh 1.5/5, Rahul Desai, The Indian Express, Rediff, Yogi Bolta Hai 2/5, Deepak Bhurani 3.5/10); The Hindu kinder.",
-        "where": "In theaters now: Cinemark Pacific Commons (Fremont) 11:05a, 2:50, 6:30, 10:10 and Cinemark Union Landing (Union City) 10:40a, 2:20, 6:00, 9:40; Hindi with English subtitles (BigScreen, Dec 4)"
+        "where": "In theaters now: Cinemark Pacific Commons (Fremont) 11:05a, 2:50, 6:30, 10:10 and Cinemark Union Landing (Union City) 10:40a, 2:20, 6:00, 9:40; Hindi with English subtitles (BigScreen, Dec 4)",
+        "superseded_by": 5
+      },
+      {
+        "version": 5,
+        "checked": "2026-12-11",
+        "status": "released",
+        "note": "IMDb 8.4 (about 19.6K votes) despite mostly negative critics; left both local Cinemarks.",
+        "where": "No longer at Cinemark Pacific Commons (Fremont) or Cinemark Union Landing (Union City) (BigScreen, Dec 11). Streaming date not announced."
       }
     ]
   },
@@ -151,7 +175,15 @@
         "checked": "2026-12-04",
         "status": "preview",
         "note": "No change: US Dec 18; no reviews yet.",
-        "where": "In theaters Dec 18. US tickets on sale at Cinemark and Fandango since August; Fremont and Union City showtimes not verified yet (checked Nov 20)."
+        "where": "In theaters Dec 18. US tickets on sale at Cinemark and Fandango since August; Fremont and Union City showtimes not verified yet (checked Nov 20).",
+        "superseded_by": 5
+      },
+      {
+        "version": 5,
+        "checked": "2026-12-11",
+        "status": "preview",
+        "note": "Dec 18; tickets on sale at both local Cinemarks; no reviews yet.",
+        "where": "In theaters Dec 18. Tickets on sale for Dec 18 at Cinemark Pacific Commons (Fremont) and Cinemark Union Landing (Union City), incl. XD (BigScreen, checked Dec 11); some Union City shows almost sold out."
       }
     ]
   },
@@ -190,7 +222,15 @@
         "checked": "2026-12-04",
         "status": "preview",
         "note": "US Dec 18; Sucharita Tyagi (X, Dec 3): least favorite Dune film; Rotten Tomatoes shows no reviews yet.",
-        "where": "In theaters Dec 18. Cinemark XD and IMAX premium tickets on sale since August; Fremont and Union City showtimes not verified yet (checked Nov 20)."
+        "where": "In theaters Dec 18. Cinemark XD and IMAX premium tickets on sale since August; Fremont and Union City showtimes not verified yet (checked Nov 20).",
+        "superseded_by": 5
+      },
+      {
+        "version": 5,
+        "checked": "2026-12-11",
+        "status": "preview",
+        "note": "Reviews out: RT 78% Certified Fresh; Sucharita Tyagi negative; local tickets on sale.",
+        "where": "In theaters Dec 18. Tickets on sale for Dec 18 at Cinemark Pacific Commons (Fremont) and Cinemark Union Landing (Union City), incl. XD (BigScreen, checked Dec 11)."
       }
     ]
   },
@@ -198,7 +238,7 @@
     "id": "yeh-prem-mol-liya",
     "title": "Yeh Prem Mol Liya",
     "release_date": "2026-11-27",
-    "imdb": "8.0",
+    "imdb": "7.8",
     "versions": [
       {
         "version": 1,
@@ -221,7 +261,15 @@
         "checked": "2026-12-04",
         "status": "released",
         "note": "Now rated: IMDb 8.0 (about 9.5K votes); week 2 at both Cinemarks.",
-        "where": "In theaters now: Cinemark Pacific Commons (Fremont) 4:00, 7:45, 10:00 and Cinemark Union Landing (Union City) 2:05, 5:55, 9:45; Hindi with English subtitles (BigScreen, Dec 4)"
+        "where": "In theaters now: Cinemark Pacific Commons (Fremont) 4:00, 7:45, 10:00 and Cinemark Union Landing (Union City) 2:05, 5:55, 9:45; Hindi with English subtitles (BigScreen, Dec 4)",
+        "superseded_by": 4
+      },
+      {
+        "version": 4,
+        "checked": "2026-12-11",
+        "status": "released",
+        "note": "IMDb 7.8 (from 8.0); Union City only.",
+        "where": "In theaters: Cinemark Union Landing (Union City) 5:10, 9:00; Hindi with English subtitles (BigScreen, Dec 11). No longer at Fremont."
       }
     ]
   },
@@ -244,6 +292,14 @@
         "checked": "2026-12-04",
         "status": "released",
         "note": "Released Dec 3; reviews mostly warm (Rahul Desai, Rediff, ABHI KA REVIEW 7.5/10, Suraj Kumar 3.5/5, Yogi Bolta Hai 3.5/5); The Hindu and Deepak Bhurani lukewarm.",
+        "where": "Prime Video (US), all 8 episodes from Dec 3",
+        "superseded_by": 3
+      },
+      {
+        "version": 3,
+        "checked": "2026-12-11",
+        "status": "released",
+        "note": "No change.",
         "where": "Prime Video (US), all 8 episodes from Dec 3"
       }
     ]
@@ -267,7 +323,15 @@
         "checked": "2026-12-04",
         "status": "preview",
         "note": "Still Dec 24; no official trailer (Dec 14 reported by Variety India, unconfirmed).",
-        "where": "In theaters Dec 24 (worldwide). Local showtimes not listed yet (checked Dec 4)."
+        "where": "In theaters Dec 24 (worldwide). Local showtimes not listed yet (checked Dec 4).",
+        "superseded_by": 3
+      },
+      {
+        "version": 3,
+        "checked": "2026-12-11",
+        "status": "preview",
+        "note": "Still Dec 24; trailer reported for Dec 14, unconfirmed.",
+        "where": "In theaters Dec 24 (worldwide). Local showtimes not listed yet (checked Dec 11)."
       }
     ]
   },
@@ -275,14 +339,22 @@
     "id": "eetha",
     "title": "Eetha",
     "release_date": "2026-12-04",
-    "imdb": "not yet rated",
+    "imdb": "8.9",
     "versions": [
       {
         "version": 1,
         "checked": "2026-12-04",
         "status": "released",
         "note": "New entry: major Hindi release out Dec 4; not yet rated; reviews split; Union City only.",
-        "where": "In theaters now: Cinemark Union Landing (Union City) 1:35, 5:15, 8:55; Hindi with English subtitles (BigScreen, Dec 4). Not listed at Fremont."
+        "where": "In theaters now: Cinemark Union Landing (Union City) 1:35, 5:15, 8:55; Hindi with English subtitles (BigScreen, Dec 4). Not listed at Fremont.",
+        "superseded_by": 2
+      },
+      {
+        "version": 2,
+        "checked": "2026-12-11",
+        "status": "released",
+        "note": "IMDb 8.9 (about 5.7K votes); week 2 at Union City only.",
+        "where": "In theaters: Cinemark Union Landing (Union City) 11:05a, 2:55, 6:45; Hindi with English subtitles (BigScreen, Dec 11). Not listed at Fremont."
       }
     ]
   },
@@ -297,7 +369,30 @@
         "checked": "2026-12-04",
         "status": "preview",
         "note": "New preview: US Dec 25, PG-13; official Sony trailer.",
-        "where": "In theaters Dec 25 (US, Sony). Local showtimes not listed yet (checked Dec 4)."
+        "where": "In theaters Dec 25 (US, Sony). Local showtimes not listed yet (checked Dec 4).",
+        "superseded_by": 2
+      },
+      {
+        "version": 2,
+        "checked": "2026-12-11",
+        "status": "preview",
+        "note": "Dec 25; Samay Raina voices Kevin Hart's role in Hindi.",
+        "where": "In theaters Dec 25 (US, Sony). Local showtimes not listed yet (checked Dec 11)."
+      }
+    ]
+  },
+  {
+    "id": "love-and-war-2027",
+    "title": "Love & War",
+    "release_date": "2027-01-21",
+    "imdb": "not yet rated",
+    "versions": [
+      {
+        "version": 1,
+        "checked": "2026-12-11",
+        "status": "preview",
+        "note": "New preview: Jan 21, 2027; trailer out Dec 10.",
+        "where": "In theaters Jan 21, 2027. Local showtimes not listed yet (checked Dec 11)."
       }
     ]
   }

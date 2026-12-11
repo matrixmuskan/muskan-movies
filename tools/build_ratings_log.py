@@ -81,6 +81,18 @@ NOTES = {
         ["animation (family)", "comedy", "English (Hollywood)"],
         "No cartoons: even a well-reviewed family animation was discarded.",
     ),
+    "mirzapur-the-movie": (
+        ["crime", "action", "drama", "gangster violence", "Excel Entertainment Prime shows"],
+        "Excel's big-screen Mirzapur got 5 stars: Excel crime franchises land even with critics split; gangster violence is fine inside a world he already loves.",
+    ),
+    "ghar-waapsi": (
+        ["comedy", "drama", "slice-of-life", "father-daughter/family warmth", "TVF production"],
+        "A TVF small-town family show (laid-off son moves home) got 5 stars: Gullak-style family warmth is a reliable lane.",
+    ),
+    "sapne-vs-everyone": (
+        ["drama", "slice-of-life", "comedy", "TVF production"],
+        "An older TVF strugglers drama got 4 stars with no listed-source review: older TVF titles keep paying off on taste alone.",
+    ),
 }
 
 

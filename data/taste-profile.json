@@ -31,7 +31,7 @@
     "kid_safe_default": "conservative (false unless family/PG)"
   },
   "language_weights": {
-    "Hindi": 1.0,
+    "Hindi": 1,
     "Tamil (Hindi dub)": 0.75,
     "Telugu (Hindi dub)": 0.75,
     "Malayalam (Hindi dub)": 0.79,
@@ -40,17 +40,17 @@
     "Other": 0.1
   },
   "genre_weights": {
-    "comedy": 0.99,
+    "comedy": 1,
     "thriller": 0.93,
     "suspense/mystery": 0.89,
-    "crime": 0.96,
-    "slice-of-life": 1.0,
-    "drama": 0.75,
+    "crime": 1,
+    "slice-of-life": 1,
+    "drama": 0.95,
     "courtroom/legal": 0.8,
     "biopic": 0.56,
     "family/kids": 0.75,
     "animation (family)": 0.4,
-    "action": 0.53,
+    "action": 0.61,
     "romance": 0.35,
     "mythology/epic": 0.58,
     "horror-comedy": 0.3,
@@ -64,15 +64,15 @@
     "legal/courtroom": 0.8,
     "victim-side justice": 0.8,
     "stories with kids": 0.8,
-    "father-daughter/family warmth": 0.78,
+    "father-daughter/family warmth": 0.86,
     "cop/investigation": 0.82,
-    "gangster violence": 0.45,
-    "Excel Entertainment Prime shows": 0.8,
-    "TVF production": 1.0
+    "gangster violence": 0.53,
+    "Excel Entertainment Prime shows": 0.88,
+    "TVF production": 1
   },
   "producer_weights": {
-    "TVF": 1.0,
-    "Excel Entertainment": 0.8,
+    "TVF": 1,
+    "Excel Entertainment": 0.88,
     "Posham Pa Pictures": 0.65,
     "Rajkumar Hirani Films": 0.73
   },
@@ -91,7 +91,10 @@
     "Family Kirana Store (Season 3)",
     "Ramayana: Part 1",
     "Saas Bahu Achaar Pvt. Ltd.",
-    "Sookshmadarshini"
+    "Sookshmadarshini",
+    "Mirzapur: The Movie",
+    "Ghar Waapsi",
+    "Sapne Vs Everyone"
   ],
   "disliked_examples": [
     "heavy horror (any)",
@@ -102,11 +105,11 @@
     "Sumo Didi"
   ],
   "reviewer_trust_weights": {
-    "Rahul Desai (The Hollywood Reporter India critic)": 0.46,
+    "Rahul Desai (The Hollywood Reporter India critic)": 0.54,
     "Film Critics Guild Reviews (FCG)": 0.5,
     "Sucharita Tyagi": 0.5,
     "ABHI KA REVIEW": 0.58,
-    "Shubhra Gupta (The Indian Express / SCREEN)": 0.58,
+    "Shubhra Gupta (The Indian Express / SCREEN)": 0.66,
     "Tried & Refused Productions": 0.58,
     "Suraj Kumar Review": 0.58,
     "The Indian Web Series (Dharmil Mehta)": 0.5,
@@ -118,7 +121,7 @@
     "Baradwaj Rangan (Galatta Plus)": 0.54,
     "Taran Adarsh": 0.5,
     "Film Critics Guild Reviews": 0.5,
-    "The Indian Express - Movie Reviews": 0.66,
+    "The Indian Express - Movie Reviews": 0.74,
     "Rediff Movies (Sukanya Verma, others)": 0.5,
     "The Hindu - Reviews": 0.62,
     "The Hollywood Reporter India - Reviews": 0.54
@@ -162,7 +165,10 @@
     "Last Man in Tower",
     "Sumo Didi",
     "Saas Bahu Achaar Pvt. Ltd.",
-    "Sookshmadarshini"
+    "Sookshmadarshini",
+    "Mirzapur: The Movie",
+    "Ghar Waapsi",
+    "Sapne Vs Everyone"
   ],
   "seen_or_rejected": [
     "Adarsh Baal Vidyalaya",
@@ -291,8 +297,29 @@
       "stars": 4,
       "delta": 0.04,
       "date": "2026-11-23"
+    },
+    {
+      "id": "mirzapur-the-movie",
+      "action": "rate",
+      "stars": 5,
+      "delta": 0.08,
+      "date": "2026-12-10"
+    },
+    {
+      "id": "ghar-waapsi",
+      "action": "rate",
+      "stars": 5,
+      "delta": 0.08,
+      "date": "2026-12-10"
+    },
+    {
+      "id": "sapne-vs-everyone",
+      "action": "rate",
+      "stars": 4,
+      "delta": 0.04,
+      "date": "2026-12-10"
     }
   ],
-  "updated": "2026-11-27",
-  "last_build_note": "2026-11-27: feedback since 2026-11-20 (7 new taps): Pritam and Pedro 5 stars (+0.08); Family Kirana Store (Season 3) 5 stars (+0.08); Ramayana: Part 1 5 stars (+0.08); Last Man in Tower 3 stars (0.0); Sumo Didi 2 stars (-0.04); Saas Bahu Achaar Pvt. Ltd. 5 stars (+0.08); Sookshmadarshini 4 stars (+0.04). Deltas follow update_rules (rating: (stars-3)*0.04 to the title tags, language and listed reviewers). Source trust itself lives in data/source-scores.json."
+  "updated": "2026-12-11",
+  "last_build_note": "2026-12-11 weekly build: applied 3 new ratings (Mirzapur: The Movie 5, Ghar Waapsi 5, Sapne Vs Everyone 4)."
 }

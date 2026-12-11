@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-27",
+  "updated": "2026-12-11",
   "source": "matrixmuskan/muskan-movies-feedback/feedback/",
   "rules": {
     "loved": "4-5 stars or keep",
@@ -8,6 +8,65 @@
     "disliked": "1-2 stars or discard"
   },
   "loved": [
+    {
+      "title": "Sapne Vs Everyone",
+      "id": "sapne-vs-everyone",
+      "type": "series",
+      "language": "Hindi",
+      "genres": [
+        "drama",
+        "slice-of-life",
+        "comedy",
+        "TVF production"
+      ],
+      "action": "rate",
+      "stars": 4,
+      "date": "2026-12-10T07:15:18.226Z",
+      "endorsers": [],
+      "lesson": "An older TVF strugglers drama got 4 stars with no listed-source review: older TVF titles keep paying off on taste alone."
+    },
+    {
+      "title": "Ghar Waapsi",
+      "id": "ghar-waapsi",
+      "type": "series",
+      "language": "Hindi",
+      "genres": [
+        "comedy",
+        "drama",
+        "slice-of-life",
+        "father-daughter/family warmth",
+        "TVF production"
+      ],
+      "action": "rate",
+      "stars": 5,
+      "date": "2026-12-10T07:11:53.876Z",
+      "endorsers": [
+        "Arushi Jain (The Indian Express)"
+      ],
+      "lesson": "A TVF small-town family show (laid-off son moves home) got 5 stars: Gullak-style family warmth is a reliable lane."
+    },
+    {
+      "title": "Mirzapur: The Movie",
+      "id": "mirzapur-the-movie",
+      "type": "movie",
+      "language": "Hindi",
+      "genres": [
+        "crime",
+        "action",
+        "drama",
+        "gangster violence",
+        "Excel Entertainment Prime shows"
+      ],
+      "action": "rate",
+      "stars": 5,
+      "date": "2026-12-10T07:11:48.442Z",
+      "endorsers": [
+        "Shubhra Gupta",
+        "Rahul Desai",
+        "Devesh Sharma (Filmfare)"
+      ],
+      "lesson": "Excel's big-screen Mirzapur got 5 stars: Excel crime franchises land even with critics split; gangster violence is fine inside a world he already loves."
+    },
     {
       "title": "Sookshmadarshini",
       "id": "sookshmadarshini",
