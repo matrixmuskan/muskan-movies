@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-18",
   "method": "Beta-Bernoulli bandit per source, Thompson sampling for exploration; state rebuilt from the prior on every update",
   "prior": {
     "alpha": 2.0,
@@ -514,7 +514,7 @@
       "alpha": 6.0,
       "beta": 3.0,
       "n_obs": 5,
-      "surfaced": 11,
+      "surfaced": 14,
       "rated": 5,
       "stars_sum": 21,
       "stars_count": 5,
@@ -533,7 +533,7 @@
       "alpha": 2.0,
       "beta": 2.0,
       "n_obs": 0,
-      "surfaced": 4,
+      "surfaced": 9,
       "rated": 0,
       "stars_sum": 0,
       "stars_count": 0,
@@ -552,7 +552,7 @@
       "alpha": 6.5,
       "beta": 2.5,
       "n_obs": 5,
-      "surfaced": 14,
+      "surfaced": 18,
       "rated": 5,
       "stars_sum": 20,
       "stars_count": 5,
@@ -571,7 +571,7 @@
       "alpha": 3.5,
       "beta": 2.5,
       "n_obs": 2,
-      "surfaced": 2,
+      "surfaced": 3,
       "rated": 2,
       "stars_sum": 7,
       "stars_count": 2,
@@ -588,7 +588,7 @@
       "alpha": 9.0,
       "beta": 4.0,
       "n_obs": 9,
-      "surfaced": 20,
+      "surfaced": 25,
       "rated": 9,
       "stars_sum": 36,
       "stars_count": 9,
@@ -648,7 +648,7 @@
       "alpha": 6.5,
       "beta": 2.5,
       "n_obs": 5,
-      "surfaced": 16,
+      "surfaced": 20,
       "rated": 5,
       "stars_sum": 20,
       "stars_count": 5,
@@ -1652,6 +1652,108 @@
     {
       "id": "love-and-war-2027",
       "week": "2026-12-11",
+      "slot": null,
+      "sources": [],
+      "votes": {},
+      "votes_recorded": "backfill (prior trust 0.50)",
+      "score": null,
+      "feedback": null,
+      "reward": null
+    },
+    {
+      "id": "freedom-at-midnight-season-2",
+      "week": "2026-12-18",
+      "slot": "exploit",
+      "sources": [
+        "the-hindu-reviews",
+        "thr-india-reviews",
+        "rediff-movies"
+      ],
+      "votes": {
+        "the-hindu-reviews": 0.7222,
+        "thr-india-reviews": 0.5833,
+        "rediff-movies": 0.25
+      },
+      "votes_recorded": "rank 2026-12-18",
+      "score": 0.8478,
+      "feedback": null,
+      "reward": null
+    },
+    {
+      "id": "made-in-india-a-titan-story",
+      "week": "2026-12-18",
+      "slot": "exploit",
+      "sources": [
+        "the-hindu-reviews",
+        "indian-express-reviews",
+        "rediff-movies"
+      ],
+      "votes": {
+        "the-hindu-reviews": 0.7222,
+        "indian-express-reviews": 0.6667,
+        "rediff-movies": 0.25
+      },
+      "votes_recorded": "rank 2026-12-18",
+      "score": 0.8435,
+      "feedback": null,
+      "reward": null
+    },
+    {
+      "id": "operation-safed-sagar",
+      "week": "2026-12-18",
+      "slot": "exploit",
+      "sources": [
+        "indian-express-reviews",
+        "the-hindu-reviews",
+        "rediff-movies"
+      ],
+      "votes": {
+        "indian-express-reviews": 0.6667,
+        "rediff-movies": 0.25,
+        "the-hindu-reviews": 0.7222
+      },
+      "votes_recorded": "rank 2026-12-18",
+      "score": 0.8414,
+      "feedback": null,
+      "reward": null
+    },
+    {
+      "id": "badhaai-ho",
+      "week": "2026-12-18",
+      "slot": "explore",
+      "sources": [
+        "the-hindu-reviews",
+        "rediff-movies"
+      ],
+      "votes": {
+        "the-hindu-reviews": 0.7222,
+        "rediff-movies": 0.5
+      },
+      "votes_recorded": "rank 2026-12-18",
+      "score": 0.8067,
+      "feedback": null,
+      "reward": null
+    },
+    {
+      "id": "hazaaron-khwaishein-aisi",
+      "week": "2026-12-18",
+      "slot": "explore",
+      "sources": [
+        "indian-express-reviews",
+        "rediff-movies"
+      ],
+      "votes": {
+        "indian-express-reviews": 0.6667,
+        "rediff-movies": 0.25
+      },
+      "votes_recorded": "rank 2026-12-18",
+      "score": 0.7299,
+      "feedback": null,
+      "reward": null
+    },
+    {
+      "id": "golmaal-5",
+      "week": "2026-12-18",
       "slot": null,
       "sources": [],
       "votes": {},
