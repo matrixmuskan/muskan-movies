@@ -1,0 +1,370 @@
+[
+  {
+    "id": "freedom-at-midnight-season-2",
+    "title": "Freedom at Midnight (Season 2)",
+    "year": 2026,
+    "type": "series",
+    "language": "Hindi",
+    "imdb_id": "tt28102595",
+    "imdb_rating": 8.4,
+    "imdb_votes": 3501,
+    "where_to_watch": "Sony LIV (US via sonyliv.com / YouTube Primetime Channels)",
+    "in_local_theater": false,
+    "endorsements": [
+      {
+        "name": "The Hindu",
+        "source_id": "the-hindu-reviews",
+        "url": "https://www.thehindu.com/entertainment/movies/freedom-at-midnight-season-2-review-nikkhil-advani-hits-the-sweet-spot-between-text-and-context/article70490313.ece",
+        "verdict": "positive review"
+      },
+      {
+        "name": "The Hollywood Reporter India",
+        "source_id": "thr-india-reviews",
+        "url": "https://www.hollywoodreporterindia.com/reviews/streaming/freedom-at-midnight-season-2-series-review-the-historical-drama-we-deserve-and-need",
+        "verdict": "positive review"
+      },
+      {
+        "name": "Rediff",
+        "source_id": "rediff-movies",
+        "url": "https://www.rediff.com/movies/special/10-best-indian-ott-shows-of-2026/20261218.htm",
+        "verdict": "praised in 10 Best OTT Shows of 2026 (Dec 18)"
+      }
+    ],
+    "outcome": "selected",
+    "slot": "exploit",
+    "score": 0.8478
+  },
+  {
+    "id": "made-in-india-a-titan-story",
+    "title": "Made in India: A Titan Story",
+    "year": 2026,
+    "type": "series",
+    "language": "Hindi",
+    "imdb_id": "tt35674465",
+    "imdb_rating": 8.5,
+    "imdb_votes": 14077,
+    "where_to_watch": "Prime Video (US; Amazon MX Player in India)",
+    "in_local_theater": false,
+    "endorsements": [
+      {
+        "name": "The Hindu",
+        "source_id": "the-hindu-reviews",
+        "url": "https://www.thehindu.com/entertainment/movies/made-in-india-a-titan-story-series-review-jim-sarbh-naseeruddin-shah-bring-to-life-an-illuminating-period-drama/article71060849.ece",
+        "verdict": "positive review"
+      },
+      {
+        "name": "The Indian Express",
+        "source_id": "indian-express-reviews",
+        "url": "https://indianexpress.com/article/entertainment/web-series/made-in-india-a-titan-story-review-jim-sarbh-naseeruddin-shah-front-comfort-watch-about-the-making-of-a-watch-10721898/",
+        "verdict": "positive review"
+      },
+      {
+        "name": "Rediff",
+        "source_id": "rediff-movies",
+        "url": "https://www.rediff.com/movies/special/10-best-indian-ott-shows-of-2026/20261218.htm",
+        "verdict": "10 Best OTT Shows of 2026 (Dec 18)"
+      }
+    ],
+    "outcome": "selected",
+    "slot": "exploit",
+    "score": 0.8435
+  },
+  {
+    "id": "operation-safed-sagar",
+    "title": "Operation Safed Sagar",
+    "year": 2026,
+    "type": "series",
+    "language": "Hindi",
+    "imdb_id": "tt36643714",
+    "imdb_rating": 8.5,
+    "imdb_votes": 8500,
+    "where_to_watch": "Netflix (US)",
+    "in_local_theater": false,
+    "endorsements": [
+      {
+        "name": "The Indian Express",
+        "source_id": "indian-express-reviews",
+        "url": "https://indianexpress.com/article/entertainment/web-series/operation-safed-sagar-review-netflix-series-soars-zero-jingoism-perfect-i-day-watch-10821953/",
+        "verdict": "positive review (3.5/5)"
+      },
+      {
+        "name": "The Hindu",
+        "source_id": "the-hindu-reviews",
+        "url": "https://www.thehindu.com/entertainment/movies/operation-safed-sagar-series-review-siddharth-jimmy-lend-heart-to-a-racy-wartime-drama-netflix-kargil-war/article71313539.ece",
+        "verdict": "positive review"
+      },
+      {
+        "name": "Rediff",
+        "source_id": "rediff-movies",
+        "url": "https://www.rediff.com/movies/special/10-best-indian-ott-shows-of-2026/20261218.htm",
+        "verdict": "10 Best OTT Shows of 2026 (Dec 18)"
+      }
+    ],
+    "outcome": "selected",
+    "slot": "exploit",
+    "score": 0.8414
+  },
+  {
+    "id": "badhaai-ho",
+    "title": "Badhaai Ho",
+    "year": 2018,
+    "type": "movie",
+    "language": "Hindi",
+    "imdb_id": "tt7725596",
+    "imdb_rating": 7.9,
+    "imdb_votes": 41508,
+    "where_to_watch": "Hulu (US)",
+    "in_local_theater": false,
+    "endorsements": [
+      {
+        "name": "The Hindu",
+        "source_id": "the-hindu-reviews",
+        "url": "https://www.thehindu.com/entertainment/reviews/badhaai-ho-review-in-the-family-way/article25257600.ece",
+        "verdict": "positive review"
+      },
+      {
+        "name": "Rediff",
+        "source_id": "rediff-movies",
+        "url": "https://www.rediff.com/movies/review/review-badhai-ho-is-entertaining/20181018.htm",
+        "verdict": "positive review"
+      }
+    ],
+    "outcome": "selected",
+    "slot": "explore",
+    "score": 0.8067
+  },
+  {
+    "id": "hazaaron-khwaishein-aisi",
+    "title": "Hazaaron Khwaishein Aisi",
+    "year": 2005,
+    "type": "movie",
+    "language": "Hindi",
+    "imdb_id": "tt0411469",
+    "imdb_rating": 7.9,
+    "imdb_votes": 5695,
+    "where_to_watch": "Free with ads in the US on Tubi, Plex, The Roku Channel, and Fawesome",
+    "in_local_theater": false,
+    "endorsements": [
+      {
+        "name": "Shubhra Gupta (The Indian Express)",
+        "source_id": "indian-express-reviews",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/hazaaron-khwaishein-aisi-turns-20-one-of-the-best-campus-movies-this-one-is-for-the-ages-9959034/",
+        "verdict": "positive retrospective"
+      },
+      {
+        "name": "Rediff (Sukanya Verma)",
+        "source_id": "rediff-movies",
+        "url": "https://www.rediff.com/movies/review/hazaaron/20050415.htm",
+        "verdict": "positive review"
+      }
+    ],
+    "outcome": "selected",
+    "slot": "explore",
+    "score": 0.7299
+  },
+  {
+    "id": "chillar-party",
+    "title": "Chillar Party",
+    "year": 2011,
+    "type": "movie",
+    "language": "Hindi",
+    "imdb_id": "tt1841542",
+    "imdb_rating": 7.5,
+    "imdb_votes": 9665,
+    "where_to_watch": "YouTube (free official Star Studios Premiere channel, US verified)",
+    "outcome": "excluded",
+    "exclusion_reason": "Ranked below the 5 selected titles by tools/score_sources.py (single source Rediff vs 2-3 sources on top 5); strong kid-safe reserve for a future week."
+  },
+  {
+    "id": "kohrra-season-2",
+    "title": "Kohrra (Season 2)",
+    "year": 2026,
+    "type": "series",
+    "language": "Hindi",
+    "imdb_id": "tt27853283",
+    "imdb_rating": 7.5,
+    "imdb_votes": 12816,
+    "where_to_watch": "Netflix (US)",
+    "outcome": "excluded",
+    "exclusion_reason": "Ranked below Made in India and Operation Safed Sagar for the 2 Netflix/Prime slots; Indian Express was mixed (2.5/5)."
+  },
+  {
+    "id": "chor-nikal-ke-bhaga-2",
+    "title": "Chor Nikal Ke Bhaga 2",
+    "year": 2026,
+    "type": "movie",
+    "language": "Hindi",
+    "imdb_id": "tt38354266",
+    "imdb_rating": 6.1,
+    "imdb_votes": 428,
+    "where_to_watch": "Netflix (US)",
+    "outcome": "excluded",
+    "exclusion_reason": "Negative critic consensus across listed sources: The Hindu ('Too many twists trip up Yami Gautam's con caper'), Rediff ('Predictable Thriller'), THR India ('A Heist Thriller That Robs The Audience')."
+  },
+  {
+    "id": "rangbaaz-khauf-ka-khel",
+    "title": "Rangbaaz: Khauf Ka Khel (Season 4)",
+    "year": 2026,
+    "type": "series",
+    "language": "Hindi",
+    "imdb_id": "tt9420618",
+    "imdb_rating": 7.9,
+    "where_to_watch": "ZEE5",
+    "outcome": "excluded",
+    "exclusion_reason": "Negative review from Rediff ('PREDICTABLE!', excessive gangster violence, genre fatigue); Deepak Bhurani video transcript not read."
+  },
+  {
+    "id": "sathyavan-savithiri",
+    "title": "Sathyavan Savithiri",
+    "year": 2026,
+    "type": "movie",
+    "language": "Tamil",
+    "imdb_id": "tt38123579",
+    "imdb_rating": 9.2,
+    "imdb_votes": 2624,
+    "where_to_watch": "ZEE5 (from Dec 18)",
+    "outcome": "excluded",
+    "exclusion_reason": "Mixed-to-negative critic reviews (~2.5/5; The Hindu critical of writing) and no Hindi dub available."
+  },
+  {
+    "id": "bandaa-singh-choudhary",
+    "title": "Bandaa Singh Choudhary",
+    "year": 2024,
+    "type": "movie",
+    "language": "Hindi",
+    "imdb_id": "tt33529930",
+    "imdb_rating": 5.7,
+    "imdb_votes": 5484,
+    "where_to_watch": "ZEE5",
+    "outcome": "excluded",
+    "exclusion_reason": "Below minimum IMDb 6.0 threshold (IMDb 5.7)."
+  },
+  {
+    "id": "call-me-bae-season-2",
+    "title": "Call Me Bae (Season 2)",
+    "year": 2026,
+    "type": "series",
+    "language": "Hindi",
+    "where_to_watch": "Prime Video",
+    "outcome": "excluded",
+    "exclusion_reason": "Negative reviews from Shubhra Gupta ('No slay, only meh'), Rediff ('Silly, Yes. Slaying, No'), and THR India."
+  },
+  {
+    "id": "unaccustomed-earth",
+    "title": "Unaccustomed Earth",
+    "year": 2026,
+    "type": "series",
+    "language": "English",
+    "where_to_watch": "Netflix",
+    "outcome": "excluded",
+    "exclusion_reason": "Negative review from Shubhra Gupta ('pretty but passionless'); English melodrama not fitting Hollywood kid-safe rule."
+  },
+  {
+    "id": "idupu-kayitham",
+    "title": "Idupu Kayitham",
+    "year": 2026,
+    "type": "movie",
+    "language": "Telugu",
+    "imdb_id": "tt33059523",
+    "imdb_rating": 9.0,
+    "imdb_votes": 858,
+    "where_to_watch": "Not playing at Fremont or Union City Cinemarks; no US OTT listing yet",
+    "outcome": "excluded",
+    "exclusion_reason": "Praised by The Hindu (Dec 12) and Filmy Geeks (Dec 16), but not available to watch in the US (neither local Cinemarks nor US OTT)."
+  },
+  {
+    "id": "ekadesham",
+    "title": "Ekadesham",
+    "year": 2026,
+    "type": "movie",
+    "language": "Malayalam",
+    "where_to_watch": "IFFK 2026 festival screening only",
+    "outcome": "excluded",
+    "exclusion_reason": "Praised by Baradwaj Rangan and The Indian Express at IFFK 2026, but festival-only with no US theater or OTT release."
+  },
+  {
+    "id": "brown-2026",
+    "title": "Brown",
+    "year": 2026,
+    "type": "series",
+    "language": "Hindi",
+    "imdb_rating": 6.5,
+    "where_to_watch": "ZEE5",
+    "outcome": "excluded",
+    "exclusion_reason": "On Rediff's Best OTT 2026 list, but Shubhra Gupta / Indian Express gave 2/5 ('trapped in a cliche-ridden thriller') and JustWatch US shows no listing."
+  },
+  {
+    "id": "everybody-loves-sohrab-handa",
+    "title": "Everybody Loves Sohrab Handa",
+    "year": 2023,
+    "type": "movie",
+    "language": "Hindi",
+    "imdb_id": "tt29458284",
+    "imdb_rating": 6.0,
+    "imdb_votes": 4328,
+    "where_to_watch": "ZEE5 / JioHotstar (India); no JustWatch US listing",
+    "outcome": "excluded",
+    "exclusion_reason": "Borderline IMDb 6.0 and US availability not confirmed on JustWatch US."
+  },
+  {
+    "id": "zero-ad",
+    "title": "Zero A.D.: The Birth of Christ",
+    "year": 2026,
+    "type": "movie",
+    "language": "English",
+    "imdb_id": "tt34491649",
+    "imdb_rating": 5.9,
+    "imdb_votes": 2174,
+    "where_to_watch": "In theaters: Fremont & Union City Cinemarks",
+    "outcome": "excluded",
+    "exclusion_reason": "Below minimum IMDb 6.0 threshold (IMDb 5.9) and PG-13 thriller."
+  },
+  {
+    "id": "hexed-2026",
+    "title": "Hexed",
+    "year": 2026,
+    "type": "movie",
+    "language": "English",
+    "imdb_id": "tt38077943",
+    "imdb_rating": 6.6,
+    "imdb_votes": 6312,
+    "where_to_watch": "In theaters: Fremont & Union City Cinemarks",
+    "outcome": "excluded",
+    "exclusion_reason": "Animation (not an Inside Out-level blockbuster; IMDb 6.6)."
+  },
+  {
+    "id": "focker-in-law",
+    "title": "Focker In-Law",
+    "year": 2026,
+    "type": "movie",
+    "language": "English",
+    "imdb_id": "tt34966140",
+    "imdb_rating": 6.3,
+    "imdb_votes": 10990,
+    "where_to_watch": "In theaters: Fremont & Union City Cinemarks",
+    "outcome": "excluded",
+    "exclusion_reason": "Hollywood PG-13 comedy (not appropriate for a 9-year-old) with mediocre IMDb 6.3."
+  },
+  {
+    "id": "violent-night-2",
+    "title": "Violent Night 2",
+    "year": 2026,
+    "type": "movie",
+    "language": "English",
+    "where_to_watch": "In theaters: Union City Cinemark",
+    "outcome": "excluded",
+    "exclusion_reason": "R-rated violent holiday action; violates Hollywood kid-safe rule."
+  },
+  {
+    "id": "golmaal-5",
+    "title": "Golmaal 5",
+    "year": 2027,
+    "type": "movie",
+    "language": "Hindi",
+    "imdb_id": "tt9598520",
+    "imdb_rating": null,
+    "where_to_watch": "In theaters Jan 8, 2027",
+    "outcome": "preview",
+    "note": "Added as major Hindi preview (official trailer launched Dec 18, 2026)."
+  }
+]

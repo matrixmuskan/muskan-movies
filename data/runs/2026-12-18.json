@@ -1,0 +1,170 @@
+{
+  "week": "2026-12-18",
+  "version": 1,
+  "discovery_started": "2026-12-18T13:58:00-08:00",
+  "built_by": "weekly build (additive; old scratch build.py not used); staged in /workspace/muskan-movies/run20261218/staging",
+  "feedback_processed": {
+    "new_site_feedback": 0,
+    "new_chat_feedback": 0,
+    "note": "Checked private matrixmuskan/muskan-movies-feedback/feedback/2026/; latest entry remains 2026-12-10T07-15-18.226Z-sapne-vs-everyone.json (already processed in 2026-12-11 run). No new chat feedback since Dec 11."
+  },
+  "sources_checked": {
+    "youtube_rss_7d": "All YouTube channels from data/sources.json via RSS (window Dec 11-18) plus TVF official: sucharita-tyagi (2), abhi-ka-review (6), tried-and-refused (4), suraj-kumar-review (4), thr-india (11, roundtables/shorts), yogi-bolta-hai (14), shan-prasher (4), deepak-bhurani (15), sudhir-srinivasan (9), india-movie-dekho (0), barbell-pitch-meetings (1), thyview (15), filmy-geeks (4), factcityindia (0), filmxpro (3), filmy-reminder (0), baradwaj-rangan (15), tvf-official (15).",
+    "x_public_posts": "x search_posts_all (Dec 11-18): rahul-desai (Chor Nikal Ke Bhaga 2 review link, superhero slop, IFFK Fjord/Queen at Sea), shubhra-gupta (Unaccustomed Earth negative, Call Me Bae 2 negative, IFFK), baradwaj-rangan (Ekadesham text review, interviews), sudhir-srinivasan (Avengers: Doomsday long negative review), sucharita-tyagi (@Su4ita: Avengers: Doomsday 'Absolute, utter slop'), taran-adarsh (King, Golmaal 5 trailer, Avengers: Doomsday calendar; no votes), thyview (Telugu promos).",
+    "review_site_rss": [
+      "indian-express-reviews (RSS: 9 items since Dec 11, incl. Avengers: Doomsday, Dune: Part Three, IFFK)",
+      "the-hindu-reviews (RSS: 24 items, incl. Chor Nikal Ke Bhaga 2, Avengers: Doomsday, Dune: Part Three, Idupu Kayitham, Hubballi Hunters)",
+      "rediff-movies (RSS: 51 items, incl. 10 Best OTT Shows of 2026 Dec 18, 10 Best Hindi Films of 2026 Dec 16, OTT Releases This Week Dec 18, South Movie Releases Dec 16, Golmaal 5, Rangbaaz S4, Chor Nikal Ke Bhaga 2, Avengers: Doomsday, Dune: Part Three)",
+      "fcg (fcgreviews.com home page read; no aggregate verdict used as an endorsement)",
+      "thr-india-reviews (hollywoodreporterindia.com/reviews read: Chor Nikal Ke Bhaga 2, Call Me Bae S2, Avengers: Doomsday, Dune: Part Three, Love Bite, Mr. Bhaarath)"
+    ],
+    "local_theaters": [
+      "Cinemark Pacific Commons Fremont (BigScreen theater=29354, Dec 18, 24, 25)",
+      "Cinemark Union Landing Union City (BigScreen theater=5994, Dec 18, 24, 25)"
+    ],
+    "ott_and_availability": "JustWatch US GraphQL, Rediff OTT & South guides (Dec 16/18), YouTube oEmbed & US IP playability verification (Chillar Party full movie, official trailers), Sony LIV US (sonyliv.com / YouTube Primetime Channels), Hulu US, Tubi/Plex/Roku Channel.",
+    "older_hidden_gems_tvf_excel": "Checked TVF official YouTube RSS (Cubicles S2 Ep1, Panchayat S5 promos, Very Parivarik; all series already picked), TVF Tripling, Permanent Roommates, and older Hindi gems on Hulu, free YouTube, and Tubi/Plex (Badhaai Ho, Hazaaron Khwaishein Aisi, Chillar Party, Stanley Ka Dabba, Special 26, Do Dooni Chaar, Bheja Fry).",
+    "blockbusters": "Avengers: Doomsday (released Dec 18, IMDb 6.9), Dune: Part Three (released Dec 18, IMDb 7.9), King (Dec 24, official trailer out Dec 15), Jumanji: Open World (Dec 25, LA premiere Dec 17), Golmaal 5 (Jan 8, 2027, official trailer out Dec 18), Love & War (Jan 21, 2027), Ramayana Part 1/Part 2 re-verified.",
+    "imdb": "IMDb public GraphQL (caching.graphql.imdb.com) and suggestion API; all 53 active/preview titles rechecked and all new picks verified."
+  },
+  "coverage_gaps": [
+    "Instagram-only sources skipped by design (the-indian-web-series, karan-mirchandani; india-movie-dekho Instagram)",
+    "Facebook-only sources (ormax-media, ottplay) not machine-readable; no Ormax chart read",
+    "india-movie-dekho, factcityindia, and filmy-reminder had 0 YouTube uploads in the Dec 11-18 window",
+    "YouTube video transcripts were not fetched; no endorsement was inferred from a YouTube title alone",
+    "Freedom at Midnight (Season 2) US availability rests on Sony LIV US access (sonyliv.com / YouTube Primetime Channels); JustWatch US does not list Sony LIV offers",
+    "Local BigScreen schedules for Dec 24 and Dec 25 do not yet list King or Jumanji: Open World showtimes (only current Dec 18 slate shown)",
+    "No brand-new eligible theatrical film at Fremont or Union City Cinemarks this Friday because Avengers: Doomsday and Dune: Part Three took over almost all screens (and both were already in preview-history)"
+  ],
+  "candidates_file": "data/runs/candidates-2026-12-18.json",
+  "selected": [
+    {
+      "id": "freedom-at-midnight-season-2",
+      "slot": "exploit",
+      "platform": "Sony LIV (US)",
+      "score": 0.8478,
+      "sources": [
+        "the-hindu-reviews",
+        "thr-india-reviews",
+        "rediff-movies"
+      ]
+    },
+    {
+      "id": "made-in-india-a-titan-story",
+      "slot": "exploit",
+      "platform": "Prime Video (US)",
+      "score": 0.8435,
+      "sources": [
+        "the-hindu-reviews",
+        "indian-express-reviews",
+        "rediff-movies"
+      ]
+    },
+    {
+      "id": "operation-safed-sagar",
+      "slot": "exploit",
+      "platform": "Netflix (US)",
+      "score": 0.8414,
+      "sources": [
+        "indian-express-reviews",
+        "the-hindu-reviews",
+        "rediff-movies"
+      ]
+    },
+    {
+      "id": "badhaai-ho",
+      "slot": "explore",
+      "platform": "Hulu (US)",
+      "score": 0.8067,
+      "sources": [
+        "the-hindu-reviews",
+        "rediff-movies"
+      ]
+    },
+    {
+      "id": "hazaaron-khwaishein-aisi",
+      "slot": "explore",
+      "platform": "Tubi / Plex / Roku Channel (US, free)",
+      "score": 0.7299,
+      "sources": [
+        "indian-express-reviews",
+        "rediff-movies"
+      ]
+    }
+  ],
+  "mix": {
+    "off_netflix_prime": 3,
+    "netflix_prime": 2,
+    "hollywood": 0,
+    "exploit": 3,
+    "explore": 2,
+    "hindi_original": 5,
+    "south_with_trailer_language_label": 0,
+    "kid_safe": 0
+  },
+  "ranking_tool_note": "tools/score_sources.py rank --record (week seed 2026-12-18) on a 7-title verified pool. The tool picked the exact five: Freedom at Midnight (Season 2), Made in India: A Titan Story, and Operation Safed Sagar as exploit; Badhaai Ho and Hazaaron Khwaishein Aisi as explore. Zero manual overrides.",
+  "previews": {
+    "updated": [
+      "avengers-doomsday (released Dec 18; IMDb 6.9, 93.9K votes; both Cinemarks; critics overwhelmingly negative)",
+      "dune-part-three (released Dec 18; IMDb 7.9, 32.2K votes; both Cinemarks; critics mixed-to-positive)",
+      "king-2026 (official Hindi trailer out Dec 15 on Red Chillies Entertainment; Dec 24; not yet rated)",
+      "jumanji-open-world (LA premiere Dec 17; Dec 25; PG-13; not yet rated)",
+      "love-and-war-2027 (no change; Jan 21, 2027)",
+      "eetha (IMDb 9.0; left both local Cinemarks)",
+      "maatrubhumi (IMDb 8.1; still out of local theaters)",
+      "yeh-prem-mol-liya (IMDb 7.8; left Union City Cinemark)",
+      "the-hunger-games-sunrise-on-the-reaping (IMDb 7.4; still at both Cinemarks)",
+      "om-chapter-1-udhiram-the-blood-wood (IMDb 8.4; now streaming on Netflix US from Dec 18)",
+      "panchayat-season-5 (no change; Prime Video US)"
+    ],
+    "added": [
+      "golmaal-5 (Jan 8, 2027; official trailer out Dec 18)"
+    ],
+    "history_file": "data/preview-history.json (new version per title; previous version marked superseded_by)",
+    "ramayana_check": "Part 1 (picked Nov 13, rated 5): IMDb 8.1; left Fremont, still at Union City (3:15, 4:40); JioHotstar pay-per-view extended cut launched Dec 17 (India only, not available in the US). Part 2 still listed for 2028 on IMDb."
+  },
+  "older_picks_recheck": {
+    "removals": [],
+    "imdb_drift_updated": {
+      "last-man-in-tower": [
+        7.7,
+        7.4
+      ],
+      "sumo-didi": [
+        7.5,
+        7.4
+      ],
+      "hunkkaar-the-roar": [
+        7.7,
+        8.3
+      ],
+      "ene-repeat": [
+        7.2,
+        7.1
+      ],
+      "premada-oorali": [
+        7.2,
+        7.1
+      ],
+      "alias-rukmini": [
+        9.2,
+        9.1
+      ],
+      "makkal-kaavalan": [
+        8.9,
+        8.7
+      ],
+      "summer-holidays-2026": [
+        8.8,
+        8.6
+      ],
+      "prahaar-ujjwal-nikam": [
+        8.4,
+        7.8
+      ]
+    },
+    "availability_updates": {
+      "udta-teer": "Now streaming on Netflix (US) from Dec 18"
+    }
+  }
+}
