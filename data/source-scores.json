@@ -1761,6 +1761,99 @@
       "score": null,
       "feedback": null,
       "reward": null
+    },
+    {
+      "id": "pink",
+      "feedback": null,
+      "reward": null,
+      "week": "2026-12-25",
+      "slot": "exploit",
+      "sources": [
+        "indian-express-reviews",
+        "the-hindu-reviews",
+        "rediff-movies"
+      ],
+      "votes": {
+        "indian-express-reviews": 0.6667,
+        "rediff-movies": 0.25,
+        "the-hindu-reviews": 0.7222
+      },
+      "score": 0.8319,
+      "votes_recorded": "rank 2026-12-25"
+    },
+    {
+      "id": "kohrra-season-2",
+      "feedback": null,
+      "reward": null,
+      "week": "2026-12-25",
+      "slot": "exploit",
+      "sources": [
+        "thr-india-reviews",
+        "the-hindu-reviews",
+        "rediff-movies"
+      ],
+      "votes": {
+        "thr-india-reviews": 0.5833,
+        "rediff-movies": 0.25,
+        "the-hindu-reviews": 0.7222
+      },
+      "score": 0.8057,
+      "votes_recorded": "rank 2026-12-25"
+    },
+    {
+      "id": "scam-2003-the-telgi-story",
+      "feedback": null,
+      "reward": null,
+      "week": "2026-12-25",
+      "slot": "exploit",
+      "sources": [
+        "rediff-movies",
+        "the-hindu-reviews"
+      ],
+      "votes": {
+        "rediff-movies": 0.5,
+        "the-hindu-reviews": 0.7222
+      },
+      "score": 0.8018,
+      "votes_recorded": "rank 2026-12-25"
+    },
+    {
+      "id": "main-vaapas-aaunga",
+      "feedback": null,
+      "reward": null,
+      "week": "2026-12-25",
+      "slot": "explore",
+      "sources": [
+        "the-hindu-reviews",
+        "thr-india-reviews",
+        "indian-express-reviews",
+        "rediff-movies"
+      ],
+      "votes": {
+        "the-hindu-reviews": 0.7222,
+        "indian-express-reviews": 0.6667,
+        "thr-india-reviews": 0.2917,
+        "rediff-movies": 0.125
+      },
+      "score": 0.8009,
+      "votes_recorded": "rank 2026-12-25"
+    },
+    {
+      "id": "chiraiya",
+      "feedback": null,
+      "reward": null,
+      "week": "2026-12-25",
+      "slot": "explore",
+      "sources": [
+        "the-hindu-reviews",
+        "rediff-movies"
+      ],
+      "votes": {
+        "the-hindu-reviews": 0.7222,
+        "rediff-movies": 0.5
+      },
+      "score": 0.7805,
+      "votes_recorded": "rank 2026-12-25"
     }
   ],
   "unmapped_endorsers": {

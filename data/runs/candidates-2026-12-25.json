@@ -1,0 +1,333 @@
+{
+  "week": "2026-12-25",
+  "generated": "2026-12-25",
+  "total_screened": 27,
+  "selected_ids": [
+    "pink",
+    "kohrra-season-2",
+    "scam-2003-the-telgi-story",
+    "main-vaapas-aaunga",
+    "chiraiya"
+  ],
+  "candidates": [
+    {
+      "id": "pink",
+      "title": "Pink",
+      "imdb_id": "tt5571734",
+      "imdb_rating": 8.0,
+      "platform": "Tubi / Plex / YouTube Free / Fawesome (US)",
+      "sources": [
+        "indian-express-reviews",
+        "the-hindu-reviews",
+        "rediff-movies"
+      ],
+      "status": "selected",
+      "slot": "exploit",
+      "reason": "Selected by score_sources.py rank (score 0.8319); off Netflix/Prime; legal/courtroom + victim-side justice."
+    },
+    {
+      "id": "kohrra-season-2",
+      "title": "Kohrra (Season 2)",
+      "imdb_id": "tt27853283",
+      "imdb_rating": 7.5,
+      "platform": "Netflix (US)",
+      "sources": [
+        "thr-india-reviews",
+        "the-hindu-reviews",
+        "rediff-movies"
+      ],
+      "status": "selected",
+      "slot": "exploit",
+      "reason": "Selected by score_sources.py rank (score 0.8057); 2026 Hindi/Punjabi crime procedural."
+    },
+    {
+      "id": "scam-2003-the-telgi-story",
+      "title": "Scam 2003: The Telgi Story",
+      "imdb_id": "tt28804856",
+      "imdb_rating": 7.9,
+      "platform": "Sony LIV (US)",
+      "sources": [
+        "rediff-movies",
+        "the-hindu-reviews"
+      ],
+      "status": "selected",
+      "slot": "exploit",
+      "reason": "Selected by score_sources.py rank (score 0.8018); off Netflix/Prime; scam/fraud ring theme."
+    },
+    {
+      "id": "main-vaapas-aaunga",
+      "title": "Main Vaapas Aaunga",
+      "imdb_id": "tt37333137",
+      "imdb_rating": 7.9,
+      "platform": "Netflix (US)",
+      "sources": [
+        "the-hindu-reviews",
+        "thr-india-reviews",
+        "indian-express-reviews",
+        "rediff-movies"
+      ],
+      "status": "selected",
+      "slot": "explore",
+      "reason": "Selected by score_sources.py rank (score 0.8009); Rediff Best Hindi Films of 2026 (Dec 23) + 3 other listed positive reviews."
+    },
+    {
+      "id": "chiraiya",
+      "title": "Chiraiya",
+      "imdb_id": "tt40828245",
+      "imdb_rating": 7.9,
+      "platform": "Hulu (US)",
+      "sources": [
+        "the-hindu-reviews",
+        "rediff-movies"
+      ],
+      "status": "selected",
+      "slot": "explore",
+      "reason": "Selected by score_sources.py rank (score 0.7805); off Netflix/Prime; Rediff 10 Best OTT Shows of 2026 + The Hindu positive."
+    },
+    {
+      "id": "tabbar",
+      "title": "Tabbar",
+      "imdb_id": "tt15404324",
+      "imdb_rating": 8.2,
+      "platform": "Sony LIV (US)",
+      "sources": [
+        "indian-express-reviews",
+        "rediff-movies"
+      ],
+      "status": "excluded",
+      "reason": "Passed all checks in 7-title ranking pool but outranked by the top 5 selected by score_sources.py rank."
+    },
+    {
+      "id": "chillar-party",
+      "title": "Chillar Party",
+      "imdb_id": "tt1841542",
+      "imdb_rating": 7.5,
+      "platform": "YouTube Free (US)",
+      "sources": [
+        "rediff-movies"
+      ],
+      "status": "excluded",
+      "reason": "Passed all checks in 7-title ranking pool (kid-safe) but outranked by higher-vote/multi-source titles in score_sources.py rank."
+    },
+    {
+      "id": "king-2026",
+      "title": "King",
+      "imdb_id": "tt28228084",
+      "imdb_rating": 5.9,
+      "platform": "Local theaters (Fremont & Union City)",
+      "sources": [
+        "rahul-desai"
+      ],
+      "status": "excluded",
+      "reason": "Already in preview-history.json (not a new pick); opened Dec 24 at IMDb 5.9 (below 6.0 floor) with overwhelmingly negative reviews -> marked removed."
+    },
+    {
+      "id": "jumanji-open-world",
+      "title": "Jumanji: Open World",
+      "imdb_id": "tt26735127",
+      "imdb_rating": 6.3,
+      "platform": "Local theaters (Fremont & Union City)",
+      "sources": [],
+      "status": "excluded",
+      "reason": "Already in preview-history.json (updated in Previews & Updates); PG-13, mixed reviews (Metacritic 43, RT 51%)."
+    },
+    {
+      "id": "dada-2026",
+      "title": "Dada",
+      "imdb_id": "tt36578708",
+      "imdb_rating": 3.9,
+      "platform": "Local theaters (Fremont & Union City)",
+      "sources": [],
+      "status": "excluded",
+      "reason": "IMDb 3.9 (well below 6.0 floor) and panned by THR India, The Hindu, The Indian Express, Filmy Geeks."
+    },
+    {
+      "id": "athimanoharam",
+      "title": "Athimanoharam",
+      "imdb_id": "tt37539458",
+      "imdb_rating": 6.6,
+      "platform": "Union City Cinemark only",
+      "sources": [],
+      "status": "excluded",
+      "reason": "Negative/mixed reviews across listed critics (The Hindu lacklustre, Indian Express negative, THR India mixed); no positive endorsement."
+    },
+    {
+      "id": "the-angry-birds-movie-3",
+      "title": "The Angry Birds Movie 3",
+      "imdb_id": "tt32557122",
+      "imdb_rating": 5.6,
+      "platform": "Local theaters (Fremont & Union City)",
+      "sources": [],
+      "status": "excluded",
+      "reason": "IMDb 5.6 (below 6.0 floor) and animated (not Inside Out-level blockbuster)."
+    },
+    {
+      "id": "the-debut",
+      "title": "The Debut",
+      "imdb_id": "tt34718200",
+      "imdb_rating": 7.7,
+      "platform": "Local theaters (Fremont & Union City)",
+      "sources": [],
+      "status": "excluded",
+      "reason": "Rated R Hollywood film (fails 9-year-old feel-good Hollywood rule)."
+    },
+    {
+      "id": "mr-irrelevant",
+      "title": "Mr. Irrelevant",
+      "imdb_id": "tt30093348",
+      "imdb_rating": null,
+      "platform": "Local theaters (Fremont & Union City)",
+      "sources": [],
+      "status": "excluded",
+      "reason": "Not yet rated on IMDb, PG-13 Hollywood (fails 9-year-old feel-good Hollywood rule)."
+    },
+    {
+      "id": "werwulf",
+      "title": "Werwulf",
+      "imdb_id": null,
+      "imdb_rating": null,
+      "platform": "Local theaters (Fremont & Union City)",
+      "sources": [],
+      "status": "excluded",
+      "reason": "Heavy horror genre (hard exclusion)."
+    },
+    {
+      "id": "adhure-hum-adhure-tum",
+      "title": "Adhure Hum Adhure Tum",
+      "imdb_id": "tt38866383",
+      "imdb_rating": 4.3,
+      "platform": "Netflix (US)",
+      "sources": [
+        "indian-express-reviews"
+      ],
+      "status": "excluded",
+      "reason": "IMDb 4.3 (well below 6.0 floor); panned by The Hindu, THR India, Rediff."
+    },
+    {
+      "id": "irandu-vaanam",
+      "title": "Irandu Vaanam",
+      "imdb_id": "tt26439541",
+      "imdb_rating": 9.2,
+      "platform": "India theaters (no US theater/OTT/Hindi dub)",
+      "sources": [
+        "the-hindu-reviews",
+        "sudhir-srinivasan",
+        "thyview"
+      ],
+      "status": "excluded",
+      "reason": "No verified Fremont/Union City theater showtimes or US streaming availability or Hindi dub yet (monitor for OTT)."
+    },
+    {
+      "id": "reality-2026",
+      "title": "Reality",
+      "imdb_id": "tt52803199",
+      "imdb_rating": null,
+      "platform": "India theaters",
+      "sources": [
+        "thyview"
+      ],
+      "status": "excluded",
+      "reason": "Not yet rated on IMDb; no local US theater or US streaming availability; The Hindu called it bloated."
+    },
+    {
+      "id": "harry-potter-series-2026",
+      "title": "Harry Potter and the Philosopher's Stone (HBO Series)",
+      "imdb_id": "tt13918446",
+      "imdb_rating": null,
+      "platform": "Max (US) / JioHotstar (India)",
+      "sources": [],
+      "status": "excluded",
+      "reason": "Premiere Dec 25 (first 2 eps) has no IMDb rating yet; THR India review negative ('More Fireworks, Less Magic')."
+    },
+    {
+      "id": "vrushakarma",
+      "title": "Vrushakarma",
+      "imdb_id": "tt28666886",
+      "imdb_rating": 6.3,
+      "platform": "ZEE5 (India)",
+      "sources": [],
+      "status": "excluded",
+      "reason": "Not confirmed on JustWatch US; no verified positive critic endorsement (only Deepak Bhurani upload title)."
+    },
+    {
+      "id": "cosmic-samson",
+      "title": "Cosmic Samson",
+      "imdb_id": "tt39139918",
+      "imdb_rating": 6.3,
+      "platform": "Netflix (US)",
+      "sources": [],
+      "status": "excluded",
+      "reason": "No verified positive critic endorsement (only Deepak Bhurani upload title)."
+    },
+    {
+      "id": "brown-2026",
+      "title": "Brown",
+      "imdb_id": "tt26766517",
+      "imdb_rating": 6.5,
+      "platform": "ZEE5 (India; not on JustWatch US)",
+      "sources": [
+        "rediff-movies"
+      ],
+      "status": "excluded",
+      "reason": "Panned by The Hindu ('grim, predictable') and THR India ('lacks substance'); US availability not confirmed on JustWatch US."
+    },
+    {
+      "id": "everybody-loves-sohrab-handa",
+      "title": "Everybody Loves Sohrab Handa",
+      "imdb_id": "tt29458284",
+      "imdb_rating": 6.0,
+      "platform": "ZEE5 (India; not on JustWatch US)",
+      "sources": [
+        "rediff-movies"
+      ],
+      "status": "excluded",
+      "reason": "Borderline IMDb 6.0 and US availability not confirmed on JustWatch US."
+    },
+    {
+      "id": "doosra-2026",
+      "title": "Doosra",
+      "imdb_id": "tt9123066",
+      "imdb_rating": 7.9,
+      "platform": "Prime Video (US)",
+      "sources": [],
+      "status": "excluded",
+      "reason": "Negative/mixed critic reviews (Indian Express 2/5 'falls short'; Rediff 'neither fish nor fowl')."
+    },
+    {
+      "id": "ikkis",
+      "title": "Ikkis",
+      "imdb_id": "tt15464188",
+      "imdb_rating": 6.1,
+      "platform": "Prime Video (US)",
+      "sources": [
+        "rediff-movies"
+      ],
+      "status": "excluded",
+      "reason": "Low IMDb 6.1 (27K votes) compared to stronger 7.5-8.2 candidates."
+    },
+    {
+      "id": "satluj",
+      "title": "Satluj",
+      "imdb_id": "tt28089784",
+      "imdb_rating": 8.7,
+      "platform": "Not streaming",
+      "sources": [
+        "rediff-movies"
+      ],
+      "status": "excluded",
+      "reason": "Not yet streaming anywhere in the US (Rediff confirms 'Not streaming')."
+    },
+    {
+      "id": "chhichhore",
+      "title": "Chhichhore",
+      "imdb_id": "tt9052870",
+      "imdb_rating": 8.3,
+      "platform": "Hulu (US)",
+      "sources": [
+        "rediff-movies"
+      ],
+      "status": "excluded",
+      "reason": "The Hindu negative ('trite humour') and YouTube trailer oEmbed 404 on first check; stronger unanimous off-Netflix/Prime picks available."
+    }
+  ]
+}
