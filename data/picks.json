@@ -5,7 +5,7 @@
     "year": 2026,
     "type": "movie",
     "language": "Hindi",
-    "imdb_rating": 6.7,
+    "imdb_rating": 6.5,
     "imdb_id": "tt31806773",
     "imdb_url": "https://www.imdb.com/title/tt31806773/",
     "hook": "Amnesiac Pakistani mole wakes up convinced he's India's most patriotic spy - Ayushmann spy comedy.",
@@ -51,7 +51,7 @@
     "year": 2026,
     "type": "movie",
     "language": "Tamil (Hindi dub available)",
-    "imdb_rating": 8.5,
+    "imdb_rating": 8.4,
     "imdb_id": "tt44090278",
     "imdb_url": "https://www.imdb.com/title/tt44090278/",
     "hook": "Vijay Sethupathi in a funny, emotional crowd-pleaser that switches tone like a pro.",
@@ -316,7 +316,7 @@
     "year": 2023,
     "type": "movie",
     "language": "Hindi",
-    "imdb_rating": 7.4,
+    "imdb_rating": 7.3,
     "imdb_id": "tt24226306",
     "imdb_url": "https://www.imdb.com/title/tt24226306/",
     "hook": "True story of India's first female sumo wrestler turning her weight into her weapon.",
@@ -810,7 +810,7 @@
     "year": 2026,
     "type": "movie",
     "language": "Hindi",
-    "imdb_rating": 8.1,
+    "imdb_rating": 8.0,
     "imdb_id": "tt27988879",
     "imdb_url": "https://www.imdb.com/title/tt27988879/",
     "hook": "Nitesh Tiwari's Part 1 epic: Ranbir Kapoor as Ram, Yash as Ravan, Sai Pallavi as Sita. CGI-heavy live action, PG-13; most listed reviewers cheer the scale.",
@@ -878,7 +878,7 @@
     "year": 2026,
     "type": "movie",
     "language": "Tamil (Hindi dub expected on Netflix)",
-    "imdb_rating": 7.8,
+    "imdb_rating": 7.7,
     "imdb_id": "tt38192494",
     "imdb_url": "https://www.imdb.com/title/tt38192494/",
     "hook": "Suriya laughs at his own star image in Jithu Madhavan's (Aavesham) wild dark-comedy investigative thriller, with Nazriya Nazim and Naslen.",
@@ -1037,7 +1037,7 @@
     "year": 2026,
     "type": "movie",
     "language": "Tamil (Hindi trailer and Hindi-dub reviews exist; local shows are Tamil and Telugu)",
-    "imdb_rating": 8.4,
+    "imdb_rating": 7.9,
     "imdb_id": "tt34515768",
     "imdb_url": "https://www.imdb.com/title/tt34515768/",
     "hook": "Released today: Dhanush goes undercover against a red-sanders smuggling ring, Sai Pallavi leads the task force, Mammootty is the smuggler. Reviews are mixed. Not for a 9-year-old.",
@@ -1060,7 +1060,7 @@
     "year": 2026,
     "type": "movie",
     "language": "Hindi",
-    "imdb_rating": 8.1,
+    "imdb_rating": 7.9,
     "imdb_id": "tt27610832",
     "imdb_url": "https://www.imdb.com/title/tt27610832/",
     "hook": "Salman Khan's Galwan-inspired India-China border drama. Now IMDb 8.4 even though most listed critics were negative.",
@@ -1082,7 +1082,7 @@
     "year": 2026,
     "type": "movie",
     "language": "English",
-    "imdb_rating": 6.9,
+    "imdb_rating": 6.6,
     "imdb_id": "tt21357150",
     "imdb_url": "https://www.imdb.com/title/tt21357150/",
     "hook": "Preview, not yet reviewed: the Avengers, Fantastic Four and X-Men face Doctor Doom (Robert Downey Jr.). CGI-heavy live action, PG-13.",
@@ -1096,7 +1096,7 @@
     "endorsements": [],
     "preview": true,
     "release_date": "2026-12-18",
-    "preview_note": "Released Dec 18; IMDb 6.9 (93.9K votes). PG-13; not tagged kid-safe for a 9-year-old."
+    "preview_note": "Update Dec 25: IMDb dipped from 6.9 to 6.6 (about 235.1K votes); still at both Fremont and Union City Cinemarks (incl. 3D)."
   },
   {
     "id": "dune-part-three",
@@ -1104,7 +1104,7 @@
     "year": 2026,
     "type": "movie",
     "language": "English",
-    "imdb_rating": 7.9,
+    "imdb_rating": 7.8,
     "imdb_id": "tt31378509",
     "imdb_url": "https://www.imdb.com/title/tt31378509/",
     "hook": "Preview, not yet reviewed: Paul Atreides faces plots and a galaxy-wide holy war (Timothee Chalamet, Zendaya). CGI-heavy live action, PG-13.",
@@ -1118,7 +1118,7 @@
     "endorsements": [],
     "preview": true,
     "release_date": "2026-12-18",
-    "preview_note": "Released Dec 18; IMDb 7.9 (32.2K votes). PG-13; not tagged kid-safe for a 9-year-old."
+    "preview_note": "Update Dec 25: IMDb 7.8 (about 105.2K votes); still at both Fremont and Union City Cinemarks."
   },
   {
     "id": "ene-repeat",
@@ -1126,7 +1126,7 @@
     "year": 2026,
     "type": "movie",
     "language": "Telugu",
-    "imdb_rating": 7.1,
+    "imdb_rating": 6.7,
     "imdb_id": "tt37501891",
     "imdb_url": "https://www.imdb.com/title/tt37501891/",
     "hook": "Eight years on, the Ee Nagaraniki Emaindi gang (Vishwak Sen and friends) try to make a survival film: a funny, self-aware Telugu friendship comedy. Reviews are split.",
@@ -1302,7 +1302,7 @@
     "imdb_id": "tt33044571",
     "imdb_url": "https://www.imdb.com/title/tt33044571/",
     "hook": "A village girl dreams of becoming an astronaut, and her husband (Dulquer Salmaan) backs her against everyone: a warm, beautifully acted underdog drama. Some reviewers find the second half predictable.",
-    "where_to_watch": "In theaters: Cinemark Union Landing (Union City), Telugu with English subtitles",
+    "where_to_watch": "Netflix (US, streaming from Dec 25; Telugu with Hindi dub)",
     "trailer_url": "https://www.youtube.com/watch?v=2z-QCqVSMM8",
     "trailer_lang": "Hindi",
     "poster_url": "https://m.media-amazon.com/images/M/MV5BODMzMjM5ZDctZDI2NC00OTdjLTk5MjQtZDliNzAzYzc3MzAxXkEyXkFqcGc@._V1_UX600_.jpg",
@@ -1342,11 +1342,11 @@
     "year": 2026,
     "type": "movie",
     "language": "Malayalam",
-    "imdb_rating": 7.6,
+    "imdb_rating": 7.5,
     "imdb_id": "tt44090225",
     "imdb_url": "https://www.imdb.com/title/tt44090225/",
     "hook": "Kunchacko Boban fights to clear his name and dig out the truth in a twisty Malayalam investigation thriller. Strong setup; critics say the last act wobbles.",
-    "where_to_watch": "In theaters: Cinemark Union Landing (Union City), Malayalam with English subtitles",
+    "where_to_watch": "Netflix (US, streaming now; Hindi dub available)",
     "trailer_url": "https://www.youtube.com/watch?v=MeYJ38OCXjs",
     "trailer_lang": "Malayalam",
     "poster_url": "https://m.media-amazon.com/images/M/MV5BMDgxMDdiNGItY2FhNy00YWI1LTgwNWMtNGJmM2JiMDFhOTI0XkEyXkFqcGc@._V1_UX600_.jpg",
@@ -1435,7 +1435,7 @@
     "year": 2026,
     "type": "movie",
     "language": "Telugu (Hindi dub on Prime Video)",
-    "imdb_rating": 7.9,
+    "imdb_rating": 7.8,
     "imdb_id": "tt37645628",
     "imdb_url": "https://www.imdb.com/title/tt37645628/",
     "hook": "Biopic of Garividi Lakshmi, the unlettered North Andhra Burra Katha folk singer who rose to fame and then vanished; a filmmaker goes to her village to piece her story together.",
@@ -1486,22 +1486,23 @@
     "year": 2026,
     "type": "movie",
     "language": "Hindi",
-    "imdb_rating": null,
+    "imdb_rating": 5.9,
     "imdb_id": "tt28228084",
     "imdb_url": "https://www.imdb.com/title/tt28228084/",
     "hook": "Preview: Shah Rukh Khan's action thriller from Siddharth Anand with Deepika Padukone and Suhana Khan. Songs are out; no trailer yet.",
-    "where_to_watch": "In theaters Dec 24 (worldwide). Local showtimes not listed on BigScreen yet (checked Dec 18).",
+    "where_to_watch": "In theaters from Dec 24: Cinemark Pacific Commons (Fremont) and Cinemark Union Landing (Union City)",
     "trailer_url": "https://www.youtube.com/watch?v=ICA0FzFn1eE",
     "poster_url": "https://m.media-amazon.com/images/M/MV5BMTc3ODc0OWYtNjM5YS00MDYyLTllMDgtMTZlYmFkNzhlZTgwXkEyXkFqcGc@._V1_UX600_.jpg",
     "kid_safe": false,
     "week": "2026-11-27",
-    "source": "Major Hindi release (Shah Rukh Khan, Suhana Khan, dir. Siddharth Anand). Official Hindi trailer dropped Dec 15 on Red Chillies Entertainment (3m44s). Trailer reactions only (Abhi Ka Review, Yogi Bolta Hai, Tried & Refused, Suraj Kumar, Deepak Bhurani, Shan Prasher); no film reviews or IMDb rating yet.",
-    "status": "new",
+    "source": "Major Hindi release (Dec 24; Shah Rukh Khan, Suhana Khan, dir. Siddharth Anand). Opened at IMDb 5.9 (22.4K votes, below the 6.0 floor). Listed critics are overwhelmingly negative: Rediff ('Dead On Arrival'), The Hindu ('bloated action juggernaut'), The Indian Express ('lets Suhana Khan get in its way'), Sucharita Tyagi ('atrocious'), Shan Prasher ('SRK's WORST Film EVER!'), Taran Adarsh (2/5 'FLAWED'); only Rahul Desai/THR India was warm.",
+    "status": "removed",
     "endorsements": [],
     "preview": true,
     "release_date": "2026-12-24",
-    "preview_note": "Official trailer out Dec 15; not yet reviewed or rated. Certificate not announced, so no kid-safe tag.",
-    "trailer_lang": "Hindi"
+    "preview_note": "Released Dec 24; IMDb 5.9 (22.4K votes, below 6.0 floor) and overwhelmingly negative reviews -> removed from active list.",
+    "trailer_lang": "Hindi",
+    "removed_reason": "Downtrending on release (Dec 24): opened at IMDb 5.9 (22.4K votes, below the 6.0 floor) with overwhelmingly negative critic reviews across listed sources (Rediff, The Hindu, The Indian Express, Sucharita Tyagi, Shan Prasher, Taran Adarsh)."
   },
   {
     "id": "alias-rukmini",
@@ -1657,21 +1658,21 @@
     "year": 2026,
     "type": "movie",
     "language": "English",
-    "imdb_rating": null,
+    "imdb_rating": 6.3,
     "imdb_id": "tt26735127",
     "imdb_url": "https://www.imdb.com/title/tt26735127/",
     "hook": "Preview: Dwayne Johnson, Kevin Hart, Jack Black and Karen Gillan return for a third Jumanji game adventure. Live action, not animation.",
-    "where_to_watch": "In theaters Dec 25 (US, Sony). Local showtimes not listed on BigScreen yet (checked Dec 18).",
+    "where_to_watch": "In theaters from Dec 25: Cinemark Pacific Commons (Fremont, incl. 3D) and Cinemark Union Landing (Union City, incl. 3D)",
     "trailer_url": "https://www.youtube.com/watch?v=nIw1O3zvOfE",
     "poster_url": "https://m.media-amazon.com/images/M/MV5BMTkxNTFlMzktMmE4MS00MzE1LWIzYTEtYTY1OWVjZDRiZDdkXkEyXkFqcGc@._V1_UX600_.jpg",
     "kid_safe": false,
     "week": "2026-12-04",
-    "source": "Major Hollywood live-action release (Dec 25, PG-13). LA premiere held Dec 17 (Rediff); Samay Raina voices Kevin Hart's character in Hindi. Not yet reviewed or rated on IMDb.",
+    "source": "Major Hollywood live-action release (Dec 25, PG-13, not animation). Opened at IMDb 6.3 (about 1.4K votes). Critics are mixed (Metacritic 43, Rotten Tomatoes 51%). Playing at both Fremont and Union City Cinemarks (incl. 3D).",
     "status": "new",
     "endorsements": [],
     "preview": true,
     "release_date": "2026-12-25",
-    "preview_note": "Update Dec 11: not yet reviewed or rated; Hindi version voiced by Samay Raina. PG-13, so no kid-safe tag."
+    "preview_note": "Released Dec 25; IMDb 6.3 (1.4K votes), PG-13 (no kid-safe tag), mixed reviews (Metacritic 43, RT 51%). Live action, not animation."
   },
   {
     "id": "makkal-kaavalan",
@@ -1776,7 +1777,7 @@
     "year": 2026,
     "type": "movie",
     "language": "Telugu (Hindi dub available)",
-    "imdb_rating": 8.6,
+    "imdb_rating": 8.5,
     "imdb_id": "tt43089752",
     "imdb_url": "https://www.imdb.com/title/tt43089752/",
     "hook": "Over a summer at his grandmother's village, a pressured rich boy befriends a poor, confident boy who has leased a mango tree to pay off his father's debt. Warm, funny and moving.",
@@ -1805,7 +1806,7 @@
     "year": 2026,
     "type": "movie",
     "language": "Hindi",
-    "imdb_rating": 7.8,
+    "imdb_rating": 7.7,
     "imdb_id": "tt28773062",
     "imdb_url": "https://www.imdb.com/title/tt28773062/",
     "hook": "Rajkummar Rao plays public prosecutor Ujjwal Nikam as he builds the 26/11 case against Ajmal Kasab. A courtroom drama whose second half lands hardest.",
@@ -2058,5 +2059,195 @@
     "preview": true,
     "release_date": "2027-01-08",
     "preview_note": "Trailer only (dropped Dec 18); not yet reviewed or rated. Certificate not announced, so no kid-safe tag."
+  },
+  {
+    "id": "pink",
+    "title": "Pink",
+    "year": 2016,
+    "type": "movie",
+    "language": "Hindi",
+    "imdb_rating": 8.0,
+    "imdb_id": "tt5571734",
+    "imdb_url": "https://www.imdb.com/title/tt5571734/",
+    "hook": "After a night out turns violent, three young Delhi women face false charges until a retired bipolar lawyer (Amitabh Bachchan) takes their case in a taut, unforgettable courtroom drama.",
+    "where_to_watch": "Free with ads in the US on Tubi, Plex, YouTube Free, and Fawesome (JustWatch US)",
+    "trailer_url": "https://www.youtube.com/watch?v=AL2TShb6fFs",
+    "trailer_lang": "Hindi",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BZGY0NWI0NmQtMjhiYi00ZjM4LWJhNjMtOGRkOTc0ZjI5M2ZiXkEyXkFqcGc@._V1_UX600_.jpg",
+    "kid_safe": false,
+    "week": "2026-12-25",
+    "source": "Free in the US on Tubi, Plex, YouTube Free, and Fawesome (JustWatch US). Acclaimed courtroom thriller praised by The Indian Express ('A blazing indictment of all that's wrong with us'), The Hindu, and Rediff ('a film that must be championed'). IMDb 8.0 (53.1K votes). Mature themes of assault and consent; not for a 9-year-old.",
+    "status": "new",
+    "endorsements": [
+      {
+        "name": "The Indian Express",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/pink-movie-review-amitabh-bachchan-taapsee-pannu-star-rating-3032180/"
+      },
+      {
+        "name": "The Hindu",
+        "url": "https://www.thehindu.com/society/Because-Amitabh-Bachchan-says-so/article15544173.ece"
+      },
+      {
+        "name": "Rediff",
+        "url": "https://www.rediff.com/movies/review/review-pink-a-film-that-must-be-championed/20160916.htm"
+      }
+    ],
+    "slot": "exploit",
+    "sources": [
+      "indian-express-reviews",
+      "the-hindu-reviews",
+      "rediff-movies"
+    ]
+  },
+  {
+    "id": "kohrra-season-2",
+    "title": "Kohrra (Season 2)",
+    "year": 2026,
+    "type": "series",
+    "language": "Hindi",
+    "imdb_rating": 7.5,
+    "imdb_id": "tt27853283",
+    "imdb_url": "https://www.imdb.com/title/tt27853283/",
+    "hook": "Sudip Sharma returns to misty rural Punjab as ASI Garundi (Barun Sobti) and SI Dhanwant Kaur (Mona Singh) untangle a murder case layered with family secrets and quiet social tension.",
+    "where_to_watch": "Netflix (US)",
+    "trailer_url": "https://www.youtube.com/watch?v=1yjaLIxs880",
+    "trailer_lang": "Hindi",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BZGJiMDAwOTctM2M2ZS00MjQzLWIzMmItNmRmZjUzNTU2YzA0XkEyXkFqcGc@._V1_UX600_.jpg",
+    "kid_safe": false,
+    "week": "2026-12-25",
+    "source": "Netflix (US). Highlighted in Rediff's 10 Best OTT Shows of 2026 (Dec 18); raved by THR India ('The Masterful Return of the Social Procedural', 'close to television perfection') and praised by The Hindu (Indian Express is mixed at 2.5/5). IMDb 7.5 (12.8K votes). TV-MA crime procedural; not for a 9-year-old.",
+    "status": "new",
+    "endorsements": [
+      {
+        "name": "The Hollywood Reporter India",
+        "url": "https://www.hollywoodreporterindia.com/reviews/streaming/kohrra-season-2-series-review-the-masterful-return-of-the-social-procedural"
+      },
+      {
+        "name": "The Hindu",
+        "url": "https://www.thehindu.com/entertainment/movies/kohrra-season-2-review-mona-singh-sudeep-sharma-kohrra-netflix-intriguing-police-procedural/article70624947.ece"
+      },
+      {
+        "name": "Rediff (10 Best OTT Shows of 2026)",
+        "url": "https://www.rediff.com/movies/special/10-best-indian-ott-shows-of-2026/20261218.htm"
+      }
+    ],
+    "slot": "exploit",
+    "sources": [
+      "thr-india-reviews",
+      "the-hindu-reviews",
+      "rediff-movies"
+    ]
+  },
+  {
+    "id": "scam-2003-the-telgi-story",
+    "title": "Scam 2003: The Telgi Story",
+    "year": 2023,
+    "type": "series",
+    "language": "Hindi",
+    "imdb_rating": 7.9,
+    "imdb_id": "tt28804856",
+    "imdb_url": "https://www.imdb.com/title/tt28804856/",
+    "hook": "From the makers of Scam 1992, Gagan Dev Riar shines as Abdul Karim Telgi, a fruit-seller who engineered India's massive counterfeit stamp-paper racket across states.",
+    "where_to_watch": "Sony LIV (in the US via sonyliv.com or the Sony LIV channel on YouTube Primetime Channels)",
+    "trailer_url": "https://www.youtube.com/watch?v=3b56wT4d03s",
+    "trailer_lang": "Hindi",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BZGE3M2M2YjUtZDhjYS00NTlhLThiY2UtMzY3MDIzYTRjNzY0XkEyXkFqcGc@._V1_UX600_.jpg",
+    "kid_safe": false,
+    "week": "2026-12-25",
+    "source": "Sony LIV (US via sonyliv.com / YouTube Primetime Channels). Praised by Rediff ('Yet Another Winner', hailing Gagan Dev Riar) and The Hindu (compelling, though below Scam 1992's sweep). IMDb 7.9 (11.5K votes). Crime/fraud drama; not for a 9-year-old.",
+    "status": "new",
+    "endorsements": [
+      {
+        "name": "Rediff",
+        "url": "https://www.rediff.com/movies/report/scam-2003-the-telgi-story-review/20230901.htm"
+      },
+      {
+        "name": "The Hindu",
+        "url": "https://www.thehindu.com/entertainment/movies/scam-2003-the-telgi-story-series-review-a-real-fake/article67259698.ece"
+      }
+    ],
+    "slot": "exploit",
+    "sources": [
+      "rediff-movies",
+      "the-hindu-reviews"
+    ]
+  },
+  {
+    "id": "main-vaapas-aaunga",
+    "title": "Main Vaapas Aaunga",
+    "year": 2026,
+    "type": "movie",
+    "language": "Hindi",
+    "imdb_rating": 7.9,
+    "imdb_id": "tt37333137",
+    "imdb_url": "https://www.imdb.com/title/tt37333137/",
+    "hook": "Imtiaz Ali's poignant cross-border drama follows a 95-year-old Partition survivor (Naseeruddin Shah) longing to revisit Sargodha, guided by his grandson (Diljit Dosanjh).",
+    "where_to_watch": "Netflix (US)",
+    "trailer_url": "https://www.youtube.com/watch?v=eVteADg_cT0",
+    "trailer_lang": "Hindi",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNDBkOWNiZGEtMjdkMy00MTEzLTgyYWItMDI4OGEyYzE3MDc4XkEyXkFqcGc@._V1_UX600_.jpg",
+    "kid_safe": false,
+    "week": "2026-12-25",
+    "source": "Netflix (US). Picked in Sukanya Verma's Best Hindi Films of 2026 (Rediff, Dec 23); praised by The Hindu ('a love story for the ages'), THR India ('a euphoric ode to humanity' with an all-time Naseeruddin Shah turn), and Shubhra Gupta / The Indian Express (3/5). IMDb 7.9 (14.9K votes). Partition violence themes; not for a 9-year-old.",
+    "status": "new",
+    "endorsements": [
+      {
+        "name": "The Hindu",
+        "url": "https://www.thehindu.com/entertainment/movies/main-vaapas-aaunga-movie-review-imtiaz-ali-naseeruddin-shah-diljit-dosanjh/article71088701.ece"
+      },
+      {
+        "name": "The Hollywood Reporter India",
+        "url": "https://www.hollywoodreporterindia.com/reviews/theatrical/main-vaapas-aaunga-movie-review-imtiaz-ali-returns-with-a-euphoric-ode-to-humanity-2"
+      },
+      {
+        "name": "Shubhra Gupta (The Indian Express, 3/5)",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/main-vaapas-aaunga-movie-review-diljit-dosanjh-partition-trauma-vedang-raina-sharvari-imtiaz-ali-film-10734466/"
+      },
+      {
+        "name": "Rediff (Best Hindi Films of 2026)",
+        "url": "https://www.rediff.com/movies/special/bollywood-2026-review-best-and-worst-hindi-movies-of-the-year/20261223.htm"
+      }
+    ],
+    "slot": "explore",
+    "sources": [
+      "the-hindu-reviews",
+      "thr-india-reviews",
+      "indian-express-reviews",
+      "rediff-movies"
+    ]
+  },
+  {
+    "id": "chiraiya",
+    "title": "Chiraiya",
+    "year": 2026,
+    "type": "series",
+    "language": "Hindi",
+    "imdb_rating": 7.9,
+    "imdb_id": "tt40828245",
+    "imdb_url": "https://www.imdb.com/title/tt40828245/",
+    "hook": "Divya Dutta anchors a traditional Lucknow household drama forced to confront marital abuse and silence when a newlywed sister-in-law speaks up.",
+    "where_to_watch": "Hulu (US; JioHotstar in India)",
+    "trailer_url": "https://www.youtube.com/watch?v=xa2v0noUq9E",
+    "trailer_lang": "Hindi",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYTc2NTMzYzktMGEzOS00MWY1LWI5NjMtMmIzYmQzN2JjYjgzXkEyXkFqcGc@._V1_UX600_.jpg",
+    "kid_safe": false,
+    "week": "2026-12-25",
+    "source": "Hulu (US; JioHotstar in India). Highlighted in Rediff's 10 Best OTT Shows of 2026 (Dec 18) and praised by The Hindu ('Divya Dutta uplifts the rough edges'; Indian Express 2.5/5 and THR India are mixed). IMDb 7.9 (15.4K votes). Mature domestic abuse subject; not for a 9-year-old.",
+    "status": "new",
+    "endorsements": [
+      {
+        "name": "The Hindu",
+        "url": "https://www.thehindu.com/entertainment/movies/chiraiya-series-review-divya-dutta-uplifts-the-rough-edges-of-this-timely-take-down-of-marital-rape/article70764849.ece"
+      },
+      {
+        "name": "Rediff (10 Best OTT Shows of 2026)",
+        "url": "https://www.rediff.com/movies/special/10-best-indian-ott-shows-of-2026/20261218.htm"
+      }
+    ],
+    "slot": "explore",
+    "sources": [
+      "the-hindu-reviews",
+      "rediff-movies"
+    ]
   }
 ]

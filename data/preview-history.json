@@ -50,7 +50,15 @@
         "checked": "2026-12-18",
         "status": "released",
         "note": "IMDb 7.4 (about 70.9K votes); still playing at both Fremont and Union City Cinemarks.",
-        "where": "In theaters: Cinemark Pacific Commons (Fremont: 7:45a, 11:25a, 3:05, 6:45, 10:25) and Cinemark Union Landing (Union City: 8:10a, 11:50a, 3:30, 7:10, 10:50)."
+        "where": "In theaters: Cinemark Pacific Commons (Fremont: 7:45a, 11:25a, 3:05, 6:45, 10:25) and Cinemark Union Landing (Union City: 8:10a, 11:50a, 3:30, 7:10, 10:50).",
+        "superseded_by": 7
+      },
+      {
+        "version": 7,
+        "checked": "2026-12-25",
+        "status": "released",
+        "note": "IMDb 7.4 unchanged; still playing at both Fremont and Union City Cinemarks.",
+        "where": "In theaters: Cinemark Pacific Commons (Fremont) and Cinemark Union Landing (Union City)."
       }
     ]
   },
@@ -58,7 +66,7 @@
     "id": "om-chapter-1-udhiram-the-blood-wood",
     "title": "OM Chapter 1: Udhiram - The Blood Wood",
     "release_date": "2026-11-20",
-    "imdb": "8.4",
+    "imdb": "7.9",
     "versions": [
       {
         "version": 1,
@@ -105,7 +113,15 @@
         "checked": "2026-12-18",
         "status": "released",
         "note": "Now streaming on Netflix US from Dec 18 (JustWatch US, Rediff); IMDb 8.4 (about 14.8K votes).",
-        "where": "Netflix (US), streaming from Dec 18 (JustWatch US, Rediff OTT guide); no longer in local theaters."
+        "where": "Netflix (US), streaming from Dec 18 (JustWatch US, Rediff OTT guide); no longer in local theaters.",
+        "superseded_by": 7
+      },
+      {
+        "version": 7,
+        "checked": "2026-12-25",
+        "status": "streaming",
+        "note": "IMDb dipped from 8.4 to 7.9 (16.7K votes); streaming on Netflix (US).",
+        "where": "Netflix (US)."
       }
     ]
   },
@@ -168,7 +184,7 @@
     "id": "avengers-doomsday",
     "title": "Avengers: Doomsday",
     "release_date": "2026-12-18",
-    "imdb": "6.9",
+    "imdb": "6.6",
     "versions": [
       {
         "version": 1,
@@ -215,7 +231,15 @@
         "checked": "2026-12-18",
         "status": "released",
         "note": "Released Dec 18; now rated IMDb 6.9 (about 93.9K votes). Playing on dozens of screens at both Cinemarks. Listed critics overwhelmingly negative (The Hindu, Indian Express, Sucharita Tyagi, Rediff, THR India, Sudhir Srinivasan).",
-        "where": "In theaters from Dec 18: Cinemark Pacific Commons (Fremont, incl. 3D) and Cinemark Union Landing (Union City, incl. 3D), dozens of daily showtimes"
+        "where": "In theaters from Dec 18: Cinemark Pacific Commons (Fremont, incl. 3D) and Cinemark Union Landing (Union City, incl. 3D), dozens of daily showtimes",
+        "superseded_by": 7
+      },
+      {
+        "version": 7,
+        "checked": "2026-12-25",
+        "status": "released",
+        "note": "IMDb dipped from 6.9 to 6.6 (235.1K votes), PG-13; critics remain overwhelmingly negative.",
+        "where": "In theaters: Cinemark Pacific Commons (Fremont, incl. 3D) and Cinemark Union Landing (Union City, incl. 3D)."
       }
     ]
   },
@@ -223,7 +247,7 @@
     "id": "dune-part-three",
     "title": "Dune: Part Three",
     "release_date": "2026-12-18",
-    "imdb": "7.9",
+    "imdb": "7.8",
     "versions": [
       {
         "version": 1,
@@ -270,7 +294,15 @@
         "checked": "2026-12-18",
         "status": "released",
         "note": "Released Dec 18; now rated IMDb 7.9 (about 32.2K votes). Playing at both Cinemarks. Critics mixed-to-positive (Indian Express & The Hindu positive/mixed; Rediff, THR India & Sucharita Tyagi negative).",
-        "where": "In theaters from Dec 18: Cinemark Pacific Commons (Fremont) and Cinemark Union Landing (Union City), multiple daily showtimes"
+        "where": "In theaters from Dec 18: Cinemark Pacific Commons (Fremont) and Cinemark Union Landing (Union City), multiple daily showtimes",
+        "superseded_by": 7
+      },
+      {
+        "version": 7,
+        "checked": "2026-12-25",
+        "status": "released",
+        "note": "IMDb 7.8 (105.2K votes, down from 7.9), PG-13; critics mixed-to-positive.",
+        "where": "In theaters: Cinemark Pacific Commons (Fremont) and Cinemark Union Landing (Union City)."
       }
     ]
   },
@@ -325,7 +357,7 @@
     "id": "panchayat-season-5",
     "title": "Panchayat (Season 5)",
     "release_date": "2026-12-03",
-    "imdb": "not yet rated",
+    "imdb": "9.0 (series)",
     "versions": [
       {
         "version": 1,
@@ -356,7 +388,15 @@
         "checked": "2026-12-18",
         "status": "released",
         "note": "No change: streaming on Prime Video US; series IMDb 9.0 (123.6K votes), Season 5 not separately rated.",
-        "where": "Prime Video (US), all 8 episodes streaming since Dec 3 (series IMDb 9.0 on 123.6K votes; Season 5 not separately rated)."
+        "where": "Prime Video (US), all 8 episodes streaming since Dec 3 (series IMDb 9.0 on 123.6K votes; Season 5 not separately rated).",
+        "superseded_by": 5
+      },
+      {
+        "version": 5,
+        "checked": "2026-12-25",
+        "status": "streaming",
+        "note": "No change; Prime Video (US; series IMDb 9.0, 124.0K votes; Season 5 not separately rated).",
+        "where": "Prime Video (US)."
       }
     ]
   },
@@ -364,7 +404,7 @@
     "id": "king-2026",
     "title": "King",
     "release_date": "2026-12-24",
-    "imdb": "not yet rated",
+    "imdb": "5.9",
     "versions": [
       {
         "version": 1,
@@ -395,7 +435,15 @@
         "checked": "2026-12-18",
         "status": "preview",
         "note": "Official Hindi trailer dropped Dec 15 (Red Chillies Entertainment, https://www.youtube.com/watch?v=ICA0FzFn1eE); not yet rated; Dec 24 local showtimes not on BigScreen yet.",
-        "where": "In theaters Dec 24 (worldwide). Local showtimes not listed on BigScreen yet (checked Dec 18)."
+        "where": "In theaters Dec 24 (worldwide). Local showtimes not listed on BigScreen yet (checked Dec 18).",
+        "superseded_by": 5
+      },
+      {
+        "version": 5,
+        "checked": "2026-12-25",
+        "status": "removed",
+        "note": "Released Dec 24; opened at IMDb 5.9 (22.4K votes, below the 6.0 floor). Listed critics overwhelmingly negative (Rediff 'Dead On Arrival', The Hindu, Indian Express, Sucharita Tyagi, Shan Prasher, Taran Adarsh 2/5; only Rahul Desai/THR India warm). Removed from active list.",
+        "where": "In theaters from Dec 24: Cinemark Pacific Commons (Fremont) and Cinemark Union Landing (Union City)."
       }
     ]
   },
@@ -434,7 +482,7 @@
     "id": "jumanji-open-world",
     "title": "Jumanji: Open World",
     "release_date": "2026-12-25",
-    "imdb": "not yet rated",
+    "imdb": "6.3",
     "versions": [
       {
         "version": 1,
@@ -457,7 +505,15 @@
         "checked": "2026-12-18",
         "status": "preview",
         "note": "LA premiere Dec 17 (Rediff); still not yet rated, PG-13, live action; Dec 25 local showtimes not on BigScreen yet.",
-        "where": "In theaters Dec 25 (US, Sony). Local showtimes not listed on BigScreen yet (checked Dec 18)."
+        "where": "In theaters Dec 25 (US, Sony). Local showtimes not listed on BigScreen yet (checked Dec 18).",
+        "superseded_by": 4
+      },
+      {
+        "version": 4,
+        "checked": "2026-12-25",
+        "status": "released",
+        "note": "Released Dec 25; IMDb 6.3 (1.4K votes), PG-13 (no kid-safe tag). Live action, not animation. Critics mixed (Metacritic 43, Rotten Tomatoes 51%).",
+        "where": "In theaters from Dec 25: Cinemark Pacific Commons (Fremont, incl. 3D) and Cinemark Union Landing (Union City, incl. 3D)."
       }
     ]
   },
@@ -480,7 +536,15 @@
         "checked": "2026-12-18",
         "status": "preview",
         "note": "No change: Jan 21, 2027; trailer only, not yet rated; no local showtimes yet.",
-        "where": "In theaters Jan 21, 2027. Local showtimes not listed yet (checked Dec 18)."
+        "where": "In theaters Jan 21, 2027. Local showtimes not listed yet (checked Dec 18).",
+        "superseded_by": 3
+      },
+      {
+        "version": 3,
+        "checked": "2026-12-25",
+        "status": "preview",
+        "note": "No change since Dec 10 trailer drop; opens Jan 21, 2027. Not yet rated or reviewed.",
+        "where": "In theaters Jan 21, 2027."
       }
     ]
   },
@@ -495,7 +559,15 @@
         "checked": "2026-12-18",
         "status": "preview",
         "note": "New preview: major Hindi comedy (Jan 8, 2027, Rohit Shetty; Ajay Devgn + Akshay Kumar); official trailer dropped Dec 18.",
-        "where": "In theaters Jan 8, 2027. Local showtimes not listed yet (checked Dec 18)."
+        "where": "In theaters Jan 8, 2027. Local showtimes not listed yet (checked Dec 18).",
+        "superseded_by": 2
+      },
+      {
+        "version": 2,
+        "checked": "2026-12-25",
+        "status": "preview",
+        "note": "No change since Dec 18 trailer drop; opens Jan 8, 2027. Not yet rated or reviewed.",
+        "where": "In theaters Jan 8, 2027."
       }
     ]
   }

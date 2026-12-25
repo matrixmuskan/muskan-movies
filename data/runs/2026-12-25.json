@@ -1,0 +1,126 @@
+{
+  "week": "2026-12-25",
+  "version": 1,
+  "discovery_started": "2026-12-25T11:53:00-10:00",
+  "built_by": "weekly build (additive; old scratch build.py not used); staged in /workspace/muskan-movies/run20261225/staging",
+  "feedback_processed": {
+    "new_site_feedback": 0,
+    "new_chat_feedback": 0,
+    "note": "Checked private matrixmuskan/muskan-movies-feedback/feedback/2026/ via cursor-github; latest entry remains 2026-12-10T07-15-18.226Z-sapne-vs-everyone.json (already processed in 2026-12-11 run). No new chat feedback since Dec 18."
+  },
+  "sources_checked": {
+    "youtube_rss_7d": "All 18 YouTube channels from data/sources.json via RSS (window Dec 18-25) plus TVF official: sucharita-tyagi (3), abhi-ka-review (4), tried-and-refused (4), suraj-kumar-review (6), thr-india (15), yogi-bolta-hai (12), shan-prasher (4), baradwaj-rangan (15), deepak-bhurani (15), sudhir-srinivasan (8), india-movie-dekho (0), barbell-pitch-meetings (5), thyview (15), filmy-geeks (3), factcityindia (2), filmxpro (4), filmy-reminder (4), tvf-official (15).",
+    "x_public_posts": "x search_posts_all (Dec 18-25): rahul-desai (King warm review, Chaar Diwaari positive, Adhure Hum Adhure Tum negative), shubhra-gupta, baradwaj-rangan, sudhir-srinivasan (Irandu Vaanam rave), sucharita-tyagi (@Su4ita: King 'atrocious'), taran-adarsh (King 2/5 'FLAWED', Avengers: Doomsday box office), thyview (Rendu Aakashalu & Reality praise, Cliff Booth review).",
+    "review_site_rss": [
+      "indian-express-reviews (RSS: King, Dada, Athimanoharam, Adhure Hum Adhure Tum)",
+      "the-hindu-reviews (RSS: Irandu Vaanam positive, King, Dada, Athimanoharam, Adhure Hum Adhure Tum, Reality, Thagappan, Anna From Mexico, Aakasamlo Oka Tara)",
+      "rediff-movies (RSS: Best and Worst Hindi Films of 2026 Dec 23, OTT Releases This Week Dec 25, King 'Dead On Arrival', Adhure Hum Adhure Tum 'Corny Romance', South Movie Releases Dec 22)",
+      "fcg (fcgreviews.com home page read: King reviews negative)",
+      "thr-india-reviews (hollywoodreporterindia.com/reviews read: Harry Potter series negative, Athimanoharam mixed, Dada negative, King warm, Adhure Hum Adhure Tum negative, Chaar Diwaari positive, Cliff Booth positive)"
+    ],
+    "local_theaters": [
+      "Cinemark Pacific Commons Fremont (BigScreen theater=29354, Dec 25)",
+      "Cinemark Union Landing Union City (BigScreen theater=5994, Dec 25)"
+    ],
+    "ott_and_availability": "JustWatch US GraphQL, Rediff Dec 25 OTT guide, Sony LIV US (sonyliv.com / YouTube Primetime Channels), Hulu US, Tubi/Plex/YouTube Free/Fawesome.",
+    "blockbusters": "King (released Dec 24, IMDb 5.9, both Cinemarks, removed for downtrend), Jumanji: Open World (released Dec 25, IMDb 6.3, PG-13, both Cinemarks), Avengers: Doomsday (IMDb 6.6, both Cinemarks), Dune: Part Three (IMDb 7.8, both Cinemarks), Golmaal 5 (Jan 8, 2027), Love & War (Jan 21, 2027), Ramayana Part 1 (IMDb 8.0, Union City) / Part 2 (Nitesh Tiwari THR India Dec 22 update).",
+    "imdb": "IMDb public GraphQL (caching.graphql.imdb.com with x-imdb-client-name header) and suggestion API; all 59 active/preview titles rechecked and all new picks verified."
+  },
+  "coverage_gaps": [
+    "Instagram-only sources skipped by design (the-indian-web-series, karan-mirchandani; india-movie-dekho Instagram)",
+    "Facebook-only sources (ormax-media, ottplay) not machine-readable; no Ormax chart read",
+    "india-movie-dekho had 0 YouTube uploads in the Dec 18-25 window",
+    "YouTube video transcripts were not fetched; no endorsement was inferred from a YouTube title alone",
+    "Scam 2003: The Telgi Story US availability rests on Sony LIV US access (sonyliv.com / YouTube Primetime Channels); JustWatch US does not list Sony LIV offers",
+    "No brand-new eligible local theatrical pick this Friday because King (IMDb 5.9, already previewed) and Jumanji: Open World (IMDb 6.3, already previewed) were in preview-history, and the other new openings failed IMDb 6.0, critic reviews, or the 9-year-old Hollywood bar"
+  ],
+  "candidates_file": "data/runs/candidates-2026-12-25.json",
+  "selected": [
+    {
+      "id": "pink",
+      "slot": "exploit",
+      "platform": "Tubi / Plex / YouTube Free / Fawesome (US, free)",
+      "score": 0.8319,
+      "sources": [
+        "indian-express-reviews",
+        "the-hindu-reviews",
+        "rediff-movies"
+      ]
+    },
+    {
+      "id": "kohrra-season-2",
+      "slot": "exploit",
+      "platform": "Netflix (US)",
+      "score": 0.8057,
+      "sources": [
+        "thr-india-reviews",
+        "the-hindu-reviews",
+        "rediff-movies"
+      ]
+    },
+    {
+      "id": "scam-2003-the-telgi-story",
+      "slot": "exploit",
+      "platform": "Sony LIV (US)",
+      "score": 0.8018,
+      "sources": [
+        "rediff-movies",
+        "the-hindu-reviews"
+      ]
+    },
+    {
+      "id": "main-vaapas-aaunga",
+      "slot": "explore",
+      "platform": "Netflix (US)",
+      "score": 0.8009,
+      "sources": [
+        "the-hindu-reviews",
+        "thr-india-reviews",
+        "indian-express-reviews",
+        "rediff-movies"
+      ]
+    },
+    {
+      "id": "chiraiya",
+      "slot": "explore",
+      "platform": "Hulu (US)",
+      "score": 0.7805,
+      "sources": [
+        "the-hindu-reviews",
+        "rediff-movies"
+      ]
+    }
+  ],
+  "mix": {
+    "off_netflix_prime": 3,
+    "netflix_prime": 2,
+    "hollywood": 0,
+    "exploit": 3,
+    "explore": 2,
+    "hindi_original": 5,
+    "south_with_trailer_language_label": 0,
+    "kid_safe": 0
+  },
+  "ranking_tool_note": "tools/score_sources.py rank --record (week seed 2026-12-25) on a 7-title verified pool. The tool picked the exact five: Pink, Kohrra (Season 2), and Scam 2003: The Telgi Story as exploit; Main Vaapas Aaunga and Chiraiya as explore. Zero manual overrides.",
+  "previews": {
+    "updated": [
+      "king-2026 (released Dec 24; IMDb 5.9, 22.4K votes, below 6.0 floor; both Cinemarks; critics overwhelmingly negative -> removed)",
+      "jumanji-open-world (released Dec 25; IMDb 6.3, 1.4K votes, PG-13; both Cinemarks incl. 3D; critics mixed)",
+      "avengers-doomsday (IMDb dipped 6.9 -> 6.6, 235.1K votes; still at both Cinemarks incl. 3D)",
+      "dune-part-three (IMDb 7.8, 105.2K votes; still at both Cinemarks)",
+      "the-hunger-games-sunrise-on-the-reaping (IMDb 7.4; still at both Cinemarks)",
+      "om-chapter-1-udhiram-the-blood-wood (IMDb 7.9, 16.7K votes; streaming on Netflix US)",
+      "golmaal-5 (no change; Jan 8, 2027)",
+      "love-and-war-2027 (no change; Jan 21, 2027)",
+      "panchayat-season-5 (no change; Prime Video US)"
+    ],
+    "added": []
+  },
+  "downtrend_removals": [
+    {
+      "id": "king-2026",
+      "title": "King",
+      "reason": "Opened Dec 24 at IMDb 5.9 (22.4K votes, below 6.0 floor) with overwhelmingly negative critic reviews across listed sources."
+    }
+  ]
+}
