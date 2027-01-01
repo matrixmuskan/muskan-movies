@@ -1,0 +1,137 @@
+{
+  "week": "2027-01-01",
+  "version": 1,
+  "discovery_started": "2027-01-01T14:01:00-08:00",
+  "built_by": "weekly build (additive; old scratch build.py not used)",
+  "feedback_processed": {
+    "new_site_feedback": 0,
+    "new_chat_feedback": 0,
+    "note": "Checked private matrixmuskan/muskan-movies-feedback/feedback/ via gh; 24 files total, latest remains 2026-12-10T07-15-18.226Z-sapne-vs-everyone.json. No new chat feedback since Dec 25."
+  },
+  "sources_checked": {
+    "youtube_rss_7d": "All 18 YouTube channels from data/sources.json via RSS (window Dec 25, 2026 - Jan 1, 2027) plus TVF official: sucharita-tyagi (1), abhi-ka-review (6), tried-and-refused (5), suraj-kumar-review (8), thr-india (15), yogi-bolta-hai (10), shan-prasher (4), baradwaj-rangan (15), deepak-bhurani (15), sudhir-srinivasan (15), india-movie-dekho (0), barbell-pitch-meetings (2), thyview (15), filmy-geeks (2), factcityindia (3), filmxpro (5), filmy-reminder (2), tvf-official (15).",
+    "x_public_posts": "x search_posts_all (Dec 25 - Jan 1): taran-adarsh (Love & War new posters Jan 1 for Jan 21 worldwide IMAX release), sudhir-srinivasan (Meiyazhagan Jan 1 flashback praise), baradwaj-rangan, shubhra-gupta, rahul-desai, sucharita-tyagi, thyview.",
+    "review_site_rss": [
+      "indian-express-reviews (RSS + Spirit pre-teaser coverage)",
+      "the-hindu-reviews (RSS: Jumanji: Open World, Harry Potter, Spirit pre-teaser)",
+      "rediff-movies (RSS: Mysaa negative review, Jan 1 OTT Releases This Week, Best OTT Shows & Hindi Films of 2026)",
+      "fcg (fcgreviews.com home page: Irandu Vaanam raves, King, Dada, Makkal Kaavalan)",
+      "thr-india-reviews (hollywoodreporterindia.com/reviews: Mysaa negative, Harry Potter, Athimanoharam, Dada, King)"
+    ],
+    "local_theaters": [
+      "Cinemark Pacific Commons Fremont (BigScreen theater=29354, Jan 1, 2027: 13 titles)",
+      "Cinemark Union Landing Union City (BigScreen theater=5994, Jan 1, 2027: 19 titles)"
+    ],
+    "ott_and_availability": "JustWatch US GraphQL, Rediff Jan 1 OTT guide, Sony LIV US (SonyLIV Amazon Channel / sonyliv.com), Hulu US, Netflix US, Prime Video US.",
+    "blockbusters": "Added Spirit (Oct 29, 2027, Jan 1 pre-teaser). Updated Golmaal 5 (Jan 8, 2027, IMAX report), Love & War (Jan 21, 2027, new posters Jan 1), Jumanji: Open World (IMDb 6.2), Avengers: Doomsday (IMDb 6.5), Dune: Part Three (IMDb 7.7), Hunger Games (IMDb 7.3), King (already removed, IMDb 4.6), Ramayana Part 1 (IMDb 8.0, Union City) / Part 2 (officially Diwali 2028).",
+    "imdb": "IMDb public GraphQL (caching.graphql.imdb.com) rechecked all 64 active/preview titles and verified all new picks and preview."
+  },
+  "coverage_gaps": [
+    "Instagram-only sources skipped by design (the-indian-web-series, karan-mirchandani; india-movie-dekho Instagram)",
+    "Facebook-only sources (ormax-media, ottplay) not machine-readable",
+    "india-movie-dekho had 0 YouTube uploads in the Dec 25 - Jan 1 window",
+    "YouTube video transcripts were not fetched; no endorsement was inferred from a YouTube title alone",
+    "No brand-new eligible local theatrical pick this Friday: Mysaa opened unrated with negative critic reviews, Mr. Irrelevant (PG-13) is rated 13+ by Common Sense Media, Hexed is animation at IMDb 6.6, and other openings failed IMDb 6.0 or review/language checks"
+  ],
+  "candidates_file": "data/runs/candidates-2027-01-01.json",
+  "selected": [
+    {
+      "id": "tabbar",
+      "slot": "exploit",
+      "platform": "Sony LIV (US)",
+      "score": 0.8768,
+      "sources": [
+        "indian-express-reviews",
+        "shubhra-gupta",
+        "rediff-movies",
+        "the-hindu-reviews"
+      ]
+    },
+    {
+      "id": "meiyazhagan",
+      "slot": "exploit",
+      "platform": "Netflix (US; Hindi dub)",
+      "score": 0.8653,
+      "sources": [
+        "sudhir-srinivasan",
+        "the-hindu-reviews",
+        "indian-express-reviews",
+        "baradwaj-rangan"
+      ]
+    },
+    {
+      "id": "maamla-legal-hai",
+      "slot": "exploit",
+      "platform": "Netflix (US)",
+      "score": 0.8334,
+      "sources": [
+        "the-hindu-reviews",
+        "rediff-movies",
+        "thr-india-reviews"
+      ]
+    },
+    {
+      "id": "aarya",
+      "slot": "explore",
+      "platform": "Hulu (US)",
+      "score": 0.8294,
+      "sources": [
+        "the-hindu-reviews",
+        "indian-express-reviews",
+        "rediff-movies"
+      ]
+    },
+    {
+      "id": "kishkindha-kaandam",
+      "slot": "explore",
+      "platform": "Hulu (US; Hindi dub)",
+      "score": 0.7336,
+      "sources": [
+        "the-hindu-reviews",
+        "baradwaj-rangan"
+      ]
+    }
+  ],
+  "mix": {
+    "off_netflix_prime": 3,
+    "netflix_prime": 2,
+    "hollywood": 0,
+    "exploit": 3,
+    "explore": 2,
+    "hindi_original": 3,
+    "south_with_trailer_language_label": 2,
+    "kid_safe": 0
+  },
+  "ranking_tool_note": "tools/score_sources.py rank --record (week seed 2027-01-01) on a 6-title verified pool selected Tabbar, Meiyazhagan, and Maamla Legal Hai as exploit, and Aarya and Kishkindha Kaandam as explore. Zero manual overrides.",
+  "previews": {
+    "added": [
+      "spirit-2027 (Prabhas, Triptii Dimri, dir. Sandeep Reddy Vanga; Jan 1 pre-teaser 'Dhadkan Teri'; Oct 29, 2027 / Diwali; not yet rated)"
+    ],
+    "updated": [
+      "maatrubhumi (IMDb 7.9 -> 3.4, 21.0K votes -> removed)",
+      "yeh-prem-mol-liya (IMDb 7.8 -> 5.8, 9.7K votes -> removed)",
+      "king-2026 (already removed; IMDb 5.9 -> 4.6, 54.5K votes)",
+      "jumanji-open-world (IMDb 6.3 -> 6.2, 11.5K votes; both Cinemarks)",
+      "avengers-doomsday (IMDb 6.6 -> 6.5, 285.7K votes; both Cinemarks)",
+      "dune-part-three (IMDb 7.8 -> 7.7, 149.3K votes; both Cinemarks)",
+      "the-hunger-games-sunrise-on-the-reaping (IMDb 7.4 -> 7.3, 86.4K votes; both Cinemarks)",
+      "om-chapter-1-udhiram-the-blood-wood (IMDb 7.9 -> 7.0, 17.8K votes; Netflix US)",
+      "eetha (IMDb 9.0 -> 8.0, 10.8K votes)",
+      "golmaal-5 (Jan 8, 2027; IMAX release reported in India)",
+      "love-and-war-2027 (Jan 21, 2027; new posters unveiled Jan 1, worldwide Hindi/Tamil/Telugu/IMAX)",
+      "panchayat-season-5 (no change; Prime Video US)"
+    ]
+  },
+  "downtrend_removals": [
+    {
+      "id": "maatrubhumi",
+      "title": "Maatrubhumi",
+      "reason": "IMDb rating dropped from 7.9 to 3.4 (21.0K votes, well below the 6.0 floor)."
+    },
+    {
+      "id": "yeh-prem-mol-liya",
+      "title": "Yeh Prem Mol Liya",
+      "reason": "IMDb rating dropped from 7.8 to 5.8 (9.7K votes, below the 6.0 floor)."
+    }
+  ]
+}

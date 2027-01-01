@@ -1,0 +1,226 @@
+{
+  "week": "2027-01-01",
+  "discovery_time": "2027-01-01T14:01:00-08:00",
+  "candidates": [
+    {
+      "id": "tabbar",
+      "title": "Tabbar",
+      "imdb_id": "tt15404324",
+      "imdb_rating": 8.2,
+      "platform": "Sony LIV (US)",
+      "origin": "reviewer (Indian Express, Rediff, The Hindu)",
+      "decision": "selected",
+      "slot": "exploit",
+      "score": 0.8768,
+      "reason": "Top-ranked off-Netflix/Prime Hindi crime thriller; strong rustic Punjab family tension."
+    },
+    {
+      "id": "meiyazhagan",
+      "title": "Meiyazhagan",
+      "imdb_id": "tt26758372",
+      "imdb_rating": 8.5,
+      "platform": "Netflix (US; Hindi dub)",
+      "origin": "reviewer (Sudhir Srinivasan Jan 1, 2027 video/X + The Hindu, Indian Express, Baradwaj Rangan)",
+      "decision": "selected",
+      "slot": "exploit",
+      "score": 0.8653,
+      "reason": "Fresh Jan 1 reviewer highlight from Sudhir Srinivasan; acclaimed warm small-town Tamil slice-of-life with Hindi dub."
+    },
+    {
+      "id": "maamla-legal-hai",
+      "title": "Maamla Legal Hai",
+      "imdb_id": "tt31183656",
+      "imdb_rating": 8.0,
+      "platform": "Netflix (US)",
+      "origin": "reviewer (Rediff, The Hindu, THR India)",
+      "decision": "selected",
+      "slot": "exploit",
+      "score": 0.8334,
+      "reason": "Highly rated Hindi courtroom comedy matching humor + legal taste weights."
+    },
+    {
+      "id": "aarya",
+      "title": "Aarya",
+      "imdb_id": "tt12448030",
+      "imdb_rating": 7.7,
+      "platform": "Hulu (US)",
+      "origin": "reviewer (The Hindu, Indian Express, Rediff)",
+      "decision": "selected",
+      "slot": "explore",
+      "score": 0.8294,
+      "reason": "Off-Netflix/Prime Hindi crime/family thriller; selected as explore slot (Rediff unrated)."
+    },
+    {
+      "id": "kishkindha-kaandam",
+      "title": "Kishkindha Kaandam",
+      "imdb_id": "tt15980138",
+      "imdb_rating": 8.0,
+      "platform": "Hulu (US; Hindi dub)",
+      "origin": "reviewer (The Hindu, Baradwaj Rangan)",
+      "decision": "selected",
+      "slot": "explore",
+      "score": 0.7336,
+      "reason": "Off-Netflix/Prime acclaimed Malayalam mystery thriller with Hindi dub; selected as explore slot."
+    },
+    {
+      "id": "piku",
+      "title": "Piku",
+      "imdb_id": "tt3767372",
+      "imdb_rating": 7.6,
+      "platform": "Sony LIV (US)",
+      "origin": "reviewer (Rediff)",
+      "decision": "not_selected",
+      "reason": "Qualified off-Netflix/Prime Hindi comedy-drama, outranked by the top five in score_sources.py."
+    },
+    {
+      "id": "spirit-2027",
+      "title": "Spirit",
+      "imdb_id": "tt15547882",
+      "imdb_rating": null,
+      "platform": "In theaters Oct 29, 2027",
+      "origin": "reviewer (6 YouTube channels + The Hindu + Indian Express Jan 1 pre-teaser)",
+      "decision": "added_as_preview",
+      "reason": "Major Prabhas x Sandeep Reddy Vanga blockbuster; pre-teaser dropped Jan 1, 2027; added as clearly labeled not-yet-rated preview."
+    },
+    {
+      "id": "mysaa",
+      "title": "Mysaa",
+      "imdb_id": "tt37454145",
+      "imdb_rating": null,
+      "platform": "In theaters (Fremont & Union City)",
+      "origin": "local theater + THR India + Rediff + Thyview",
+      "decision": "excluded",
+      "reason": "Opened Jan 1 with no IMDb rating yet and negative reviews from THR India ('Arbitrary, Unwieldy drama') and Rediff ('Bloated Action Drama')."
+    },
+    {
+      "id": "irandu-vaanam",
+      "title": "Irandu Vaanam",
+      "imdb_id": "tt26439541",
+      "imdb_rating": 9.2,
+      "platform": "India theaters only (US OTT expected late Jan/Feb)",
+      "origin": "reviewer (Tried & Refused, Suraj Kumar, Abhi Ka Review, Deepak Bhurani, Sudhir Srinivasan, FCG, Thyview)",
+      "decision": "excluded",
+      "reason": "Rave reviews and IMDb 9.2, but not playing at Fremont/Union City Cinemarks and not yet streaming in the US."
+    },
+    {
+      "id": "mr-irrelevant",
+      "title": "Mr. Irrelevant",
+      "imdb_id": "tt30093348",
+      "imdb_rating": 7.7,
+      "platform": "In theaters (Fremont & Union City)",
+      "origin": "local theater",
+      "decision": "excluded",
+      "reason": "Hollywood PG-13 sports drama rated 13+ by Common Sense Media (cancer/hospital scenes, language, implied sexual content); fails conservative 9-year-old Hollywood bar."
+    },
+    {
+      "id": "hexed",
+      "title": "Hexed",
+      "imdb_id": "tt38077943",
+      "imdb_rating": 6.6,
+      "platform": "In theaters (Fremont & Union City)",
+      "origin": "local theater",
+      "decision": "excluded",
+      "reason": "Disney animation at IMDb 6.6; fails 'no animation except Inside Out-level blockbusters' rule."
+    },
+    {
+      "id": "focker-in-law",
+      "title": "Focker In-Law",
+      "imdb_id": "tt34966140",
+      "imdb_rating": 6.2,
+      "platform": "In theaters (Union City)",
+      "origin": "local theater",
+      "decision": "excluded",
+      "reason": "Hollywood PG-13 adult comedy; fails 9-year-old bar."
+    },
+    {
+      "id": "pendulum",
+      "title": "Pendulum",
+      "imdb_id": "tt34378250",
+      "imdb_rating": 4.6,
+      "platform": "In theaters (Union City)",
+      "origin": "local theater",
+      "decision": "excluded",
+      "reason": "R-rated horror at IMDb 4.6; fails IMDb 6.0 floor and no-heavy-horror rule."
+    },
+    {
+      "id": "visa-vintara-saradaga",
+      "title": "VISA - Vintara Saradaga",
+      "imdb_id": "tt32029049",
+      "imdb_rating": null,
+      "platform": "In theaters (Union City)",
+      "origin": "local theater",
+      "decision": "excluded",
+      "reason": "Not yet rated on IMDb (0 votes), no verified positive critic reviews."
+    },
+    {
+      "id": "reality-2026",
+      "title": "Reality",
+      "imdb_id": "tt52803199",
+      "imdb_rating": 6.7,
+      "platform": "In theaters (Union City)",
+      "origin": "local theater + Thyview + Filmy Geeks + Barbell",
+      "decision": "excluded",
+      "reason": "Telugu-only at Union City; no Hindi dub or confirmed positive consensus across established critics."
+    },
+    {
+      "id": "phule",
+      "title": "Phule",
+      "imdb_id": "tt21108804",
+      "imdb_rating": 8.0,
+      "platform": "Prime Video (India; US JustWatch unlisted)",
+      "origin": "Rediff Jan 1 OTT guide",
+      "decision": "excluded",
+      "reason": "Mixed/negative reviews (Indian Express 2.5/5, The Hindu 'more educative than immersive', THR India 'Bland Storytelling') and US Prime availability not confirmed on JustWatch."
+    },
+    {
+      "id": "mayan-chapter-1",
+      "title": "Mayan: Chapter 1",
+      "imdb_id": "tt40919730",
+      "imdb_rating": 7.3,
+      "platform": "JioHotstar (India)",
+      "origin": "Rediff Jan 1 OTT guide + Deepak Bhurani",
+      "decision": "excluded",
+      "reason": "Supernatural occult horror (fails no-heavy-horror rule) and US streaming unverified."
+    },
+    {
+      "id": "hello-kadhal",
+      "title": "Hello Kadhal",
+      "imdb_id": "tt39164868",
+      "imdb_rating": 7.1,
+      "platform": "ZEE5 (India; US JustWatch unlisted)",
+      "origin": "Rediff Jan 1 OTT guide",
+      "decision": "excluded",
+      "reason": "US streaming availability unverified on JustWatch and light romance weight."
+    },
+    {
+      "id": "sirf-ek-bandaa-kaafi-hai",
+      "title": "Sirf Ek Bandaa Kaafi Hai",
+      "imdb_id": "tt24485052",
+      "imdb_rating": 8.0,
+      "platform": "ZEE5 (geo-restricted in US)",
+      "origin": "reviewer (The Hindu, Rediff)",
+      "decision": "excluded",
+      "reason": "Geo-restricted in the US on ZEE5 (requires VPN); fails verified US availability check."
+    },
+    {
+      "id": "special-ops",
+      "title": "Special OPS",
+      "imdb_id": "tt11854694",
+      "imdb_rating": 8.5,
+      "platform": "Hulu (US)",
+      "origin": "OTT discovery",
+      "decision": "excluded",
+      "reason": "Mixed/negative reviews from Indian Express (2/5) and Rediff."
+    },
+    {
+      "id": "waiting-hai",
+      "title": "Waiting Hai",
+      "imdb_id": "tt40617568",
+      "imdb_rating": 6.6,
+      "platform": "Amazon MX Player (India)",
+      "origin": "Rediff 10 Best OTT Shows of 2026",
+      "decision": "excluded",
+      "reason": "US streaming availability not confirmed on JustWatch."
+    }
+  ]
+}

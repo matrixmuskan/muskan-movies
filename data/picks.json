@@ -5,7 +5,7 @@
     "year": 2026,
     "type": "movie",
     "language": "Hindi",
-    "imdb_rating": 6.5,
+    "imdb_rating": 6.4,
     "imdb_id": "tt31806773",
     "imdb_url": "https://www.imdb.com/title/tt31806773/",
     "hook": "Amnesiac Pakistani mole wakes up convinced he's India's most patriotic spy - Ayushmann spy comedy.",
@@ -104,7 +104,7 @@
     "year": 2026,
     "type": "movie",
     "language": "Hindi",
-    "imdb_rating": 7.4,
+    "imdb_rating": 6.9,
     "imdb_id": "tt36267730",
     "imdb_url": "https://www.imdb.com/title/tt36267730/",
     "hook": "Manoj Bajpayee is the one flat-owner refusing a builder's buyout - a middle-class standoff.",
@@ -288,7 +288,7 @@
     "year": 2026,
     "type": "series",
     "language": "Hindi",
-    "imdb_rating": 7.3,
+    "imdb_rating": 6.6,
     "imdb_id": "tt49702110",
     "imdb_url": "https://www.imdb.com/title/tt49702110/",
     "hook": "An overprotective dad tries to sabotage his teen daughter's love life - warm father-daughter comedy.",
@@ -316,7 +316,7 @@
     "year": 2023,
     "type": "movie",
     "language": "Hindi",
-    "imdb_rating": 7.3,
+    "imdb_rating": 6.6,
     "imdb_id": "tt24226306",
     "imdb_url": "https://www.imdb.com/title/tt24226306/",
     "hook": "True story of India's first female sumo wrestler turning her weight into her weapon.",
@@ -962,7 +962,7 @@
     "year": 2026,
     "type": "movie",
     "language": "Tamil (Hindi audio on Prime Video)",
-    "imdb_rating": 7.6,
+    "imdb_rating": 7.4,
     "imdb_id": "tt33318732",
     "imdb_url": "https://www.imdb.com/title/tt33318732/",
     "hook": "Retired jailer Tiger Muthuvel Pandian is dragged back when an idol-smuggling gang threatens his family. Rajinikanth action-comedy with Hrithik Roshan and Mohanlal.",
@@ -1015,7 +1015,7 @@
     "year": 2026,
     "type": "movie",
     "language": "English",
-    "imdb_rating": 7.4,
+    "imdb_rating": 7.3,
     "imdb_id": "tt32558705",
     "imdb_url": "https://www.imdb.com/title/tt32558705/",
     "hook": "Released today: Haymitch's 50th Hunger Games (Joseph Zada). Early reviews are lukewarm (Indian Express: snoozefest; The Hindu: familiar). PG-13 violence, not for a 9-year-old.",
@@ -1037,7 +1037,7 @@
     "year": 2026,
     "type": "movie",
     "language": "Tamil (Hindi trailer and Hindi-dub reviews exist; local shows are Tamil and Telugu)",
-    "imdb_rating": 7.9,
+    "imdb_rating": 7.0,
     "imdb_id": "tt34515768",
     "imdb_url": "https://www.imdb.com/title/tt34515768/",
     "hook": "Released today: Dhanush goes undercover against a red-sanders smuggling ring, Sai Pallavi leads the task force, Mammootty is the smuggler. Reviews are mixed. Not for a 9-year-old.",
@@ -1060,7 +1060,7 @@
     "year": 2026,
     "type": "movie",
     "language": "Hindi",
-    "imdb_rating": 7.9,
+    "imdb_rating": 3.4,
     "imdb_id": "tt27610832",
     "imdb_url": "https://www.imdb.com/title/tt27610832/",
     "hook": "Salman Khan's Galwan-inspired India-China border drama. Now IMDb 8.4 even though most listed critics were negative.",
@@ -1070,11 +1070,12 @@
     "kid_safe": false,
     "week": "2026-11-13",
     "source": "Update v5 (Dec 11): IMDb 8.4 on about 19.6K votes; left both local Cinemarks in week 2. Tried & Refused: a disaster (Dec 9); Shan Prasher negative. v4 (Dec 4): released; critics mostly negative (Taran Adarsh 1.5/5, Rahul Desai, The Indian Express, Rediff, Deepak Bhurani 3.5/10); The Hindu kinder. v3 (Nov 27): Dec 4 confirmed, UA 16+. v2 (Nov 20): trailer reactions mixed. v1: Nov 13 preview.",
-    "status": "new",
+    "status": "removed",
     "endorsements": [],
     "preview": true,
     "release_date": "2026-12-04",
-    "preview_note": "Update Dec 11: IMDb 8.4 despite negative critics; no longer in local theaters. Update of the Nov 13 preview, not a new pick."
+    "preview_note": "Update Dec 11: IMDb 8.4 despite negative critics; no longer in local theaters. Update of the Nov 13 preview, not a new pick.",
+    "removed_reason": "IMDb rating dropped from 7.9 to 3.4 (about 21.0K votes, well below the 6.0 floor) as of Jan 1, 2027."
   },
   {
     "id": "avengers-doomsday",
@@ -1082,7 +1083,7 @@
     "year": 2026,
     "type": "movie",
     "language": "English",
-    "imdb_rating": 6.6,
+    "imdb_rating": 6.5,
     "imdb_id": "tt21357150",
     "imdb_url": "https://www.imdb.com/title/tt21357150/",
     "hook": "Preview, not yet reviewed: the Avengers, Fantastic Four and X-Men face Doctor Doom (Robert Downey Jr.). CGI-heavy live action, PG-13.",
@@ -1104,7 +1105,7 @@
     "year": 2026,
     "type": "movie",
     "language": "English",
-    "imdb_rating": 7.8,
+    "imdb_rating": 7.7,
     "imdb_id": "tt31378509",
     "imdb_url": "https://www.imdb.com/title/tt31378509/",
     "hook": "Preview, not yet reviewed: Paul Atreides faces plots and a galaxy-wide holy war (Timothee Chalamet, Zendaya). CGI-heavy live action, PG-13.",
@@ -1126,7 +1127,7 @@
     "year": 2026,
     "type": "movie",
     "language": "Telugu",
-    "imdb_rating": 6.7,
+    "imdb_rating": 6.6,
     "imdb_id": "tt37501891",
     "imdb_url": "https://www.imdb.com/title/tt37501891/",
     "hook": "Eight years on, the Ee Nagaraniki Emaindi gang (Vishwak Sen and friends) try to make a survival film: a funny, self-aware Telugu friendship comedy. Reviews are split.",
@@ -1276,7 +1277,7 @@
     "year": 2026,
     "type": "movie",
     "language": "Hindi",
-    "imdb_rating": 7.8,
+    "imdb_rating": 5.8,
     "imdb_id": "tt27124947",
     "imdb_url": "https://www.imdb.com/title/tt27124947/",
     "hook": "Out today: Sooraj Barjatya's family drama with Ayushmann Khurrana and Sharvari. Not yet rated; most listed critics call it dated, though it is clean family viewing.",
@@ -1286,11 +1287,12 @@
     "kid_safe": false,
     "week": "2026-11-20",
     "source": "Update v3 (Dec 4): now rated, IMDb 8.0 (about 9.5K votes) despite mostly negative critics; week 2 at both Cinemarks. v2 (Nov 27): released, critics mostly negative or mixed, family-safe. v1 (Nov 20): trailer-only preview.",
-    "status": "new",
+    "status": "removed",
     "endorsements": [],
     "preview": true,
     "release_date": "2026-11-27",
-    "preview_note": "Update Dec 11: IMDb 7.8 (from 8.0); Union City only in week 3. Update of the Nov 20 preview, not a new pick."
+    "preview_note": "Update Dec 11: IMDb 7.8 (from 8.0); Union City only in week 3. Update of the Nov 20 preview, not a new pick.",
+    "removed_reason": "IMDb rating dropped from 7.8 to 5.8 (about 9.7K votes, below the 6.0 floor) as of Jan 1, 2027."
   },
   {
     "id": "aakasamlo-oka-tara",
@@ -1298,7 +1300,7 @@
     "year": 2026,
     "type": "movie",
     "language": "Telugu (Hindi version and Hindi trailer exist; local shows are Telugu)",
-    "imdb_rating": 8.6,
+    "imdb_rating": 8.4,
     "imdb_id": "tt33044571",
     "imdb_url": "https://www.imdb.com/title/tt33044571/",
     "hook": "A village girl dreams of becoming an astronaut, and her husband (Dulquer Salmaan) backs her against everyone: a warm, beautifully acted underdog drama. Some reviewers find the second half predictable.",
@@ -1342,7 +1344,7 @@
     "year": 2026,
     "type": "movie",
     "language": "Malayalam",
-    "imdb_rating": 7.5,
+    "imdb_rating": 7.3,
     "imdb_id": "tt44090225",
     "imdb_url": "https://www.imdb.com/title/tt44090225/",
     "hook": "Kunchacko Boban fights to clear his name and dig out the truth in a twisty Malayalam investigation thriller. Strong setup; critics say the last act wobbles.",
@@ -1435,7 +1437,7 @@
     "year": 2026,
     "type": "movie",
     "language": "Telugu (Hindi dub on Prime Video)",
-    "imdb_rating": 7.8,
+    "imdb_rating": 7.2,
     "imdb_id": "tt37645628",
     "imdb_url": "https://www.imdb.com/title/tt37645628/",
     "hook": "Biopic of Garividi Lakshmi, the unlettered North Andhra Burra Katha folk singer who rose to fame and then vanished; a filmmaker goes to her village to piece her story together.",
@@ -1486,7 +1488,7 @@
     "year": 2026,
     "type": "movie",
     "language": "Hindi",
-    "imdb_rating": 5.9,
+    "imdb_rating": 4.6,
     "imdb_id": "tt28228084",
     "imdb_url": "https://www.imdb.com/title/tt28228084/",
     "hook": "Preview: Shah Rukh Khan's action thriller from Siddharth Anand with Deepika Padukone and Suhana Khan. Songs are out; no trailer yet.",
@@ -1510,11 +1512,11 @@
     "year": 2026,
     "type": "movie",
     "language": "Telugu (no official Hindi trailer)",
-    "imdb_rating": 9.1,
+    "imdb_rating": 7.2,
     "imdb_id": "tt43731538",
     "imdb_url": "https://www.imdb.com/title/tt43731538/",
     "hook": "Nithiin plays a family-court stenographer who writes books on sexual health under eye-catching titles, and has to find the courage to own it with his outspoken wife (Aafiya Sayed) and family. Brave and well acted; critics call it uneven.",
-    "where_to_watch": "In theaters: Cinemark Pacific Commons (Fremont) and Cinemark Union Landing (Union City), Telugu with English subtitles",
+    "where_to_watch": "Netflix (US, streaming from Dec 31; Telugu with Hindi dub)",
     "trailer_url": "https://www.youtube.com/watch?v=cRLn0QiWoxY",
     "trailer_lang": "Telugu",
     "poster_url": "https://m.media-amazon.com/images/M/MV5BMmQ5ZjJjYjAtMGM3ZC00ZDlmLTk0MWQtYzRiYTJkNzljZjMxXkEyXkFqcGc@._V1_UX600_.jpg",
@@ -1636,7 +1638,7 @@
     "year": 2026,
     "type": "movie",
     "language": "Hindi",
-    "imdb_rating": 9.0,
+    "imdb_rating": 8.0,
     "imdb_id": "tt38840418",
     "imdb_url": "https://www.imdb.com/title/tt38840418/",
     "hook": "Shraddha Kapoor plays Tamasha legend Vithabai Narayangaonkar in Laxman Utekar's musical biopic. Now IMDb 8.9 though critics are split.",
@@ -1658,7 +1660,7 @@
     "year": 2026,
     "type": "movie",
     "language": "English",
-    "imdb_rating": 6.3,
+    "imdb_rating": 6.2,
     "imdb_id": "tt26735127",
     "imdb_url": "https://www.imdb.com/title/tt26735127/",
     "hook": "Preview: Dwayne Johnson, Kevin Hart, Jack Black and Karen Gillan return for a third Jumanji game adventure. Live action, not animation.",
@@ -1680,7 +1682,7 @@
     "year": 2026,
     "type": "movie",
     "language": "Tamil (no official Hindi trailer)",
-    "imdb_rating": 8.7,
+    "imdb_rating": 8.2,
     "imdb_id": "tt43748976",
     "imdb_url": "https://www.imdb.com/title/tt43748976/",
     "hook": "A trainee police sub-inspector in a Tamil Nadu town finds that his name, Ambethkar, marks his caste and turns his own station against him. Manikandan leads a tense, rock-solid drama; Vadivelu plays a senior cop.",
@@ -1777,7 +1779,7 @@
     "year": 2026,
     "type": "movie",
     "language": "Telugu (Hindi dub available)",
-    "imdb_rating": 8.5,
+    "imdb_rating": 8.4,
     "imdb_id": "tt43089752",
     "imdb_url": "https://www.imdb.com/title/tt43089752/",
     "hook": "Over a summer at his grandmother's village, a pressured rich boy befriends a poor, confident boy who has leased a mango tree to pay off his father's debt. Warm, funny and moving.",
@@ -1806,7 +1808,7 @@
     "year": 2026,
     "type": "movie",
     "language": "Hindi",
-    "imdb_rating": 7.7,
+    "imdb_rating": 7.3,
     "imdb_id": "tt28773062",
     "imdb_url": "https://www.imdb.com/title/tt28773062/",
     "hook": "Rajkummar Rao plays public prosecutor Ujjwal Nikam as he builds the 26/11 case against Ajmal Kasab. A courtroom drama whose second half lands hardest.",
@@ -1850,7 +1852,7 @@
     "endorsements": [],
     "preview": true,
     "release_date": "2027-01-21",
-    "preview_note": "Trailer only; not yet reviewed or rated. Certificate not announced, so no kid-safe tag."
+    "preview_note": "Preview (releasing Jan 21, 2027; Sanjay Leela Bhansali unveiled new posters on Jan 1 confirming worldwide Hindi, Tamil, Telugu, and IMAX release). Not yet rated or reviewed."
   },
   {
     "id": "freedom-at-midnight-season-2",
@@ -2058,7 +2060,7 @@
     "endorsements": [],
     "preview": true,
     "release_date": "2027-01-08",
-    "preview_note": "Trailer only (dropped Dec 18); not yet reviewed or rated. Certificate not announced, so no kid-safe tag."
+    "preview_note": "Preview (releasing next Friday, Jan 8, 2027; reportedly set for IMAX release in India). Not yet rated or reviewed; local Cinemark showtimes not listed yet."
   },
   {
     "id": "pink",
@@ -2249,5 +2251,221 @@
       "the-hindu-reviews",
       "rediff-movies"
     ]
+  },
+  {
+    "id": "tabbar",
+    "title": "Tabbar",
+    "year": 2021,
+    "type": "series",
+    "language": "Hindi",
+    "imdb_rating": 8.2,
+    "imdb_id": "tt15404324",
+    "imdb_url": "https://www.imdb.com/title/tt15404324/",
+    "hook": "In small-town Punjab, a retired police constable (Pavan Malhotra) and his wife (Supriya Pathak) go to extreme lengths to protect their sons after a fateful night spirals into a taut family crime thriller.",
+    "where_to_watch": "Sony LIV (in the US via SonyLIV Amazon Channel or sonyliv.com)",
+    "trailer_url": "https://www.youtube.com/watch?v=wcQCQc9beXw",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNTE3MjdkMDktNTM1Ni00MmEzLThjOWQtNWRiMGIyN2RhYjNhXkEyXkFqcGc@._V1_.jpg",
+    "kid_safe": false,
+    "week": "2027-01-01",
+    "source": "The Indian Express, Rediff, The Hindu",
+    "status": "new",
+    "slot": "exploit",
+    "sources": [
+      "indian-express-reviews",
+      "shubhra-gupta",
+      "rediff-movies",
+      "the-hindu-reviews"
+    ],
+    "endorsements": [
+      {
+        "name": "Shubhra Gupta (The Indian Express)",
+        "url": "https://indianexpress.com/article/entertainment/web-series/tabbar-review-pavan-malhotra-aces-every-single-frame-of-this-gripping-series-7573248/"
+      },
+      {
+        "name": "Rediff",
+        "url": "https://www.rediff.com/movies/review/tabbar-review/20211018.htm"
+      },
+      {
+        "name": "The Hindu (Best of 2021)",
+        "url": "https://www.thehindu.com/entertainment/movies/hindi-cinema-in-2021-from-83-to-sardar-udham-and-more/article38035835.ece"
+      }
+    ]
+  },
+  {
+    "id": "meiyazhagan",
+    "title": "Meiyazhagan",
+    "year": 2024,
+    "type": "movie",
+    "language": "Tamil (Hindi dub)",
+    "imdb_rating": 8.5,
+    "imdb_id": "tt26758372",
+    "imdb_url": "https://www.imdb.com/title/tt26758372/",
+    "hook": "Returning to his ancestral village for a family wedding after 22 years, a guarded man (Arvind Swamy) spends one unforgettable night with an impossibly warm relative (Karthi) whose name he cannot remember.",
+    "where_to_watch": "Netflix (US; Hindi dub available)",
+    "trailer_url": "https://www.youtube.com/watch?v=Ahp840_aCoI",
+    "trailer_lang": "Tamil",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYmJjY2RlNmEtYmE3ZC00ZjZhLWFjNGUtYWI4YjJjZjg0MDNmXkEyXkFqcGc@._V1_.jpg",
+    "kid_safe": false,
+    "week": "2027-01-01",
+    "source": "Sudhir Srinivasan, The Hindu, The Indian Express, Baradwaj Rangan",
+    "status": "new",
+    "slot": "exploit",
+    "sources": [
+      "sudhir-srinivasan",
+      "the-hindu-reviews",
+      "indian-express-reviews",
+      "baradwaj-rangan"
+    ],
+    "endorsements": [
+      {
+        "name": "Sudhir Srinivasan (Jan 1, 2027 Flashback)",
+        "url": "https://www.youtube.com/watch?v=fyj2KR4zqn0"
+      },
+      {
+        "name": "The Hindu",
+        "url": "https://www.thehindu.com/entertainment/movies/meiyazhagan-movie-review-karthi-and-arvind-swami-shoulder-this-spirited-bromance-drama/article68688040.ece"
+      },
+      {
+        "name": "The Indian Express (3.5/5)",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/meiyazhagan-movie-review-karthi-arvind-swamy-power-a-beautiful-ode-to-love-loss-and-belonging-9590025/"
+      },
+      {
+        "name": "Baradwaj Rangan",
+        "url": "https://baradwajrangan.wordpress.com/2024/09/27/karthi-and-arvind-swami-star-in-c-prem-kumars-meiyazhagan-a-sweet-leisurely-talky-story-about-broken-family-ties/"
+      }
+    ]
+  },
+  {
+    "id": "maamla-legal-hai",
+    "title": "Maamla Legal Hai",
+    "year": 2024,
+    "type": "series",
+    "language": "Hindi",
+    "imdb_rating": 8.0,
+    "imdb_id": "tt31183656",
+    "imdb_url": "https://www.imdb.com/title/tt31183656/",
+    "hook": "Ravi Kishan leads a chaotic, laugh-out-loud courtroom comedy set in Delhi's Patparganj district court, where quirky lawyers juggle bizarre real-life-inspired cases and big ambitions.",
+    "where_to_watch": "Netflix (US; Seasons 1-2)",
+    "trailer_url": "https://www.youtube.com/watch?v=0mWgD_DYJiY",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BODc4MzIwZTgtYWM5OS00Yzg1LWFlM2YtN2ZkNWZmMTVmZDg2XkEyXkFqcGc@._V1_.jpg",
+    "kid_safe": false,
+    "week": "2027-01-01",
+    "source": "Rediff, The Hindu, The Hollywood Reporter India",
+    "status": "new",
+    "slot": "exploit",
+    "sources": [
+      "the-hindu-reviews",
+      "rediff-movies",
+      "thr-india-reviews"
+    ],
+    "endorsements": [
+      {
+        "name": "Rediff (Season 1)",
+        "url": "https://www.rediff.com/movies/review/maamla-legal-hai-review/20240306.htm"
+      },
+      {
+        "name": "The Hindu (Season 2)",
+        "url": "https://www.thehindu.com/entertainment/movies/maamla-legal-hai-season-2-series-review-ravi-kishan-holds-court-with-bizarre-cases-bolder-laughs/article70819604.ece"
+      },
+      {
+        "name": "The Hollywood Reporter India (Season 2)",
+        "url": "https://www.hollywoodreporterindia.com/reviews/streaming/maamla-legal-hai-season-2-series-review-innocent-and-playful-until-proven-guilty"
+      }
+    ]
+  },
+  {
+    "id": "aarya",
+    "title": "Aarya",
+    "year": 2020,
+    "type": "series",
+    "language": "Hindi",
+    "imdb_rating": 7.7,
+    "imdb_id": "tt12448030",
+    "imdb_url": "https://www.imdb.com/title/tt12448030/",
+    "hook": "When her husband is murdered over a family drug syndicate, a devoted mother (Sushmita Sen) steps into the criminal underworld to protect her three children in Ram Madhvani's slick thriller.",
+    "where_to_watch": "Hulu (US; JioHotstar in India)",
+    "trailer_url": "https://www.youtube.com/watch?v=ZYajW2ePmFQ",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BZGQ3OGQ2ZjktODhlMy00YTg2LWIxOTEtYzI5Mjg3MGNkMDQzXkEyXkFqcGc@._V1_.jpg",
+    "kid_safe": false,
+    "week": "2027-01-01",
+    "source": "The Hindu, The Indian Express, Rediff",
+    "status": "new",
+    "slot": "explore",
+    "sources": [
+      "the-hindu-reviews",
+      "indian-express-reviews",
+      "rediff-movies"
+    ],
+    "endorsements": [
+      {
+        "name": "The Hindu",
+        "url": "https://www.thehindu.com/entertainment/reviews/aarya-review-crime-thriller-with-basic-storytelling-done-right/article31893190.ece"
+      },
+      {
+        "name": "The Indian Express (3/5)",
+        "url": "https://indianexpress.com/article/entertainment/web-series/aarya-review-sushmita-sen-6465902/"
+      },
+      {
+        "name": "Rediff",
+        "url": "https://www.rediff.com/movies/review/aarya-review/20200625.htm"
+      }
+    ]
+  },
+  {
+    "id": "kishkindha-kaandam",
+    "title": "Kishkindha Kaandam",
+    "year": 2024,
+    "type": "movie",
+    "language": "Malayalam (Hindi dub)",
+    "imdb_rating": 8.0,
+    "imdb_id": "tt15980138",
+    "imdb_url": "https://www.imdb.com/title/tt15980138/",
+    "hook": "A newlywed couple living near a monkey-inhabited forest reserve uncovers unsettling family secrets tied to a missing licensed gun and a retired army officer's fading memory.",
+    "where_to_watch": "Hulu (US; Hindi dub available; JioHotstar in India)",
+    "trailer_url": "https://www.youtube.com/watch?v=6jR7lL-o7js",
+    "trailer_lang": "Malayalam",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNjkyMWE0MGYtNGRmNC00ZmI2LWE0ODUtNTQ5ZjM3MjM3ZjliXkEyXkFqcGc@._V1_.jpg",
+    "kid_safe": false,
+    "week": "2027-01-01",
+    "source": "The Hindu, Baradwaj Rangan",
+    "status": "new",
+    "slot": "explore",
+    "sources": [
+      "the-hindu-reviews",
+      "baradwaj-rangan"
+    ],
+    "endorsements": [
+      {
+        "name": "The Hindu",
+        "url": "https://www.thehindu.com/entertainment/movies/kishkindha-kaandam-movie-review-a-flawless-screenplay-drives-this-intriguing-mystery-drama/article68638305.ece"
+      },
+      {
+        "name": "Baradwaj Rangan",
+        "url": "https://baradwajrangan.wordpress.com/2024/09/16/dinjith-ayyathans-kishkindha-kaandam-is-a-superb-mystery-thats-also-a-superb-existential-drama/"
+      }
+    ]
+  },
+  {
+    "id": "spirit-2027",
+    "title": "Spirit",
+    "year": 2027,
+    "type": "movie",
+    "language": "Telugu (Hindi dub)",
+    "imdb_rating": null,
+    "imdb_id": "tt15547882",
+    "imdb_url": "https://www.imdb.com/title/tt15547882/",
+    "hook": "Sandeep Reddy Vanga directs Prabhas as an incarcerated police officer alongside Triptii Dimri and Vivek Oberoi; the New Year's Day pre-teaser ('Dhadkan Teri') drew heavy buzz across reviewers.",
+    "where_to_watch": "In theaters Oct 29, 2027 (Diwali). Local showtimes not listed yet.",
+    "trailer_url": "https://www.youtube.com/watch?v=gXinW4g-Tt0",
+    "trailer_lang": "Hindi",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNzMxMDdiYzAtNGM0Ni00ZWQxLWI0ZTUtMzdkMjBkMzExYWZmXkEyXkFqcGc@._V1_.jpg",
+    "kid_safe": false,
+    "week": "2027-01-01",
+    "source": "ABHI KA REVIEW, Suraj Kumar Review, Yogi Bolta Hai, Shan Prasher, Deepak Bhurani, Thyview (pre-teaser buzz)",
+    "status": "new",
+    "preview": true,
+    "release_date": "2027-10-29",
+    "preview_note": "Preview (pre-teaser released Jan 1, 2027; theatrical release Oct 29, 2027 / Diwali). Not yet rated or reviewed; pre-teaser buzz only.",
+    "endorsements": []
   }
 ]

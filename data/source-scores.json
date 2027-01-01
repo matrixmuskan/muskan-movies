@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-18",
+  "updated": "2027-01-01",
   "method": "Beta-Bernoulli bandit per source, Thompson sampling for exploration; state rebuilt from the prior on every update",
   "prior": {
     "alpha": 2.0,
@@ -115,7 +115,7 @@
       "alpha": 3.0,
       "beta": 2.0,
       "n_obs": 1,
-      "surfaced": 1,
+      "surfaced": 2,
       "rated": 1,
       "stars_sum": 5,
       "stars_count": 1,
@@ -286,7 +286,7 @@
       "alpha": 3.0,
       "beta": 2.0,
       "n_obs": 1,
-      "surfaced": 4,
+      "surfaced": 6,
       "rated": 1,
       "stars_sum": 4,
       "stars_count": 1,
@@ -343,7 +343,7 @@
       "alpha": 2.0,
       "beta": 2.0,
       "n_obs": 0,
-      "surfaced": 2,
+      "surfaced": 3,
       "rated": 0,
       "stars_sum": 0,
       "stars_count": 0,
@@ -514,7 +514,7 @@
       "alpha": 6.0,
       "beta": 3.0,
       "n_obs": 5,
-      "surfaced": 14,
+      "surfaced": 19,
       "rated": 5,
       "stars_sum": 21,
       "stars_count": 5,
@@ -533,7 +533,7 @@
       "alpha": 2.0,
       "beta": 2.0,
       "n_obs": 0,
-      "surfaced": 9,
+      "surfaced": 17,
       "rated": 0,
       "stars_sum": 0,
       "stars_count": 0,
@@ -552,7 +552,7 @@
       "alpha": 6.5,
       "beta": 2.5,
       "n_obs": 5,
-      "surfaced": 18,
+      "surfaced": 28,
       "rated": 5,
       "stars_sum": 20,
       "stars_count": 5,
@@ -571,7 +571,7 @@
       "alpha": 3.5,
       "beta": 2.5,
       "n_obs": 2,
-      "surfaced": 3,
+      "surfaced": 6,
       "rated": 2,
       "stars_sum": 7,
       "stars_count": 2,
@@ -588,7 +588,7 @@
       "alpha": 9.0,
       "beta": 4.0,
       "n_obs": 9,
-      "surfaced": 25,
+      "surfaced": 34,
       "rated": 9,
       "stars_sum": 36,
       "stars_count": 9,
@@ -648,7 +648,7 @@
       "alpha": 6.5,
       "beta": 2.5,
       "n_obs": 5,
-      "surfaced": 20,
+      "surfaced": 30,
       "rated": 5,
       "stars_sum": 20,
       "stars_count": 5,
@@ -1764,8 +1764,6 @@
     },
     {
       "id": "pink",
-      "feedback": null,
-      "reward": null,
       "week": "2026-12-25",
       "slot": "exploit",
       "sources": [
@@ -1778,13 +1776,13 @@
         "rediff-movies": 0.25,
         "the-hindu-reviews": 0.7222
       },
+      "votes_recorded": "rank 2026-12-25",
       "score": 0.8319,
-      "votes_recorded": "rank 2026-12-25"
+      "feedback": null,
+      "reward": null
     },
     {
       "id": "kohrra-season-2",
-      "feedback": null,
-      "reward": null,
       "week": "2026-12-25",
       "slot": "exploit",
       "sources": [
@@ -1797,13 +1795,13 @@
         "rediff-movies": 0.25,
         "the-hindu-reviews": 0.7222
       },
+      "votes_recorded": "rank 2026-12-25",
       "score": 0.8057,
-      "votes_recorded": "rank 2026-12-25"
+      "feedback": null,
+      "reward": null
     },
     {
       "id": "scam-2003-the-telgi-story",
-      "feedback": null,
-      "reward": null,
       "week": "2026-12-25",
       "slot": "exploit",
       "sources": [
@@ -1814,13 +1812,13 @@
         "rediff-movies": 0.5,
         "the-hindu-reviews": 0.7222
       },
+      "votes_recorded": "rank 2026-12-25",
       "score": 0.8018,
-      "votes_recorded": "rank 2026-12-25"
+      "feedback": null,
+      "reward": null
     },
     {
       "id": "main-vaapas-aaunga",
-      "feedback": null,
-      "reward": null,
       "week": "2026-12-25",
       "slot": "explore",
       "sources": [
@@ -1835,13 +1833,13 @@
         "thr-india-reviews": 0.2917,
         "rediff-movies": 0.125
       },
+      "votes_recorded": "rank 2026-12-25",
       "score": 0.8009,
-      "votes_recorded": "rank 2026-12-25"
+      "feedback": null,
+      "reward": null
     },
     {
       "id": "chiraiya",
-      "feedback": null,
-      "reward": null,
       "week": "2026-12-25",
       "slot": "explore",
       "sources": [
@@ -1852,8 +1850,118 @@
         "the-hindu-reviews": 0.7222,
         "rediff-movies": 0.5
       },
+      "votes_recorded": "rank 2026-12-25",
       "score": 0.7805,
-      "votes_recorded": "rank 2026-12-25"
+      "feedback": null,
+      "reward": null
+    },
+    {
+      "id": "tabbar",
+      "week": "2027-01-01",
+      "slot": "exploit",
+      "sources": [
+        "indian-express-reviews",
+        "shubhra-gupta",
+        "rediff-movies",
+        "the-hindu-reviews"
+      ],
+      "votes": {
+        "indian-express-reviews": 0.6667,
+        "shubhra-gupta": 0.3,
+        "rediff-movies": 0.125,
+        "the-hindu-reviews": 0.7222
+      },
+      "votes_recorded": "rank 2027-01-01",
+      "score": 0.8768,
+      "feedback": null,
+      "reward": null
+    },
+    {
+      "id": "meiyazhagan",
+      "week": "2027-01-01",
+      "slot": "exploit",
+      "sources": [
+        "sudhir-srinivasan",
+        "the-hindu-reviews",
+        "indian-express-reviews",
+        "baradwaj-rangan"
+      ],
+      "votes": {
+        "the-hindu-reviews": 0.7222,
+        "baradwaj-rangan": 0.3,
+        "sudhir-srinivasan": 0.125,
+        "indian-express-reviews": 0.6667
+      },
+      "votes_recorded": "rank 2027-01-01",
+      "score": 0.8653,
+      "feedback": null,
+      "reward": null
+    },
+    {
+      "id": "maamla-legal-hai",
+      "week": "2027-01-01",
+      "slot": "exploit",
+      "sources": [
+        "the-hindu-reviews",
+        "rediff-movies",
+        "thr-india-reviews"
+      ],
+      "votes": {
+        "the-hindu-reviews": 0.7222,
+        "thr-india-reviews": 0.5833,
+        "rediff-movies": 0.25
+      },
+      "votes_recorded": "rank 2027-01-01",
+      "score": 0.8334,
+      "feedback": null,
+      "reward": null
+    },
+    {
+      "id": "aarya",
+      "week": "2027-01-01",
+      "slot": "explore",
+      "sources": [
+        "the-hindu-reviews",
+        "indian-express-reviews",
+        "rediff-movies"
+      ],
+      "votes": {
+        "the-hindu-reviews": 0.7222,
+        "indian-express-reviews": 0.6667,
+        "rediff-movies": 0.25
+      },
+      "votes_recorded": "rank 2027-01-01",
+      "score": 0.8294,
+      "feedback": null,
+      "reward": null
+    },
+    {
+      "id": "kishkindha-kaandam",
+      "week": "2027-01-01",
+      "slot": "explore",
+      "sources": [
+        "the-hindu-reviews",
+        "baradwaj-rangan"
+      ],
+      "votes": {
+        "the-hindu-reviews": 0.7222,
+        "baradwaj-rangan": 0.3
+      },
+      "votes_recorded": "rank 2027-01-01",
+      "score": 0.7336,
+      "feedback": null,
+      "reward": null
+    },
+    {
+      "id": "spirit-2027",
+      "week": "2027-01-01",
+      "slot": null,
+      "sources": [],
+      "votes": {},
+      "votes_recorded": "backfill (prior trust 0.50)",
+      "score": null,
+      "feedback": null,
+      "reward": null
     }
   ],
   "unmapped_endorsers": {
